@@ -481,14 +481,6 @@
 
     <!-- only for this page-->    
     <script language="javascript">
-      const userTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      const timezoneElement = document.getElementById('timezone');
-      timezoneElement.innerHTML = `${userTimeZone}`;
-
-      const userAgent = navigator.userAgent;
-      const userAgentElement = document.getElementById('user-agent');
-      userAgentElement.innerHTML = `<span class="text-muted">${userAgent}</span>`;
-
       const searchInputElement = document.getElementById('nextcloud-search'); 
 
       // Search on pressed 'Enter' key

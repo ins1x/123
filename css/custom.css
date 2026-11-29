@@ -4,11 +4,13 @@
 [data-bs-theme=light] {
   --bs-body-bg: #F0F0F0;
   --bs-body-bg-rgb: 220, 220, 220;
+  --bs-tertiary-bg-rgb: 208,211,213;
 }
 [data-bs-theme=dark] {
     color-scheme: dark;
     --bs-body-bg: #212529;
     --bs-body-bg-rgb: 33, 37, 41;
+    --bs-tertiary-bg-rgb: 43, 48, 53;
 }
 /* Begin: Print styles */
 /* Hide interface elements that are not needed on print version */
@@ -92,7 +94,7 @@ mark {
 
 .text-bg-gray {
   background-color: #343a40; 
-  color: #ffffff;          
+  color: #f8f9fa;          
 }
 
 /* Dirtyfix hide skip-link block*/
