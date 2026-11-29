@@ -250,7 +250,7 @@
             <div class="row">
 
               <div class="col-sm-6">
-                <h3 class="mb-0 text-secondary"><i class="nav-icon bi bi-terminal"></i> OLT CLI Cheatsheet </h3>
+                <h3 class="mb-0 text-secondary"><i class="nav-icon bi bi-terminal"></i> OLT/DSLAM CLI Cheatsheet </h3>
               </div>
               <div class="col-sm-6">
                 <ol class="breadcrumb float-sm-end">
@@ -316,10 +316,13 @@
 
             <ul class="nav nav-tabs nav-fill" id="cliTabs" role="tablist">
               <li class="nav-item" role="presentation">
-                <h4><button class="nav-link active" id="huawei-tab" data-bs-toggle="tab" data-bs-target="#huawei" type="button" role="tab" aria-controls="huawei" aria-selected="true"><img src="../assets/brands/huawei.svg" alt="" width="32" height="32"> HUAWEI</button></h4>
+                <h4><button class="nav-link active text-body-emphasis" id="huawei-tab" data-bs-toggle="tab" data-bs-target="#huawei" type="button" role="tab" aria-controls="huawei" aria-selected="true"><img src="../assets/brands/huawei.svg" alt="" width="32" height="32"> HUAWEI</button></h4>
               </li>
               <li class="nav-item" role="presentation">
-                <h4><button class="nav-link" id="zte-tab" data-bs-toggle="tab" data-bs-target="#zte" type="button" role="tab" aria-controls="zte" aria-selected="false">ZTE</button></h4>
+                <h4><button class="nav-link fw-bold" id="zte-tab" data-bs-toggle="tab" data-bs-target="#zte" type="button" role="tab" aria-controls="zte" aria-selected="false" style="color:#008ED3">ZTE</button></h4>
+              </li>
+              <li class="nav-item" role="presentation">
+                <h4><button class="nav-link text-secondary-emphasis" id="huawei-dslam-tab" data-bs-toggle="tab" data-bs-target="#huawei-dslam" type="button" role="tab" aria-controls="huawei-dslam" aria-selected="false">xDSL</button></h4>
               </li>
 
               <!--begin::Reserved space-->
@@ -1090,6 +1093,523 @@
                 </div>
 
               </div>
+
+              <div class="tab-pane fade" id="huawei-dslam" role="tabpanel" aria-labelledby="huawei-dslam-tab">
+                <div class="row">
+                  <div class="col-sm-6 mb-3 mb-sm-3">
+                    <div class="card">
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-info-circle"></i> Информация о статусе оборудования</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive">
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Подробная информация о DSL интерфейсе</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    display interface adsl 0/14/1
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Подробная информация о статусе порта и профиля DSL</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#interface adsl 0/0
+                                    (config-if-adsl-0/4)#display port state 0
+                                  </code>
+                                </td>
+                              </tr>
+                                  
+                              <tr>
+                                <td class="category">Статистика отключений</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display statistics performance 0/9/20 last-24hours</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Просмотр параметров поступающих на модем</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#interface adsl 0/14
+                                    (config-if-adsl-0/14)#display line operation 1  
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Просмотр статистики трафика по индексу (service-port)</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    display traffic table ip index 12332
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-building-fill-exclamation"></i>  Информация о статусе модемов по плате</h3>
+                      </div>
+    
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive">
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Статус всех портов на плате</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display port state all</code>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="category">Проверка онлайн абонентов на плате ADSL</td>
+                              </tr>
+
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display adsl port state 0/10</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Просмотреть статус всех интерфейсов DSL на DLSAM</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display dsl all interface</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Проверить плата annex-B или annex-А</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    display current-configuration section dev
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Состояние и тип плат в шасси (ADSL/VDSL)</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    display board 0 
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>            
+
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-diagram-3-fill"></i> Мультикаст</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Проверить Multicast</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display igmp user port 0/9/15</code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Добавить Multicast</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">btv
+                                    (config-btv)#igmp user add port 0/0/0 adsl 1 34 no-auth
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Удалить Multicast</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">btv
+                                    (config-btv)#igmp user delete port 0/0/0
+                                  </code>
+                                </td>
+                              </tr>
+
+                            </tbody>
+                          </table>
+    
+                        </div>
+                      </div>  
+
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-ethernet"></i> Активировать порт</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody> 
+                              <tr>
+                                <td class="category">Активировать порт</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#interface adsl 0/28
+                                    (config-if-adsl-0/28)#eactivate 17
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Деактивировать порт</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#interface adsl 0/28
+                                    (config-if-adsl-0/28)#deactivate 17
+                                  </code>
+                                </td>
+                              </tr>
+
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+           
+                    <!--end::Card-->
+                    </div>
+
+                    <p class="text-secondary">Не нашли нужной команды? Вам сюда
+                      <a class="icon-link icon-link-hover" aria-current="page" target="_blank" href="https://github.com/ins1x/OLT/wiki/HUAWEI" 
+                      data-bs-toggle="tooltip" data-bs-title="Wiki по командам DSLAM с примерами">
+                        <i class="bi bi-arrow-right"></i> Перейти
+                      </a>
+                    </p>
+                  </div>
+    
+                  <div class="col-sm-6 mb-3 mb-sm-3">
+                    <div class="card">
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-search"></i> MAC</h3>
+                      </div>
+                      <!-- /.card-header -->
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive">
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+
+                              <tr>
+                                <td class="category">Список MAC</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#display mac-address adsl 0/5/4 
+                                    либо display mac-address port 0/5/4
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Поиск по определенному MAC</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display location 4cf9-5dd3-1aaa</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Ограничение маков на ADSL (Кол-во доступных МАСов)</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>(config)#mac-address max-mac-count adsl 0/0/0 vpi 0 vci 0 0</code>
+                                </td>
+                              </tr>
+
+                            </tbody>
+                          </table>
+    
+                        </div>
+                      </div>
+    
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-gear-wide-connected"></i> Сервисы</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Список сервисов на порту</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    display service-port port 0/14/5
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Отключить сервис по VLAN</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    undo service-port vlan 0000 adsl 0/0/0
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Удалить зависший сервис</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">(config)#btv
+                                    (config-btv)#igmp user delete port 0/0/0
+                                    (config)#undo service-port vlan 0000 adsl 0/0/0
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Добавление сервиса на ADSL</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    (config)service-port vlan 3189 adsl 0/5/33 vpi 0 vci 33 rx-cttr 100 tx-cttr 100
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Добавление сервиса на VDSL </td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    (config)#service-port vlan 129 vdsl mode ptm 0/0/29 multi-service user-vlan 40 rx-cttr 6 tx-cttr 6
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Добавление сервиса на VDSL (вариант 2)</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    (config)#service-port vlan 129 vdsl mode ptm 0/0/29 multi-service user-vlan 40 tag-transform translate inbound traffic-table index 6 outbound traffic-table index 6 
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Добавление Multicast VLAN на VDSL </td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">multicast-vlan 1000
+                                    (config-mvlan1000)#igmp multicast-vlan member service-port 5435
+                                    service-port vlan 1503 vdsl mode ptm 0/1/11 multi-service user-vlan 10 tag-transform translate inbound traffic-table index 6 outbound traffic-table index 6
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Настройка телефонии на ADSL (option 82)</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">service-port vlan 1277 adsl 0/9/26 vpi 2 vci 35 rx-cttr 100 tx-cttr 100 
+                                    (config)#dhcp option82 service-port 0/14/38 vpi 2 vci 35 enable 
+                                  </code>
+                                </td>
+                              </tr>
+
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                      <div class="card-header text-bg-gray py-2">
+                        <h3 class="card-title fs-5"><i class="bi bi-list-columns"></i> Конфигурация</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody> 
+                              <tr>
+                                <td class="category">Просмотерь секцию adsl в конфиге</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display current-configuration adsl</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Просмотр списка созданных vlan в конфиге на всем DSLAM</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">display vlan all
+                                    display current-configuration section vlan
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Все настроенные PVC и привязки VLAN к абонентским портам</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display service-port all</code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Профили линий ADSL/VDSL</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>display adsl line-profile</code>
+                                </td>
+                              </tr>
+
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                    <!--end::Card-->
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
               <div class="tab-pane fade" id="zte" role="tabpanel" aria-labelledby="zte-tab">
 
                 <div class="row">
@@ -1406,7 +1926,7 @@
                       </div>
 
                       <div class="card-header text-bg-gray py-2" style="background-color:#008ED3;">
-                        <h3 class="card-title fs-5"><i class="bi bi-ethernet"></i> DHCP</h3>
+                        <h3 class="card-title fs-5"><i class="bi bi-list-task"></i> DHCP</h3>
                       </div>
     
                       <div class="card-body" style="box-sizing: border-box; display: block;">
@@ -2074,7 +2594,7 @@
           const selectedTab = document.querySelector('#cliTabs .nav-link.active');
           const oltLogoBlock = document.querySelector('#olt-brand-logo');
           if (selectedTab) {
-            if (selectedTab.textContent.trim().includes("HUAWEI")){
+            if (selectedTab.textContent.trim().includes("HUAWEI") || selectedTab.textContent.trim().includes("DSL")) {
               oltLogoBlock.innerHTML = `<img src="../assets/brands/huawei.svg" alt="" width="32" height="32"> HUAWEI`;
             } else {
               oltLogoBlock.innerHTML = `<img src="../assets/brands/zte.svg" alt="" width="32" height="32">`;
