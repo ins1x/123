@@ -158,6 +158,7 @@ if (devDisclaimer) {
 
 // News block
 const newsTable = [
+  { date: '29/11/2026', desc: 'Добавлены CLI команды для DLSAM', link: 'olt.html'},
   { date: '22/11/2026', desc: 'Обновлен алгоритм поиска в шаблонах МБТК', link: 'mbtk.html'},
   { date: '21/11/2026', desc: 'Обновлен раздел онлайн-утилиты, добавлен FAQ', link: 'tools.html'},
   { date: '14/11/2026', desc: 'Полностью переработан раздел онлайн-утилиты', link: 'tools.html'},
