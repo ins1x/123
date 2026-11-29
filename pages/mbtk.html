@@ -399,7 +399,7 @@
 
               <div class="col-sm-8">
                 <div class="mb-0 text-secondary fs-3"><i class="nav-icon bi bi-person-badge"></i> MBTK </div>
-                <p>Последнее обновление шаблонов: <strong class="text-secondary">28/11/2026</strong> содержит ответов: <span id="totalQuestions"></span></p>
+                <p>Последнее обновление шаблонов: <strong class="text-secondary">29/11/2026</strong> содержит ответов: <span id="totalQuestions"></span></p>
               </div>
               <div class="col-sm-4">
                 <ol class="breadcrumb float-sm-end">
@@ -600,7 +600,7 @@
                         </td>
                       </tr>
                       <tr>
-                        <td class="category" style="color: lightgreen">Завершение</td>
+                        <td class="category" style="color: green">Завершение</td>
                         <td class="answer">
                           <table class="table table-bordered">
                             <tbody>
@@ -612,7 +612,7 @@
                                   </ul>
                                 </td>
                                 <td>
-                                  <strong class="question" style="color: lightgreen">Абонент долго не выходит на связь:</strong>
+                                  <strong class="question" style="color: green">Абонент долго не выходит на связь:</strong>
                                   <ul>
                                     Извините, длительное время от вас не было сообщений. Если возникнут вопросы по услугам компании «Белтелеком», создайте, пожалуйста, новое обращение. Спасибо. Всего доброго.
                                   </ul>
@@ -656,13 +656,6 @@
                   </table>
 
                   <table class="table table-striped-columns table-bordered">
-                    <thead>
-                      <tr>
-                        <th class="text-bg-secondary" width="15%">Вопрос</th>
-                        <th class="text-bg-secondary">Ответ</th>
-                        <th class="text-bg-secondary">Офисы продаж</th>
-                      </tr>
-                    </thead>
                     <tbody>
                     <tr>
                       <td class="category">Перенаправление</td>
@@ -678,14 +671,6 @@
                         <strong class="question">Перенаправили специалисту <i class="bi bi-check-lg" style="color:green"></i></strong>
                         <ul>
                           Перенаправили ваше обращение в соответствующее подразделение, с Вами свяжется специалист в рабочее время и согласует все вопросы.
-                        </ul>
-                        <strong class="question">Передано в соответствующее подразделение <i class="bi bi-clock-history"></i></strong>
-                        <ul>
-                          Ваше обращение передано в соответствующее подразделение для рассмотрения и принятия необходимых мер. На данный момент сроки устранения проблемы не определены.
-                        </ul>
-                        <strong class="question text-muted">Сроки обработки заявок</strong>
-                        <ul class="text-muted">
-                          К сожалению, точное время сообщить не представляется возможным, так как оно зависит от количества заявок находящихся на службе, а также времени, необходимого для проведения предварительных проверок и принятия решения по каждому обращению.
                         </ul>
                       </td>
                       <td>
@@ -729,13 +714,21 @@
                                 </tr>
                               </tfoot>
                             </tbody>
-                            <caption>
-                              <a href="https://beltelecom.by/feedback/services-point" class="icon-link icon-link-hover" target="_blank">
-                                <i class="bi bi-arrow-return-right"></i> Адреса и график работы офисов продаж
-                              </a>
-                            </caption>
                           </table>
                         </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="category">Сроки обработки</td>
+                      <td colspan="2" class="answer">
+                        <strong class="question text-muted">Сроки обработки заявок <i class="bi bi-clock-history"></i></strong>
+                        <ul class="text-muted">
+                          К сожалению, точное время сообщить не представляется возможным, так как оно зависит от количества заявок находящихся на службе, а также времени, необходимого для проведения предварительных проверок и принятия решения по каждому обращению.
+                        </ul>
+                        <strong class="question">Передано в соответствующее подразделение</strong>
+                        <ul>
+                          Ваше обращение передано в соответствующее подразделение для рассмотрения и принятия необходимых мер. На данный момент сроки устранения проблемы не определены.
+                        </ul>
                       </td>
                     </tr>
                   </tbody>
@@ -1793,7 +1786,7 @@
                         <strong class="question">Вход на HUAWEI и ZTE</strong>
                         <ul>
                           Здравствуйте. В настоящее время доступ к веб-интерфейсу терминала ограничен в целях безопасности. 
-                          При необходимости произвести дополнительные настройки, по вашему обращению производим разблокировку доступа. Вход в веб-интерфейс будет доступен в течении получаса, после автоматически заблокируется. 
+                          При необходимости произвести дополнительные настройки, по вашему обращению производим разблокировку доступа. Вход в веб-интерфейс будет доступен в течении 30-минут, после автоматически заблокируется. 
                           Вход в веб-интерфейс возможен под стандартными данными логин-пароль: <b class="text-danger">telecomadmin-admintelecom</b> для HUAWEI, и <b class="text-danger">admin-admin</b> для ZTE. Приносим извинения за возможные неудобства.
                           <ul>
                             <li>MA670 - Входить необходимо под логином / паролем <b class="text-danger">Administrator / qazwsx</b></li>
@@ -1823,19 +1816,6 @@
                 <blockquote class="article-quote">
                   <a href="https://beltelecom.by/private/internet/poryadok">ПОУ byfly 3.5.8</a> Абонент самостоятельно принимает решение об использовании технологии беспроводного доступа Wi-Fi для соединения нескольких устройств (например – телевизоров, ноутбуков, сетевых проигрывателей и пр.) в сеть; самостоятельно настраивает (при отказе от платной настройки в соответствии с п.3.1.2.2. настоящего Порядка) подобное оборудование и несёт ответственность за настройку безопасности соединения с использованием беспроводных технологий, в частности – Wi-Fi.
                 </blockquote>
-                                
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/telephony/prepaid-calls/stk/taksofony-i-telefonnye-karty-publichnyi-dogovor" target="_blank"><i class="bi bi-link"></i> Публичный договор</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1468777"><i class="bi bi-cloud"></i> Nextcloud - Сети Wi-Fi </a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -2108,19 +2088,6 @@
                 </div>
 
                 <h2 id="mbtk-kabinet" class="text-secondary text-center">Кабинет пользователя</h2>
-                
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://my.beltelecom.by/about" target="_blank"><i class="bi bi-link"></i> Руководства пользователя</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1465329"><i class="bi bi-cloud"></i> Nextcloud - Кабинет пользователя</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <h3 id="mbtk-mybeltelecom">Мой белтелеком</h3>
                 <div class="table-responsive">
@@ -2720,46 +2687,7 @@
 
                 <h2 id="mbtk-dog" class="text-secondary text-center">Договорное сопровождение</h2>
 
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/request-order"><i class="bi bi-link"></i> Заявка на подключение услуг</a>
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/business/additional-services/formy-zayavlenii"><i class="bi bi-link"></i> Формы заявлений</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1465034"><i class="bi bi-cloud"></i> Nextcloud - Подключение и переоформление услуг</a>
-                      <a class="list-group-item list-group-item-action" href="http://10.248.4.95/index.php?r=helper/index&part=2518&chapt=2522"><i class="bi bi-123"></i> 123 - Установка и переоформление ФИЗ.Л./ЮР.Л./льготы</a>
-                    </ul>
-                  </div>
-                </div>
-
                 <h3 id="mbtk-tarif">Тарифы</h3>
-
-                <div class="row">
-                  <div class="col-sm-4 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/pakety-uslug"><i class="bi bi-link"></i> Пакеты услуг</a>
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/internet/high-speed"><i class="bi bi-link"></i> Постоянный доступ в сеть Интернет</a>
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/internet/arkhivnye-tarify"><i class="bi bi-link"></i> Архивные тарифы</a>
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/private/telephony/additional-services/drugie-dopolnitelnye-vidy-uslug"><i class="bi bi-link"></i> Дополнительные виды услуг</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-4 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="http://10.248.4.95/index.php?r=helper/index&part=2518&chapt=3670"><i class="bi bi-123"></i> 123 - Таблица всех тарифов</a>
-                      <a class="list-group-item list-group-item-action" href="http://10.248.4.95/index.php?r=helper/index&part=2518&chapt=2520"><i class="bi bi-123"></i> 123 - Расчет стоимости телефонных соединений</a>
-                      <a class="list-group-item list-group-item-action" href="http://10.248.4.95/index.php?r=helper/index&part=820&chapt=4003"><i class="bi bi-123"></i> 123 - Акции</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-4 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/private/packages/faq"><i class="bi bi-link"></i> Часто задаваемые вопросы по пакетам услуг</a>
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/internet/help/voprosy-po-oplate-uslugi-i-osobennostyam-tarifnykh-planov"><i class="bi bi-link"></i> Часто задаваемые вопросы по по оплате и тарифам</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -2770,6 +2698,35 @@
                     </tr>
                   </thead>
                   <tbody>
+                    <tr>
+                      <td class="category">Адреса и график работы офисов продаж <i class="bi bi-geo-alt-fill" style="color:brown"></i></td>
+                      <td class="answer">
+                        <strong class="question">Физ.лица</strong>
+                        <ul>
+                          Основные офисы продаж Белтелеком в Минске для физических лиц расположены по следующим адресам:<br>
+                          <ul>
+                            <li>ул. Старовиленская, 87;</li> 
+                            <li>ул. Энгельса, 6;</li> 
+                            <li>ул. Матусевича, 13; </li> 
+                            <li>ул. Искалиева, 12 корп. 1.</li> 
+                          </ul>
+                          График работы офисов продаж (физлица): 
+                          <ul>
+                            <li>Понедельник – пятница: 8.00 - 20.00</li>
+                            <li>Суббота: 9.00 - 17.00</li>
+                            <li>Воскресенье и праздничные дни: выходной</li>
+                          </ul>
+
+                          Обращаться необходимо в офис продаж, в торговых павильонах Белтелеком нельзя расторгнуть договор либо заменить абонентское оборудование (модем, терминал ONT, ТВ-приставку ZALA), 
+                          так как эти точки предназначены исключительно для розничной продажи техники. Актуальные адреса и время работы офисов продаж размещены на сайте: <a href="https://www.beltelecom.by/feedback/services-point">https://www.beltelecom.by/feedback/services-point</a><br>
+                        </ul>
+                        <strong class="question">Юр.лица</strong>
+                        <ul>
+                          В Минске офис продаж по обслуживанию юридических лиц и индивидуальных предпринимателей расположен по ул. Гебелева, 7.<br>
+                          График работы пн-пт: 8.00-18.00, сб, вс, праздничные дни - выходной. <br>
+                          Email для юридических лиц и индивидуальных предпринимателей: upu2@mgts.beltelecom.by, факс (17)2003377.
+                        </ul>
+                      </td>
                     <tr>
                       <td class="category">Ознакомиться с тарифом</td>
                       <td class="answer">
@@ -3025,13 +2982,6 @@
                 </div>
 
                 <h3 id="mbtk-law">Правовая информация</h3>
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="beltelecom.by/private/telephony/installation-and-use/rules" target="_blank"><i class="bi bi-link"></i> Правила оказания услуг электросвязи</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -3123,13 +3073,6 @@
                 </div>
 
                 <h3 id="mbtk-changeplan">Переоформление</h3>
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://beltelecom.by/private/internet/help/voprosy-po-podklyucheniyu-pereoformleniyu-i-rastorzheniyu-dogovorov" target="_blank"><i class="bi bi-link"></i> Вопросы по подключению, переоформлению и расторжению договоров</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -3556,21 +3499,6 @@
                 </div>
 
                 <h2 id="mbtk-zala" class="text-secondary text-center">ZALA</h2>
-                
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/private/tv/interaktivnoe" target="_blank"><i class="bi bi-link"></i> Руководства пользователя</a>
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/private/tv/poryadok-okazaniya-uslugi-interaktivnogo-televideniya-zala/poriadok-okazaniia-uslug-televideniia-ZALA" target="_blank"><i class="bi bi-link"></i> Порядок оказания услуг ZALA</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#ZALA"><i class="bi bi-globe"></i> FAQ - ZALA</a>
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1464469"><i class="bi bi-cloud"></i> Nextcloud - Телевидение</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <h3 id="mbtk-zala-smart">SMART ZALA</h3>
                 <div class="table-responsive">
@@ -3717,22 +3645,6 @@
                 </div>
 
                 <h3 id="mbtk-zala-setup">Настройки ZALA и STB приставки</h3>
-                
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#zala-manual"><i class="bi bi-globe"></i> FAQ - Руководства пользователя</a>
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1520039"><i class="bi bi-cloud"></i> Nextcloud - Приставки</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#IPTV-setup"><i class="bi bi-globe"></i> FAQ - Настройки IPTV ZALA</a>
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#SMART-setup"><i class="bi bi-globe"></i> FAQ - Настройки SMART ZALA</a>
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#DVBT-setup"><i class="bi bi-globe"></i> FAQ - Настройки Эфирной ZALA</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -4238,25 +4150,6 @@
                 </div>
                 
                 <h3 id="mbtk-videocontrol">Видеоконтроль и видеодомофон</h3>
-                <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="https://myvideo.beltelecom.by" target="_blank"><i class="bi bi-link"></i> Веб-портал Видеоконтроль</a>
-                      <a class="list-group-item list-group-item-action" href="https://vc.beltelecom.by" target="_blank"><i class="bi bi-link"></i> Описание услуги Видеоконтроль</a>
-                      <a class="list-group-item list-group-item-action" href="https://myvideo.beltelecom.by/download" target="_blank"><i class="bi bi-link"></i> Приложения и инструкции</a>
-                      <a class="list-group-item list-group-item-action" href="https://www.beltelecom.by/private/videokontrol-private/poryadok-okazaniya-uslugi-videokontrol-v-zhilyx-domax" target="_blank"><i class="bi bi-link"></i> Порядок оказания услуги</a>
-                      <a class="list-group-item list-group-item-action" href="http://10.248.4.95/index.php?r=helper/index&part=1045&chapt=4167"><i class="bi bi-123"></i> 123 - Видеодомофон</a>
-                    </ul>
-                  </div>
-                  <div class="col-sm-6 mb-3 mb-sm-3">
-                    <ul class="list-group">
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#vks"><i class="bi bi-globe"></i> FAQ - Видеоконтроль</a>
-                      <a class="list-group-item list-group-item-action" href="quicksetup.html#domofon"><i class="bi bi-globe"></i> FAQ - Видеодомофон</a>
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1465448"><i class="bi bi-cloud"></i> Nextcloud - Видеоконтроль</a>
-                      <a class="list-group-item list-group-item-action" href="https://chat.datacenter.by/index.php/f/1464464"><i class="bi bi-cloud"></i> Nextcloud - Видеодомофон</a>
-                    </ul>
-                  </div>
-                </div>
 
                 <div class="table-responsive">
                   <table class="table table-striped-columns table-bordered">
@@ -4610,7 +4503,7 @@
           filterAllTables(searchPageInput.value);
 
           // Show hidden garbage elements on clean search
-          document.querySelectorAll('.list-group, .article-quote, .btn-group').forEach((el) => {
+          document.querySelectorAll('.article-quote, .btn-group').forEach((el) => {
             el.classList.remove('d-none');
           });
           
@@ -4626,7 +4519,7 @@
       
         rows.forEach((row) => {
           // Hide garbage elements on search
-          document.querySelectorAll('.list-group, .article-quote, .btn-group').forEach((el) => {
+          document.querySelectorAll('.article-quote, .btn-group').forEach((el) => {
             el.classList.add('d-none');
           });
       
