@@ -45,6 +45,15 @@
 
     <!--begin::Custom-->
     <link rel="stylesheet" href="../css/custom.css" />
+    
+    <!-- custom style only for this page -->
+    <style>
+      #chart {
+        max-width: 650px;
+        margin: 35px auto;
+      }
+    </style>
+
     <!--end::Custom-->
 
     <!--begin::Color Mode Toggle-->
@@ -320,29 +329,77 @@
 
           <!--begin::Container-->
           <div class="container-fluid">
+
             <div class="alert alert-light" role="alert">
-              Тестовая страница Админки
+              <p>Тестовая страница Админки собрана с помощью &#x1F37A; &#x1F37A; &#x1F37A; не сломай раньше времени!</p>
+              <button type="button" class="btn btn-outline-warning" id="liveToastBtn">Не нажимать!</button>
             </div>
+
+            <div class="toast-container position-fixed bottom-0 end-0 p-3">
+              <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                  <!-- <img src="..." class="rounded me-2" alt="..."> -->
+                  <strong class="me-auto"><i class="bi bi-chat-left-dots"></i>  Уведомление</strong>
+                  <small>2000 years ago</small>
+                  <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+                <div class="toast-body">
+                  Написано же не нажимать! 
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-3">
+                <form id="randForm">
+                  <label for="min" class="form-label fs-5 fw-semibold"><i class="bi bi-dice-3" style="color: crimson;"></i> Генератор <span class="text-danger">красных</span> чисел</label>
+                  <div class="row g-2 mb-3">
+                    <div class="col">
+                      <input type="number" id="min" class="form-control" value="1" placeholder="От" required>
+                    </div>
+                    <div class="col">
+                      <input type="number" id="max" class="form-control" value="8" placeholder="До" required>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-outline-danger w-100 fs-5"><i class="bi bi-dice-5"></i> Сгенерировать</button>
+                </form>
+              </div>
+              <div class="col-3">
+                <div id="result" class="fw-bold text-center mt-3 text-danger" style="font-size: 64pt;"><i class="bi bi-dice-3"></i></div>
+              </div>
+              <div class="col-3">
+              </div>
+              <div class="col-3">
+                <div class="card border-warning mb-3">
+                  <!-- <div class="card-header">Header</div> -->
+                  <div class="card-body bg-body">
+                    <p class="card-text text-center text-warning">
+                      <strong class="fs-5 fw-bold">Дней без проишествий</strong><br>
+                      <strong class="fs-1 fw-bold"><i class="bi bi-exclamation-triangle"></i> 0</strong>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <ul class="nav nav-tabs nav-fill" id="dash-tabs" role="tablist">
               <li class="nav-item" role="presentation">
-                <h4><button class="nav-link active" id="main-tab" data-bs-toggle="tab" data-bs-target="#main" type="button" role="tab" aria-controls="main" aria-selected="true"><i class="bi bi-bookmark" style="color: DodgerBlue;"></i> Основное</button></h4>
+                <button class="nav-link fs-4 active" id="main-tab" data-bs-toggle="tab" data-bs-target="#main" type="button" role="tab" aria-controls="main" aria-selected="true"><i class="bi bi-grid-3x3-gap-fill" style="color: dimgray;"></i> Основное</button>
               </li>
-              <li class="nav-item" role="presentation">
-                <h4><button class="nav-link" id="monitoring-tab" data-bs-toggle="tab" data-bs-target="#zala" type="button" role="tab" aria-controls="zala" aria-selected="false"><i class="bi bi-tv" style="color: dimgray;"></i> Мониторинг</button></h4>
-              </li>
-
-              <!-- <li class="nav-item">
+              <li class="nav-item">
                 <a class="nav-link disabled" aria-disabled="true"> &nbsp; </a>
-              </li> -->
-
-              <li class="nav-item" role="presentation">
-                <h4><button class="nav-link" id="tickets-tab" data-bs-toggle="tab" data-bs-target="#vks" type="button" role="tab" aria-controls="vks" aria-selected="false"><i class="bi bi-ticket" style="color: steelblue;"></i> Тикеты</button></h4>
               </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link fs-4" id="docs-tab" data-bs-toggle="tab" data-bs-target="#docs" type="button" role="tab" aria-controls="docs" aria-selected="false"><i class="bi bi-file-earmark" style="color: dimgray;"></i> Документация</button>
+              </li>
+
+              <!-- <li class="nav-item" role="presentation">
+                <h4><button class="nav-link" id="tickets-tab" data-bs-toggle="tab" data-bs-target="#vks" type="button" role="tab" aria-controls="vks" aria-selected="false"><i class="bi bi-ticket" style="color: steelblue;"></i> Тикеты</button></h4>
+              </li> -->
             </ul>
             <!--begin::Tabs-->
             <div class="tab-content" id="tabsContent">
               <div class="tab-pane fade show active" id="main" role="tabpanel" aria-labelledby="main-tab">
-
                 <div class="row">
                   <div class="col-sm-3 mb-3 mb-sm-3">
                     <div class="card">
@@ -427,28 +484,6 @@
                       </div>
                     </div>
                   </div>
-                  
-                  <div class="col-sm-3 mb-3 mb-sm-3">
-                    <div class="card">
-                      <div class="card-body">
-                        <h5 class="text-center">Документация</h5>
-                        <div class="list-group">
-                          <a href="https://chat.datacenter.by/index.php/f/4940240"
-                          class="list-group-item list-group-item-action" target="_blank">
-                            <i class="bi bi-journal-album" style="font-size: 1.5rem; color:steelblue"></i>
-                            <strong> Порядок взаимодействия</strong><br>СТП
-                          </a>
-    
-                          <a href="https://chat.datacenter.by/index.php/f/1477582"
-                          class="list-group-item list-group-item-action" target="_blank">
-                            <i class="bi bi-person-fill-add" style="font-size: 1.5rem; color:steelblue"></i> 
-                            <strong> Назначение мастеров</strong><br>master-doc
-                          </a>
-                          
-                        </div>
-                      </div>
-                    </div>
-                  </div>
 
                 </div> 
 
@@ -505,29 +540,7 @@
                             <i class="bi bi-journal" style="font-size: 1.5rem; color: indigo"></i>
                             <strong> Журналы в TM</strong><br>handbook
                           </a>
-    
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-    
-                  <div class="col-sm-3 mb-3 mb-sm-3">
-                    <div class="card">
-                      <div class="card-body">
-                        <h5 class="text-center">Работы</h5>
-                        <div class="list-group">
-                          <!-- <a href="https://tm.beltelecom.by/"
-                          class="list-group-item list-group-item-action" target="_blank">
-                            <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
-                            <strong> Task Manager (TM) </strong><br>tm.beltelecom.by
-                          </a> -->
-    
-                          <a href="https://chat.datacenter.by/index.php/f/8723341"
-                          class="list-group-item list-group-item-action" target="_blank">
-                            <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
-                            <strong> Уведомления (шаблоны)</strong><br>tm.beltelecom.by
-                          </a>
-
+                          
                           <a href="https://beltelecom.by/calendar-field_network_date/month"
                           class="list-group-item list-group-item-action" target="_blank">
                             <i class="bi bi-calendar-week" style="font-size: 1.5rem; color: purple;"></i>
@@ -561,10 +574,114 @@
                       </div>
                     </div>
                   </div>
-    
+
                 </div>
 
               <!-- End tab-->
+              </div>
+
+              <div class="tab-pane fade" id="docs" role="tabpanel" aria-labelledby="docs-tab">
+                <div class="row">
+                  <div class="col-6">
+                    <div class="card card-primary card-outline h-100">
+                      <!-- <div class="card-header text-bg-gray py-2">
+                        <h5 class="card-title"></h5>
+                      </div> -->
+                      <div class="card-body">
+                        <p class="card-text">
+                          <ul class="list-group list-group-flush">
+                            <a href="https://chat.datacenter.by/index.php/f/4940240"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-journal-album" style="font-size: 1.5rem; color:steelblue"></i>
+                              <strong> Порядок взаимодействия</strong>
+                            </a>
+      
+                            <a href="https://chat.datacenter.by/index.php/f/1477582"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-person-fill-add" style="font-size: 1.5rem; color:steelblue"></i> 
+                              <strong> Назначение мастеров</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/6665708"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-ticket" style="font-size: 1.5rem; color:green"></i> 
+                              <strong> Создание тикетов в Vortex</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8723341"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Уведомления для TM (шаблоны)</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8812255"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-file-earmark-spreadsheet" style="font-size: 1.5rem; color: green;"></i>
+                              <strong> VIP</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8733240"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-folder" style="font-size: 1.5rem; color: steelblue;"></i>
+                              <strong> Дежурка заметки</strong>
+                            </a>
+                            
+                          </ul>
+                        </p>
+                          
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="card card-primary card-outline h-100">
+                      <!-- <div class="card-header text-bg-gray py-2">
+                        <h5 class="card-title"></h5>
+                      </div> -->
+                      <div class="card-body">
+                        <p class="card-text">
+                          <ul class="list-group list-group-flush">
+                            <a href="https://chat.datacenter.by/index.php/f/1464960"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Заметки по TM</strong>
+                            </a>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1990571"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-window-stack" style="font-size: 1.5rem; color:dodgerblue;"></i>
+                              <strong> Заметки по Абсолют</strong>
+                            </a>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1523380"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-file-earmark-text-fill" style="font-size: 1.5rem; color:slateblue;"></i>
+                              <strong> Заметки по АССОМИ</strong>
+                            </a>
+      
+                            <a href="https://chat.datacenter.by/index.php/f/1464963"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-window-sidebar" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Заметки по АСТУП</strong>
+                            </a>
+                          </ul>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                      
+                  <!-- Apex charts -->
+                  <div id="chart"></div>
+                  <!-- end: charts-->
+                  
+                  <div class="row">
+                    <div class="position-relative m-4">
+                      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"">
+                        <div class="progress-bar" style="width: 50%"></div>
+                      </div>
+                      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;">1994</button>
+                      <button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;">2007</button>
+                      <button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 3rem; height:3rem;">2026</button>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
             <!-- End tabs block-->
@@ -614,6 +731,7 @@
     <script src="../js/adminlte.js"></script>
     <!--end::Required Plugin(AdminLTE)--><!--begin::OverlayScrollbars Configure-->
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.8.0/chart.min.js"></script>
     <!-- OPTIONAL SCRIPTS -->
 
     <!-- sortablejs -->
@@ -628,6 +746,10 @@
       src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js"
       crossorigin="anonymous"
     ></script> -->
+
+    <!-- A JavaScript Chart Library -->
+    <script src="../js/apexcharts.min.js"></script>
+
     <script src="../js/mark.min.js"></script>
 
     <!-- customjs -->
@@ -635,6 +757,16 @@
 
     <!-- only for this page-->    
     <script language="javascript">
+      const toastTrigger = document.getElementById('liveToastBtn')
+      const toastLiveExample = document.getElementById('liveToast')
+      
+      if (toastTrigger) {
+        const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLiveExample)
+        toastTrigger.addEventListener('click', () => {
+          toastBootstrap.show()
+        })
+      }
+
       const userTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
       const timezoneElement = document.getElementById('timezone');
       timezoneElement.innerHTML = `${userTimeZone}`;
@@ -642,6 +774,75 @@
       const userAgent = navigator.userAgent;
       const userAgentElement = document.getElementById('user-agent');
       userAgentElement.innerHTML = `<span class="text-muted">${userAgent}</span>`;
+
+      // Red numbers generator
+      document.getElementById('randForm').addEventListener('submit', (event) => {
+        event.preventDefault();
+        const min = Number(document.getElementById('min').value);
+        const max = Number(document.getElementById('max').value);
+        const result = document.getElementById('result');
+    
+        if (min > max) {
+          document.getElementById('min').value = 1;
+          document.getElementById('max').value = 9;
+          // result.textContent = `От ${min} > До ${max}`;
+          return;
+        }
+    
+        // Stupid by honest random generator
+        result.textContent = Math.floor(Math.random() * (max - min + 1)) + min;
+      });
+
+      // Apex charts Example for tests
+      var options = {
+        series: [
+          {
+            name: 'Calls',
+            data: [2100, 2080, 2340, 2520, 1580, 1610, 1700, 1984, 2100, 2940, 3580, 4520],
+          },
+        ],
+        chart: {
+          height: 350,
+          foreColor: '#81b3e0',
+          type: 'line',
+          zoom: {
+            enabled: false,
+          },
+        },
+        dataLabels: {
+          enabled: false,
+        },
+        theme: {
+          mode: 'dark',
+        },
+        stroke: {
+          curve: 'straight',
+        },
+        title: {
+          text: 'Freaks call at tech support per month',
+          align: 'left',
+        },
+        xaxis: {
+          categories: [
+            'Jan',
+            'Feb',
+            'Mar',
+            'Apr',
+            'May',
+            'Jun',
+            'Jul',
+            'Aug',
+            'Sep',
+            'Oct',
+            'Nov',
+            'Dec',
+          ],
+        },
+      }
+
+      var chart = new ApexCharts(document.querySelector('#chart'), options)
+      chart.render()
+
     </script>
 
   </body>
