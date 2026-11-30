@@ -309,6 +309,56 @@
                 </form>
               </div> -->
               
+              <!-- Modal block -->
+              <div class="modal fade" id="olthelpModal" tabindex="-1" aria-labelledby="olthelpModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="olthelpModalLabel">Справочные данные по OLT/DSLAM</h1>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="btn-group py-2" role="group" aria-label="Basic radio toggle button group">
+                        <input type="radio" class="btn-check" name="btnradio-olt" id="btnradio-olt-1" data-bs-toggle="collapse" href="#collapseOfflineReasons" aria-controls="DNSlist" autocomplete="off" checked>
+                        <label class="btn btn-outline-primary" for="btnradio-olt-1"><i class="bi bi-globe"></i> Offline reasons</label>
+  
+                        <input type="radio" class="btn-check" name="btnradio-olt" id="btnradio-olt-2" data-bs-toggle="collapse" href="#collapsePonParams" aria-controls="Ipv6list" autocomplete="off">
+                        <label class="btn btn-outline-primary" for="btnradio-olt-2"><i class="bi bi-6-square"></i> Params</label>
+                      </div>
+  
+                      
+                      <div class="collapse show" id="collapseOfflineReasons">
+                        Причины отключения оборудования:
+                        <ul>
+                          <li>Dying-gasp (DGI) Питание ONT ненормальное или ONT выключен</li>
+                          <li>LOFi (потеря кадра ONUi) - канал данных не может передавать данные, нет связи с ONT</li>
+                          <li>LOSi/LOBi (потеря сигнала ONUi) - OLT не получить оптический сигнал от ONT</li>
+                          <li>LOS (потеря сигнала) - Оптоволокно сломано, имеет плохой контакт или OLT не может получить сигнал с модема</li>
+                          <li><a href="https://gponsolution.com/ploam-message-with-onti-loai-occurs.html" target="_blank">LOAi</a> (Loss of Acknowledgement message with ONT ID) - Проблема с ONT либо с каналом передачи</li>
+                          <li>LOAMi/LOPCi — Потеря служебных сообщений PLOAM или канала связи с абонентским терминалом (ONT/ONU).</li>
+                          <li><a href="https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_alarmref_0000001147697400.html" target="_blank">SFi</a> - Проблема с ONT, или каналом передачи</li>
+                          <li><a href="https://info.support.huawei.com/hedex/api/pages/EDOC1100413634/FEN1022J/02/resources/en-us_alarmref_0000001147537590.html" target="_blank">LCDGi</a> - Неверное разграничение заголовка GEM-кадра.</li>
+                          <li>link-down - проблема возможна с терминалом, ОРШ, ОРК, портом и.т.д. Начинать с проверки оконечного терминала.</li>
+                        </ul>
+                      </div>
+
+                      <div class="collapse" id="collapsePonParams">
+                        Оптические параметры линии:
+                        <p>
+                        Подавляющее большинство модулей ZTE GPON OLT B+ используют интерфейс SC/UPC (синий). 
+                        Крайне важно не подключать разъем SC/APC (зеленый) непосредственно к нему без соответствующего гибридного патч-корда, так как это приведет к высоким вносимым потерям. 
+                        Если бюджет вашего канала был разработан для класса C+ (32 дБ), модуль B+ (28,5 дБ), скорее всего, приведет потере сигнала (LOS) для ONU. 
+                        Часто это происходит из-за воздушного зазора в механическом соединении или плохого сопряжения разъема. 
+                        Модуль ZTE B+ имеет встроенный допуск, но превышение уровня отражения -30 дБ может привести к ошибкам CRC.
+                        </p>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- end: Modal block -->
+
               <div id="search-status" class="form-text text-center fs-4">
               </div>
             </div>
@@ -334,6 +384,14 @@
                 <a class="nav-link disabled" aria-disabled="true"> &nbsp; </a>
               </li>
               <!--end::Reserved space-->
+
+              <!-- <li class="nav-item">
+                <a class="nav-link text-bg-gray border border-secondary" title="Справочные данные по OLT/DSLAM" target="_blank"
+                data-bs-toggle="modal" data-bs-target="#olthelpModal" 
+                data-bs-title="Справочные данные по OLT/DSLAM">
+                <i class="bi bi-patch-question"></i> 
+                </a>
+              </li> -->
 
               <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle text-bg-gray border border-secondary" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-bs-title="Wiki по командам OLT для HUAWEI и ZTE с примерами"><i class="nav-icon bi bi-github"></i> OLT Commands Git</a>
