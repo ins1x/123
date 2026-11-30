@@ -177,6 +177,7 @@ const newsTable = [
   { date: '2/08/2026', desc: 'Обновлена информация по Двух-диапазонным терминалам', link: 'equipment.html#dual-band'},
   { date: '29/07/2026', desc: 'Список рабочих порталов теперь расположен на отдельной вкладке', link: 'portals.html'}
 ];
+
 const whatsnew = document.querySelector('#whatsnew');
 if (whatsnew) {
   const rowsNewsTable = newsTable.map(data => {
@@ -189,6 +190,7 @@ if (whatsnew) {
   }).join('');
   whatsnew.innerHTML = rowsNewsTable;
 }
+
 // End: News block
 
 // Generate navigation menu

@@ -283,132 +283,212 @@
             <div class="tab-content" id="tabsContent">
             <div class="tab-pane fade show active" id="byfly" role="tabpanel" aria-labelledby="byfly-tab">
               <br>
-              <div class="row">
               <div class="col mb-sm-3">
                 <div class="row">
-                  <div class="col-sm-6 mb-3 mb-sm-3">
+                  <div class="col-sm-7 mb-3 mb-sm-3">
                     <div class="card">
                       <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
                         <h3 class="card-title fs-4"><i class="bi bi-pci-card-network"></i> Настройки сети</h3>
                       </div>
                       <div class="card-body">
-                        
-                        <!-- <img src="../assets/img/faq/cover/windows-network-status.png" class="img-thumbnail rounded border-0 d-block" alt=""> -->
 
-                        Справочные данные для настройки:
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsecollapseDNStable" role="button" aria-expanded="false" aria-controls="collapseDNStable">
-                            <i class="bi bi-chevron-down"></i> Адреса DNS серверов
-                          </a>
-                          <div class="collapse" id="collapsecollapseDNStable">
-                            <h5>Все IP-адреса <a href="https://www.beltelecom.by/ip-adresa-serverov-dns-neobkhodimykh-dlya-nastroyki-podklyucheniya-k-internet">DNS-серверов</a></h5>
-                            <div class="table-responsive">
-                              <table class="table table-bordered table-striped">
-                                <tbody>
-                                  <tr>
-                                    <td>&nbsp;</td>
-                                    <td>Предпочитаемый</td>
-                                    <td>Альтернативный</td>
-                                  </tr>
-                                  <tr>
-                                    <td>Минск</td>
-                                    <td>194.158.196.245</td>
-                                    <td>86.57.255.149</td>
-                                  </tr>
-                                  <tr>
-                                    <td>Фильтрация</td>
-                                    <td>194.158.196.137</td>
-                                    <td>194.158.196.141</td>
-                                  </tr>
-                                  <tr>
-                                    <td>DNS платформы IPTV</td>
-                                    <td>82.209.237.230</td>
-                                    <td></td>
-                                  </tr>
-                                  <tr>
-                                    <td>DNS для Видеоконтроля (АРМ)</td>
-                                    <td>10.1.17.6</td>
-                                    <td>10.1.17.7</td>
-                                  </tr>
-                                </tbody>
-                              </table>
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col">
+                              <img src="../assets/img/faq/cover/windows-network-status.png" class="img-thumbnail rounded border-0 d-block" alt="">
                             </div>
-                            <br>
-        
-                            <h5>Параметры для IPv6</h5>
-                            <div class="table-responsive">
-                              <table class="table table-bordered table-striped">
-                                <tbody>
-                                  <tr>
-                                    <td>&nbsp;</td>
-                                    <td>Предпочитаемый</td>
-                                    <td>Альтернативный</td>
-                                  </tr>
-                                  <tr>
-                                    <td>Минск</td>
-                                    <td>2a02:2208:0:240::245/64</td>
-                                    <td>2a02:2208:0:144::149/64</td>
-                                  </tr>
-                                  <tr>
-                                    <td>Google DNS</td>
-                                    <td>2001:4860:4860::8888</td>
-                                    <td>2001:4860:4860::8844</td>
-                                  </tr>
-                                  <tr>
-                                    <td>Google DNS64 (NAT64 ipv6-to-ipv4)</td>
-                                    <td>2001:4860:4860::6464</td>
-                                    <td></td>
-                                  </tr>
-                                  <tr>
-                                    <td>Шлюз по-умолчанию</td>
-                                    <td>fe80::1/128</td>
-                                    <td></td>
-                                  </tr>
-                                </tbody>
-                              </table>
-                            </div>
-                            <br>
+                            <div class="col">
+                              Справочные данные для настройки:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsecollapseDNStable" role="button" aria-expanded="false" aria-controls="collapseDNStable">
+                                  <i class="bi bi-chevron-down"></i> Адреса DNS серверов
+                                </a>
+                              </span>
 
-                            <h5>xDSL VPI-VCI</h5>
-                            <table class="table table-bordered table-striped-columns">
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkPrefix" role="button" aria-expanded="false" aria-controls="collapseNetworkPrefix">
+                                  <i class="bi bi-chevron-down"></i> Префиксы сети
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="collapse" id="collapsecollapseDNStable">
+                          <h5>Все IP-адреса <a href="https://www.beltelecom.by/ip-adresa-serverov-dns-neobkhodimykh-dlya-nastroyki-podklyucheniya-k-internet">DNS-серверов</a></h5>
+                          <div class="table-responsive">
+                            <table class="table table-bordered table-striped">
                               <tbody>
                                 <tr>
-                                  <td>Byfly - <strong>VPI 0 VCI 33</strong></td>
-                                  <td>IPTV  - <strong>VPI 1 VCI 34</strong></td>
+                                  <td>&nbsp;</td>
+                                  <td>Предпочитаемый</td>
+                                  <td>Альтернативный</td>
+                                </tr>
+                                <tr>
+                                  <td>Минск</td>
+                                  <td>194.158.196.245</td>
+                                  <td>86.57.255.149</td>
+                                </tr>
+                                <tr>
+                                  <td>Фильтрация</td>
+                                  <td>194.158.196.137</td>
+                                  <td>194.158.196.141</td>
+                                </tr>
+                                <tr>
+                                  <td>DNS платформы IPTV</td>
+                                  <td>82.209.237.230</td>
+                                  <td></td>
+                                </tr>
+                                <tr>
+                                  <td>DNS для Видеоконтроля (АРМ)</td>
+                                  <td>10.1.17.6</td>
+                                  <td>10.1.17.7</td>
                                 </tr>
                               </tbody>
                             </table>
-        
                           </div>
-                        </span>
+                          <br>
+      
+                          <h5>Параметры для IPv6</h5>
+                          <div class="table-responsive">
+                            <table class="table table-bordered table-striped">
+                              <tbody>
+                                <tr>
+                                  <td>&nbsp;</td>
+                                  <td>Предпочитаемый</td>
+                                  <td>Альтернативный</td>
+                                </tr>
+                                <tr>
+                                  <td>Минск</td>
+                                  <td>2a02:2208:0:240::245/64</td>
+                                  <td>2a02:2208:0:144::149/64</td>
+                                </tr>
+                                <tr>
+                                  <td>Google DNS</td>
+                                  <td>2001:4860:4860::8888</td>
+                                  <td>2001:4860:4860::8844</td>
+                                </tr>
+                                <tr>
+                                  <td>Google DNS64 (NAT64 ipv6-to-ipv4)</td>
+                                  <td>2001:4860:4860::6464</td>
+                                  <td></td>
+                                </tr>
+                                <tr>
+                                  <td>Шлюз по-умолчанию</td>
+                                  <td>fe80::1/128</td>
+                                  <td></td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                          <br>
+
+                          <h5>xDSL VPI-VCI</h5>
+                          <table class="table table-bordered table-striped-columns">
+                            <tbody>
+                              <tr>
+                                <td>Byfly - <strong>VPI 0 VCI 33</strong></td>
+                                <td>IPTV  - <strong>VPI 1 VCI 34</strong></td>
+                              </tr>
+                            </tbody>
+                          </table>
+      
+                        </div>
+
+                        <div class="collapse" id="collapseNetworkPrefix">
+                          <p>Префикс сети (нотация CIDR) показывает число единичных бит в маске подсети (от /0 до /32 для IPv4). Например, префикс /24 означает маску 255.255.255.0, где 24 бита отведены под сеть, а 8 бит — под устройства.</p>
+                          Основные маски подсетей IPv4:
+                          <ul class="list-group">
+                            <li class="list-group-item"><strong class="text-primary">/32</strong> — 255.255.255.255 (1 полезных адреса)</li>
+                            <li class="list-group-item"><strong class="text-primary">/31</strong> — 255.255.255.254 (2 полезных адреса)</li>
+                            <li class="list-group-item"><strong class="text-primary">/30</strong> — 255.255.255.252 (2 полезных адреса)</li>
+                            <li class="list-group-item"><strong class="text-primary">/29</strong> — 255.255.255.248 (6 полезных адресов)</li>
+                            <li class="list-group-item"><strong class="text-primary">/28</strong> — 255.255.255.240 (14 полезных адресов)</li>
+                            <li class="list-group-item"><strong class="text-primary">/27</strong> — 255.255.255.224 (30 полезных адресов)</li>
+                            <li class="list-group-item"><strong class="text-primary">/26</strong> — 255.255.255.192 (62 полезных адреса)</li>
+                            <li class="list-group-item"><strong class="text-primary">/25</strong> — 255.255.255.128 (126 полезных адресов)</li>
+                            <li class="list-group-item"><strong class="text-primary">/24</strong> — 255.255.255.0 (254 полезных адреса)</li>
+                          </ul>
+                          <p><a href="https://net-config.com/general-network/ip-subnet-architect/" target="_blank">Расчет сети по префиксу (онлайн)</a></p>
+                        </div>
+
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col-6">
+                              Базовые настройки сетевого адаптера:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCheckLocalIp" role="button" aria-expanded="false" aria-controls="collapseCheckLocalIp">
+                                  <i class="bi bi-chevron-down"></i> Проверить присвоенный IP
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapter" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapter">
+                                  <i class="bi bi-chevron-down"></i> Настройка сетевой на PC
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapterTV" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapterTV">
+                                  <i class="bi bi-chevron-down"></i> Настройка сети на TV
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkNetworkPPPoEconf" role="button" aria-expanded="false" aria-controls="collapseNetworkPPPoEconf">
+                                  <i class="bi bi-chevron-down"></i> Настройка PPPoE
+                                </a>
+                              </span>
+                            </div>
+                            <div class="col-6">
+                              Расширенные настройки сетевого адаптера:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6set" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6set">
+                                  <i class="bi bi-chevron-down"></i> Настройка сетевой для IPv6
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6features" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6features">
+                                  <i class="bi bi-chevron-down"></i> Особенности работы IPv6
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSpeedAndDuplex" role="button" aria-expanded="false" aria-controls="collapseSpeedAndDuplex">
+                                  <i class="bi bi-chevron-down"></i> Настройка авто-согласования (дуплекс)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePPPoE32to29" role="button" aria-expanded="false" aria-controls="collapsePPPoE32to29">
+                                  <i class="bi bi-chevron-down"></i> Настройка блока статических IP под маску /29
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <!-- <div class="col-4">
+                              <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt="">
+                            </div> -->
+                            <div class="col-8">
+                              Физика подключения:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
+                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ45 (сетевой кабель)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
+                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ11 и RJ12 (телефонный кабель)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
+                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы (SC/APC - SC/UPC)
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkPrefix" role="button" aria-expanded="false" aria-controls="collapseNetworkPrefix">
-                            <i class="bi bi-chevron-down"></i> Префиксы сети
-                          </a>
-                          <div class="collapse" id="collapseNetworkPrefix">
-                            <p>Префикс сети (нотация CIDR) показывает число единичных бит в маске подсети (от /0 до /32 для IPv4). Например, префикс /24 означает маску 255.255.255.0, где 24 бита отведены под сеть, а 8 бит — под устройства.</p>
-                            Основные маски подсетей IPv4:
-                            <ul class="list-group">
-                              <li class="list-group-item"><strong class="text-primary">/32</strong> — 255.255.255.255 (1 полезных адреса)</li>
-                              <li class="list-group-item"><strong class="text-primary">/31</strong> — 255.255.255.254 (2 полезных адреса)</li>
-                              <li class="list-group-item"><strong class="text-primary">/30</strong> — 255.255.255.252 (2 полезных адреса)</li>
-                              <li class="list-group-item"><strong class="text-primary">/29</strong> — 255.255.255.248 (6 полезных адресов)</li>
-                              <li class="list-group-item"><strong class="text-primary">/28</strong> — 255.255.255.240 (14 полезных адресов)</li>
-                              <li class="list-group-item"><strong class="text-primary">/27</strong> — 255.255.255.224 (30 полезных адресов)</li>
-                              <li class="list-group-item"><strong class="text-primary">/26</strong> — 255.255.255.192 (62 полезных адреса)</li>
-                              <li class="list-group-item"><strong class="text-primary">/25</strong> — 255.255.255.128 (126 полезных адресов)</li>
-                              <li class="list-group-item"><strong class="text-primary">/24</strong> — 255.255.255.0 (254 полезных адреса)</li>
-                            </ul>
-                            <p><a href="https://net-config.com/general-network/ip-subnet-architect/" target="_blank">Расчет сети по префиксу (онлайн)</a></p>
-                          </div>
-                        </span>
-
-                        Базовые настройки сетевого адаптера:
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCheckLocalIp" role="button" aria-expanded="false" aria-controls="collapseCheckLocalIp">
-                            <i class="bi bi-chevron-down"></i> Проверить присвоенный IP
-                          </a>
                           <div class="collapse" id="collapseCheckLocalIp">
                             <h4>Проверить присвоеный IP на компьютерах и ноутбуках</h4>
                             <h5><i class="bi bi-windows"></i>Windows 10 и Windows 11</h5>
@@ -440,9 +520,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapter" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapter">
-                            <i class="bi bi-chevron-down"></i> Настройка сетевой на PC
-                          </a>
                           <div class="collapse" id="collapseConfigureNetworkAdapter">
                             <h5>Открыть настройки сетевой</h5>
                             <ul class="list-unstyled">
@@ -497,9 +574,6 @@
                         </span>
     
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapterTV" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapterTV">
-                            <i class="bi bi-chevron-down"></i> Настройка сети на TV
-                          </a>
                           <div class="collapse" id="collapseConfigureNetworkAdapterTV">
                                                     
                             <h5>Android TV / Google TV / Яндекс.ТВ (Xiaomi, Sony, Haier, TCL, Philips)</h5>
@@ -553,10 +627,8 @@
                         </span>
     
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkNetworkPPPoEconf" role="button" aria-expanded="false" aria-controls="collapseNetworkPPPoEconf">
-                            <i class="bi bi-chevron-down"></i> Настройка PPPoE
-                          </a>
                           <div class="collapse" id="collapseNetworkNetworkPPPoEconf">
+                            <h5>Настройка PPPoE</h5>
                             <p>
                               Универсальная инструкция для большинства роутеров (TP-Link, Keenetic, ASUS, Tenda и другие). 
                               Подходит для любого роутера с функцией подключения по PPPoE - пункты меню могут отличаться, ориентируйтесь на смысл.
@@ -631,11 +703,7 @@
                           </div>
                         </span>
 
-                        Расширенные настройки сетевого адаптера:
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6set" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6set">
-                            <i class="bi bi-chevron-down"></i> Настройка сетевой для IPv6
-                          </a>
                           <div class="collapse" id="collapseNetworkIpv6set">
                             Обозначения:
                             <ul>
@@ -681,40 +749,35 @@
                             </ul>
                           </div>
                         </span>
-
-                        <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6features" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6features">
-                          <i class="bi bi-chevron-down"></i> Особенности работы IPv6
-                        </a>
-                        <div class="collapse" id="collapseNetworkIpv6features">
-                          Особенности работы IPv6:
-                          <ul>
-                            <li>
-                              При подключении услуги «Статический IPv6 адрес» выделяется статическая подсеть IPv6 с префиксом /56, в которую можно подключить до 2 в 72 степени устройств (4 секстиллиона), 
-                              каждое из которых будет иметь выделенные статические IPv6-адреса в интернете. Абонентам будет доступно использование одновременно протоколов IPv4 и IPv6, по технологии DualStack.
-                            </li>
-                            <li>
-                              Настройка DHCP в IPv6 отличается от старого IPv4 тем, что в нем нет привычного NAT, адреса состоят из 128 бит (8 групп шестнадцатеричных чисел), 
-                              а устройства умеют настраиваться сами с помощью автоконфигурации (SLAAC) или DHCPv6. 
-                              Для корректной работы удаленных сервисов необходимо вручную задать адрес из пула, иначе после перезагрузки оно получит другой IPv6 адрес.
-                            </li>
-                            <li>
-                              В IPv6 не нужно пробрасывать порты на роутере, такого явления в IPv6 нет. Все IPv6 адреса, которые получают устройства в локальной сети глобально маршрутизируемы. 
-                              Однако необходимые для работы порты должны быть открыты на вашем клиентском устройстве (могут быть заблокированны брандмаузером либо firewall)</li>
-                          </ul>
-
-                          <p>При использовании IPv6-адреса в URL необходимо заключать адрес в квадратные скобки:<br><a href="http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]/" target="_blank">http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]/</a></p>
-                          <p>Если необходимо указать порт, то он пишется после скобок:<br><a href="http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]:8080/" target="_blank">http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]:8080/</a></p>
-                          
-                          <ul class="list-unstyled">
-                            <li><a href="https://habr.com/ru/articles/192164/" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Практика IPv6 — домашняя сеть</a></li>
-                          </ul>
-                        </div>
-                      </span>
+                        
+                        <span class="d-block">
+                          <div class="collapse" id="collapseNetworkIpv6features">
+                            Особенности работы IPv6:
+                            <ul>
+                              <li>
+                                При подключении услуги «Статический IPv6 адрес» выделяется статическая подсеть IPv6 с префиксом /56, в которую можно подключить до 2 в 72 степени устройств (4 секстиллиона), 
+                                каждое из которых будет иметь выделенные статические IPv6-адреса в интернете. Абонентам будет доступно использование одновременно протоколов IPv4 и IPv6, по технологии DualStack.
+                              </li>
+                              <li>
+                                Настройка DHCP в IPv6 отличается от старого IPv4 тем, что в нем нет привычного NAT, адреса состоят из 128 бит (8 групп шестнадцатеричных чисел), 
+                                а устройства умеют настраиваться сами с помощью автоконфигурации (SLAAC) или DHCPv6. 
+                                Для корректной работы удаленных сервисов необходимо вручную задать адрес из пула, иначе после перезагрузки оно получит другой IPv6 адрес.
+                              </li>
+                              <li>
+                                В IPv6 не нужно пробрасывать порты на роутере, такого явления в IPv6 нет. Все IPv6 адреса, которые получают устройства в локальной сети глобально маршрутизируемы. 
+                                Однако необходимые для работы порты должны быть открыты на вашем клиентском устройстве (могут быть заблокированны брандмаузером либо firewall)</li>
+                            </ul>
+  
+                            <p>При использовании IPv6-адреса в URL необходимо заключать адрес в квадратные скобки:<br><a href="http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]/" target="_blank">http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]/</a></p>
+                            <p>Если необходимо указать порт, то он пишется после скобок:<br><a href="http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]:8080/" target="_blank">http://[2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d]:8080/</a></p>
+                            
+                            <ul class="list-unstyled">
+                              <li><a href="https://habr.com/ru/articles/192164/" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Практика IPv6 — домашняя сеть</a></li>
+                            </ul>
+                          </div>
+                        </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSpeedAndDuplex" role="button" aria-expanded="false" aria-controls="collapseSpeedAndDuplex">
-                            <i class="bi bi-chevron-down"></i> Настройка авто-согласования (дуплекс)
-                          </a>
                           <div class="collapse" id="collapseSpeedAndDuplex">
                             <a href="../assets/img/faq/Speed-and-Duplex.jpg" target="_blank"><img src="../assets/img/faq/Speed-and-Duplex.jpg" class="img-fluid" alt=""></a>
                             <p>
@@ -734,9 +797,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePPPoE32to29" role="button" aria-expanded="false" aria-controls="collapsePPPoE32to29">
-                            <i class="bi bi-chevron-down"></i> Настройка блока статических IP под маску /29
-                          </a>
                           <div class="collapse" id="collapsePPPoE32to29">
                            <p>
                             <a href="../assets/img/faq/PPPoE-32-29.jpg" target="_blank"><img src="../assets/img/faq/PPPoE-32-29.jpg" class="img-fluid" alt=""></a>
@@ -755,86 +815,172 @@
                           </div>
                         </span>
 
-                      </div>
-                    </div>
-
-                    <div class="card">
-                      <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
-                        <h3 class="card-title fs-4"><i class="bi bi-gear"></i> Прочие настройки сети</h3>
-                      </div>
-                      <div class="card-body">
-                        VPN:
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
-                            <i class="bi bi-chevron-down"></i> Не работает VPN 
-                          </a>
-                          <div class="collapse" id="collapseVPNFail">
+                          <div class="collapse" id="collapseCableConnectorsRJ45">
+                            <h4 class="text-center">Сетевой кабель (RJ-45)</h4>
+                            <p>
+                            Для <a href="https://lan1.by/3831">обжатия сетевого кабеля</a> (витой пары) в коннектор RJ-45 используется <a href="https://ru.wikipedia.org/wiki/TIA/EIA-568-B">стандарт T568B (Прямое обжатие)</a>.
+                            Прямой обжим (Straight-through) Применяется для соединения разных типов устройств
+                            (например, компьютер – роутер, роутер – телевизор, ПК – коммутатор). 
+                            </p>
+                            <p>
+                            Отсчет контактов всегда ведется слева направо, если держать коннектор пластиковой защелкой-фиксатором вниз, а медными контактами к себе. Оба конца кабеля обжимаются абсолютно одинаково.
+                            </p>
+                            <p>
+                            <a href="https://lan1.by/wp-content/uploads/4-2.jpg">Стандарт T568B (Рекомендуемый)</a>: бело-зеленый, зеленый, бело-оранжевый, синий, бело-синий, оранжевый, бело-коричневый, коричневый. 
+                            Другая сторона имеет такой же порядок контактов. Лучше всего использовать это вариант.
+                            </p>     
+
+                            Категория (Cat. / CAT): Определяет пропускную способность и частоту:
                             <ul>
-                              <li>Сначала зафиксируйте масштабность вопроса с VPN: речь идет об одном или нескольких (всех) пользователях, которые не могут обмениваться данными.</li>
-                              <li>Если вопрос наблюдается локально у одного или выборочных абонентов, рекомендуем проверить настройки оборудования этих пользователей. </li>
-                              <li>Если проблема наблюдается у всех пользователей, и Вы используете схему с маршрутизатором и/или сервером доступа, рекомендуем Вам проверить корректность настроек данного оборудования.</li>
-                              <li>Проверьте сетевую связанность: рекомендуем выполнить команду ping и tracert (traceroute) с одной точки до другой, между которыми должен происходить обмен данными, и наоборот. Если подключение пользователей происходит через маршрутизатор к серверу, то эти же команды к адресу сервера и наоборот.</li>
+                              <li>Cat.5e: Частота 100 МГц, скорость до 1 Гбит/с, длина до 100 м.</li>
+                              <li>Cat.6: Частота 250 МГц, скорость до 10 Гбит/с (на длине до 55 м).</li>
+                              <li>Cat.6a / Cat.7: Частота 500–600 МГц, скорость до 10 Гбит/с на полный метр.</li>
                             </ul>
-                           Проверить доступность точки: На ноутбуке/компьютере нажимаем сочетание двух клавиш Win + R. В появившемся окне пишем команду cmd. В окне командной строки вводим команду ping X.Х.Х.Х (адрес точки). Нажимаем клавишу Enter.
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
                           </div>
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
-                            <i class="bi bi-chevron-down"></i> Настройка сети под VPN 
-                          </a>
-                          <div class="collapse" id="collapseVPNethconfig">
-                            <ul>
-                              <li>CE — Customer Edge router — граничный маршрутизатор клиента, который подключен в сеть провайдера.</li>
-                              <li>PE — Provider Edge router — граничный маршрутизатор провайдера. Собственно к нему и подключаются CE. </li>
-                            </ul>
+                          <div class="collapse" id="collapseCableConnectorsRJ12">
+                            <h4 class="text-center">Телефонный кабель (RJ-11/12)</h4>
+                            <p>
+                              <a href="https://wifigid.ru/poleznoe-i-interesnoe/obzhim-telefonnogo-kabelya-2-4-zhily">Схема обжима телефонного кабеля</a> зависит от количества жил: для стандартного аналогового телефона используются два средних контакта разъема RJ-11 (контакты №3 и №4),
+                              порядок цветов роли не играет, а для четырехжильного кабеля жилы подключаются в разъемы RJ-14 по порядку в центральные каналы:
+                              <ul>
+                                <li>2 жилы (разъем RJ-11, 4P4C или 6P2C): проводники вставляются строго в два центральных гнезда коннектора (номера 3 и 4). Цвета значения не имеют.</li>
+                                <li>4 жилы (разъем RJ-14, 6P4C): задействуются четыре центральных контакта (со второго по пятый), жилы раскладываются по порядку слева направо зеркально на обоих концах кабеля.</li>
+                              </ul>
+                            </p>
                             
-                            Настройки под VPN:
+                            При маркировке кабелей используют следующие обозначения:
                             <ul>
-                              <li>В поле "IP address" вводим значение CE</li>
-                              <li>в поле "Default gateway" вводим значение PE</li>
-                              <li>Подобрать маску подсети с помощью <a href="https://ip-calculator.ru">IP-калькулятора</a></li>
-                              <li>VLAN ID - 70</li>
-                              <li>802.1p - 3</li>
-                              <li>MTU - 1492</li>
-                              <li>IP Acquisition Mode - Static</li>
-                              <li>Выключаем Firewall на модеме БТК
-                                <ul>
-                                  <li>ZTE: Security - Firewall и в выпадающем списке Firewall level выбрать low</li>
-                                  <li>HUAWEI: Advanced - Firewall - Firewall level - Off</li>
-                                </ul>
-                              </li>
-                              <li>ACL - Service type: ICMP - Acess direction: WAN - Submit</li> 
-                            </ul>
-                            
-                            Специфичные параметры для ADSL:
-                            <ul>
-                              <li>VPI/VCI: 0/33</li>
-                              <li>Link type: IP</li>
-                              <li>IP type: Static</li>
-                              <li>Enable NAT - отключаем</li>
-                            </ul>
-                            
-                            <blockquote>
-                              Внимание! Для доступа к <a href="https://nces.by/helpdesk_reg/#%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8">системе НЦЭС</a> через VPN-канал на рабочем месте пользователя необходимо предварительно добавить запись 10.103.1.195 support.nces.by в конец файла: для пользователей Windows - файл %windir%\System32\drivers\etc\hosts, для пользователей Linux - файл /etc/hosts
-                            </blockquote>
-                            Статьи:
-                            <ul class="list-unstyled">
-                              <li><a href="https://lan1.by/5087">Настройка VPN на HUAWEI HG8245A</a></li>
-                              <li><a href="https://lan1.by/2169">Настройка VPN на модеме ZXHN H208N</a></li>
+                              <li>TP (Twisted Pair) – тип скрутки, витая пара.</li>
+                              <li>U (Unshielded) – защитный экран отсутствует.</li>
+                              <li>F (Foiled) – в качестве экрана используется фольга.</li>
+                              <li>S (Shielded) – в качестве экрана используется проволочная оплетка.</li>
                             </ul>
 
-                            Документация по VPN на Nextcloud:
-                            <ul class="list-unstyled">
-                              <li><a href="https://chat.datacenter.by/index.php/f/1465469" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Настройка VPN (БТК)</a></li>                           
-                            </ul>
-
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
                           </div>
                         </span>
-                          
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsPON">
+                            <h4 class="text-center">Оптоволоконный кабель (SC/APC - SC/UPC)</h4>
+                            <a href="../assets/img/faq/PON-Cable-SC.jpg" target="_blank"><img src="../assets/img/faq/PON-Cable-SC.jpg" class="img-fluid" alt=""></a>
+                            <p>
+                              Основная разница между оптическими коннекторами SC UPC и SC APC заключается в типе полировки торца оптоволокна, определяющей величину отраженного сигнала. 
+                              Разъемы SC UPC отполированы прямо, а SC APC — под углом 8°, из-за чего они имеют разную форму, цвет и область применения. Коннекторы SC UPC и SC APC физически нельзя соединять между собой. 
+                              Их стыковка приведет к повреждению обоих коннекторов и сильному падению мощности сигнала.
+                            </p>
+                            <p>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-success">SC/APC</span> самый распостранненный тип подключения (ZTE, TS4224, MA670)<br>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-primary">SC/UPC</span> в осноновном применяется для терминалов HUAWEI<br>
+                              <a href="https://chat.datacenter.by/index.php/f/1470313" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Визуальное сравнение патч-кордов SC/APC и SC/UPC</a>
+                            </p>
+  
+                            <p>
+                              Расшифровка:
+                              <ul>
+                                <li>Тип разъемов: SC — квадратные пластиковые коннекторы.</li>
+                                <li>Тип полировки: APC либо UPC (обозначается зеленым цветом для APC либо синим для UPC).</li>
+                                <li>Тип волокна: Одномодовое (Single Mode — SM), стандарт G.657.A1 или G.657.A2 (устойчивое к изгибам, что критично для квартирной разводки).
+                                <li>Конструкция: Simplex (одинарный кабель, передача идет по одному волокну).</li>
+                              </ul>
+                            </p>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <!-- <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt=""> -->
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsRJ45">
+                            <h4 class="text-center">Сетевой кабель (RJ-45)</h4>
+                            <p>
+                            Для <a href="https://lan1.by/3831">обжатия сетевого кабеля</a> (витой пары) в коннектор RJ-45 используется <a href="https://ru.wikipedia.org/wiki/TIA/EIA-568-B">стандарт T568B (Прямое обжатие)</a>.
+                            Прямой обжим (Straight-through) Применяется для соединения разных типов устройств
+                            (например, компьютер – роутер, роутер – телевизор, ПК – коммутатор). 
+                            </p>
+                            <p>
+                            Отсчет контактов всегда ведется слева направо, если держать коннектор пластиковой защелкой-фиксатором вниз, а медными контактами к себе. Оба конца кабеля обжимаются абсолютно одинаково.
+                            </p>
+                            <p>
+                            <a href="https://lan1.by/wp-content/uploads/4-2.jpg">Стандарт T568B (Рекомендуемый)</a>: бело-зеленый, зеленый, бело-оранжевый, синий, бело-синий, оранжевый, бело-коричневый, коричневый. 
+                            Другая сторона имеет такой же порядок контактов. Лучше всего использовать это вариант.
+                            </p>     
+
+                            Категория (Cat. / CAT): Определяет пропускную способность и частоту:
+                            <ul>
+                              <li>Cat.5e: Частота 100 МГц, скорость до 1 Гбит/с, длина до 100 м.</li>
+                              <li>Cat.6: Частота 250 МГц, скорость до 10 Гбит/с (на длине до 55 м).</li>
+                              <li>Cat.6a / Cat.7: Частота 500–600 МГц, скорость до 10 Гбит/с на полный метр.</li>
+                            </ul>
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsRJ12">
+                            <h4 class="text-center">Телефонный кабель (RJ-11/12)</h4>
+                            <p>
+                              <a href="https://wifigid.ru/poleznoe-i-interesnoe/obzhim-telefonnogo-kabelya-2-4-zhily">Схема обжима телефонного кабеля</a> зависит от количества жил: для стандартного аналогового телефона используются два средних контакта разъема RJ-11 (контакты №3 и №4),
+                              порядок цветов роли не играет, а для четырехжильного кабеля жилы подключаются в разъемы RJ-14 по порядку в центральные каналы:
+                              <ul>
+                                <li>2 жилы (разъем RJ-11, 4P4C или 6P2C): проводники вставляются строго в два центральных гнезда коннектора (номера 3 и 4). Цвета значения не имеют.</li>
+                                <li>4 жилы (разъем RJ-14, 6P4C): задействуются четыре центральных контакта (со второго по пятый), жилы раскладываются по порядку слева направо зеркально на обоих концах кабеля.</li>
+                              </ul>
+                            </p>
+                            
+                            При маркировке кабелей используют следующие обозначения:
+                            <ul>
+                              <li>TP (Twisted Pair) – тип скрутки, витая пара.</li>
+                              <li>U (Unshielded) – защитный экран отсутствует.</li>
+                              <li>F (Foiled) – в качестве экрана используется фольга.</li>
+                              <li>S (Shielded) – в качестве экрана используется проволочная оплетка.</li>
+                            </ul>
+
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsPON">
+                            <h4 class="text-center">Оптоволоконный кабель (SC/APC - SC/UPC)</h4>
+                            <a href="../assets/img/faq/PON-Cable-SC.jpg" target="_blank"><img src="../assets/img/faq/PON-Cable-SC.jpg" class="img-fluid" alt=""></a>
+                            <p>
+                              Основная разница между оптическими коннекторами SC UPC и SC APC заключается в типе полировки торца оптоволокна, определяющей величину отраженного сигнала. 
+                              Разъемы SC UPC отполированы прямо, а SC APC — под углом 8°, из-за чего они имеют разную форму, цвет и область применения. Коннекторы SC UPC и SC APC физически нельзя соединять между собой. 
+                              Их стыковка приведет к повреждению обоих коннекторов и сильному падению мощности сигнала.
+                            </p>
+                            <p>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-success">SC/APC</span> самый распостранненный тип подключения (ZTE, TS4224, MA670)<br>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-primary">SC/UPC</span> в осноновном применяется для терминалов HUAWEI<br>
+                              <a href="https://chat.datacenter.by/index.php/f/1470313" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Визуальное сравнение патч-кордов SC/APC и SC/UPC</a>
+                            </p>
+  
+                            <p>
+                              Расшифровка:
+                              <ul>
+                                <li>Тип разъемов: SC — квадратные пластиковые коннекторы.</li>
+                                <li>Тип полировки: APC либо UPC (обозначается зеленым цветом для APC либо синим для UPC).</li>
+                                <li>Тип волокна: Одномодовое (Single Mode — SM), стандарт G.657.A1 или G.657.A2 (устойчивое к изгибам, что критично для квартирной разводки).
+                                <li>Конструкция: Simplex (одинарный кабель, передача идет по одному волокну).</li>
+                              </ul>
+                            </p>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
                       </div>
                     </div>
-
+                    
+                  </div>
+                  
+                  <div class="col-sm-5 mb-3 mb-sm-3">
                     <div class="card">
                       <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
                         <h3 class="fs-4 card-title"><i class="bi bi-wrench-adjustable"></i> Решение проблем с подключением</h3>
@@ -842,7 +988,7 @@
                       <div class="card-body">
                         <span class="d-block">
                           <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseModemWebInterface" role="button" aria-expanded="false" aria-controls="collapseModemWebInterface">
-                            <i class="bi bi-chevron-down"></i> Если не заходит в веб-интерфейс
+                            <i class="bi bi-chevron-down"></i> Если не заходит в веб-интерфейс модема
                           </a>
                           <div class="collapse" id="collapseModemWebInterface">
                             <ul>
@@ -855,8 +1001,31 @@
                         </span>
 
                         <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHalfDuplex" role="button" aria-expanded="false" aria-controls="collapseHalfDuplex">
+                            <i class="bi bi-chevron-down"></i> Скорость не поднимается выше 100 Мбит-с
+                          </a>
+                          <div class="collapse" id="collapseHalfDuplex">
+                            Возможные причины:
+                            <ul>
+                              <li>
+                                Сетевой кабель. Используется кабель с 4 жилами вместо 8, или повреждена одна из жил (для 1 Гбит/с нужны все 8 контактов).
+                                Проверьте, сколько жил обжато в коннекторе RJ-45. Если видно только 4 проводника (оранжевую и зеленую пары), гигабита не будет.
+                              </li>
+                              <li>
+                                Сетевая карта. В настройках драйвера включено ограничение (Speed & Duplex), либо старый порт на ПК. 
+                                В Диспетчере устройств, найдите вашу сетевую карту, перейдите в её свойства, вкладку «Дополнительно» (Advanced) и найдите параметр Speed & Duplex (Скорость и дуплекс) — значение должно стоять 1.0 Gbps Full Duplex или Автосогласование (Auto Negotiation).
+                              </li>
+                              <li>
+                                Розетки и патч-корды. Промежуточные ethernet розетки, соединители, PLC адаптеры могут обрывать передачу данных.
+                                Замените патч-корд (кабель от роутера до ПК) на заведомо исправный фабричный кабель категории 5e или выше, где обжаты все 8 контактов и подключитесь напрямую в модем
+                              </li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
                           <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseResetNetwork" role="button" aria-expanded="false" aria-controls="collapseResetNetwork">
-                            <i class="bi bi-chevron-down"></i> Сброс сети
+                            <i class="bi bi-chevron-down"></i> Сброс сети (Windows)
                           </a>
                           <div class="collapse" id="collapseResetNetwork">
                             <p>
@@ -888,142 +1057,9 @@
                           </div>
                         </span>
 
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkAddressTranslation" role="button" aria-expanded="false" aria-controls="collapseNetworkAddressTranslation">
-                            <i class="bi bi-chevron-down"></i> NAT (Network Address Translation)   
-                          </a>
-                          <div class="collapse" id="collapseNetworkAddressTranslation">
-                            <p>
-                              NAT (Network Address Translation) — это технология, позволяющая преобразовывать внешние запросы из глобальной сети во внутренние запросы в локальной сети и наоборот.
-                              Технически NAT подменяет IP-адреса и порты в пакетах данных. Однако важно понимать, что NAT — это не какая-то программная утилита, а своего рода подход или концепция.
-                            </p>
-                            <p>В зависимости от направления, NAT можно разделить на два типа:</p>
-                            <ul>
-                              <li>SNAT (Source NAT). Подмена IP-адреса в исходящих пакетах</li>
-                              <li>DNAT (Destination NAT). Подмена IP-адреса во входящих пакетах</li>
-                            </ul>
-                            <p>
-                              Серый IP-адрес принадлежит к диапазонам, выделенным для локальных сетей. Он не виден из глобального интернета. 
-                              Провайдеры используют технологию NAT (Network Address Translation), чтобы подключать тысячи абонентов к интернету через один общий белый IP-адрес. 
-                              Несмотря на то, что NAT защищает локальную сеть от внешнего доступа, он также требует проброса портов для всех входящих соединений.
-                            </p>
-                            
-                            <p>
-                              <a href="https://datatracker.ietf.org/doc/html/draft-donley-nat444-impacts-01#page-4">NAT операторского класса</a>, или CGN, здесь и далее, решает проблему IP-адресации для интернет-провайдеров, но вызывает множество проблем для их клиентов. 
-                              Эти проблемы вызваны тем, что CGN по сути прерывает то, что должно быть сквозными соединениями, например, при подключении к удаленному компьютеру. 
-                            </p>
-
-                            <p>
-                              IP-адрес за NAT будет находиться в диапазоне 100.64.0.0 - 100.127.255.255. Этот блок адресов отведен для "частных" сетей, таких как интернет-провайдеры.
-                              Вы сможете запросить статический IP-адрес у своего интернет-провайдера, чтобы избежать проблем с подключением. 
-                            </p>
-
-                            <h4>Double-NAT (Двойной NAT)</h4>
-                            <p>
-                              Double-NAT — это сценарий, в котором несколько маршрутизаторов в сети предоставляют услуги трансляции сетевых адресов (NAT).
-                              Типичным примером является кабельный модем или модем DSL, подключенный к маршрутизатору Wi-Fi. И модем, и маршрутизатор имеют включенный NAT, а компьютеры локальной сети подключены к маршрутизатору. 
-                              Даже если на маршрутизаторе настроена переадресация портов, компьютер недоступен из Интернета, поскольку маршрутизатор не имеет публичного IP-адреса а только частный IP-адрес в локальной (внутренней) сети модема.
-                              Существует несколько возможных способов решения этой проблемы. Для определения того, какое решение подходит для ваших конкретных обстоятельств, требуется конкретная конфигурация сети. 
-                            </p>
-                            Возможные решения:
-                            <ul>
-                              <li>
-                                Используйте маршрутизатор в режиме моста.Режим моста отключает службы NAT и DHCP маршрутизатора.
-                                Обратите внимание, что некоторые маршрутизаторы не включают режим моста; вместо этого они просто позволяют вам напрямую отключать службы NAT и DHCP. 
-                                Другие могут вообще не позволять вам отключать службы NAT и DHCP.
-                                Если маршрутизатор должен работать в режиме моста, вы должны настроить модем для предоставления служб переадресации портов.
-                                Примечание: Некоторые маршрутизаторы называют режим моста режимом точки доступа.
-                              </li>
-                              <li>
-                                Добавьте маршрутизатор в DMZ модема. Маршрутизаторы обычно предоставляют функцию, называемую DMZ (демилитаризованная зона). 
-                                Эта функция позволяет выбрать один компьютер, на который будет перенаправляться весь сетевой трафик. 
-                                Если ваш модем поддерживает DMZ, это может быть лучшим решением для вас.
-
-                                Найдите WAN-адрес (внешний) маршрутизатора. Вы можете найти его, войдя в интерфейс администратора маршрутизатора и проверив страницу состояния.
-                                Войдите в интерфейс администратора модема, найдите настройки DMZ и введите WAN-адрес маршрутизатора.
-                              </li>
-                              <li>
-                                Переадресация порта модема 5900 (или 22) на маршрутизатор
-                                Это решение похоже на решение 3, за исключением того, что вместо помещения маршрутизатора в DMZ модема переадресуется только один порт.
-                                Найдите WAN-адрес маршрутизатора (внешний). Вы можете узнать его, войдя в интерфейс администратора маршрутизатора и проверив страницу состояния.
-                                Войдите в интерфейс администратора модема. Укажите WAN-адрес маршрутизатора в качестве адреса, на который следует переадресовывать порт 5900 или порт 22 (протокол TCP).
-                              </li>
-                            </ul>
-
-                            <h4>Типы трансляторов сетевых адресов (NAT)</h4>
-
-                            Трансляторы адресов подразделяются на 4 типа:
-                            <ol>
-                              <li>Symmetric NAT</li>
-                              <li>Full Cone NAT</li>
-                              <li>Address Restricted Cone NAT (он же Restricted NAT)</li>
-                              <li>Port Restricted Cone NAT (или Port Restricted NAT)</li>
-                            </ol>
-                            <p>
-                              В первых трех типах NATа разные IP-адреса внешней сети могут взаимодействовать с адресом из локальной сети используя один и тот же внешний порт. Четвертый тип, для каждого адреса и порта использует отдельный внешний порт.
-                              NATы не имеют статической таблицы соответствия адресов и портов. Отображение открывается, когда первый пакет посылается из локальной сети наружу через NAT и действует определенный промежуток времени (как правило, 1-3 минуты), если пакеты через этот порт не проходят, то порт удаляется из таблицы соответствия. Обычно NAT распределяют внешние порты динамически, используется диапазон выше 1024.
-                            </p>
-
-                            <ol>
-                              <li>
-                                <h5>Symmetric NAT</h5>
-                                <p>
-                                 До недавнего времени это была наиболее распространённая реализация. Его характерная особенность – в таблице NAT маппинг, адреса жёстко привязаны 
-                                 к адресу назначения, который был указан в исходящем пакете. При указанной реализации NAT в нашем примере хост 192.168.0.141 
-                                 получит оттранслированные входящие UDP-пакеты только от хоста назначения 1.2.3.4 и строго с портом источника 53 и портом назначения 1053 – ни от кого более. 
-                                 Пакеты от других хостов, даже если указанные в пакете адрес назначения и порт назначения присутствуют в таблице NAT, будут уничтожаться маршрутизатором. 
-                                 Это наиболее параноидальная реализация NAT, обеспечивающая более высокую безопасность для хостов локальной сети, 
-                                 но в некоторых случаях сильно усложняющая жизнь системных администраторов.
-                                </p>
-                              </li>
-                              <li>
-                                <h5>Full Cone NAT</h5>
-                                <p>
-                                  Эта реализация NAT – полная противоположность предыдущей. При Full Cone NAT входящие пакеты от любого внешнего хоста будут оттранслированы и переправлены 
-                                  соответствующему хосту в локальной сети, если в таблице NAT присутствует соответствующая запись. Более того, номер порта источника в этом случае тоже не 
-                                  имеет значения – он может быть и 53, и 54, и вообще каким угодно. Например, если некое приложение, запущенное на компьютере в локальной сети, 
-                                  инициировало получение пакетов UDP от внешнего хоста 1.2.3.4 на локальный порт 4444, то пакеты UDP для этого приложения смогут слать также и 1.2.3.5, и 1.2.3.6,
-                                  и вообще все до тех пор, пока запись в таблице NAT не будет по какой-либо причине удалена. 
-                                  Ещё раз: в этой реализации NAT во входящих пакетах проверяется только транспортный протокол, адрес назначения и порт назначения,
-                                  адрес и порт источника значения не имеют.
-                                </p>
-                              </li>
-                              <li>
-                                <h5>Address Restricted Cone NAT (он же Restricted NAT)</h5>
-                                <p>
-                                  Эта реализация занимает промежуточное положение между Symmetric и Full Cone реализациями NAT – маршрутизатор будет транслировать входящие пакеты только
-                                   с определенного адреса источника (в нашем случае 1.2.3.4), но номер порта источника при этом может быть любым.
-                                </p>
-                              </li>
-                              <li>  
-                                <h5>Port Restricted Cone NAT (или Port Restricted NAT)</h5>
-                                <p>
-                                  То же, что и Address Restricted Cone NAT, но в этом случае маршрутизатор обращает внимание на соответствие номера порта источника и не обращает внимания
-                                   на адрес источника. В нашем примере маршрутизатор будет транслировать входящие пакеты с любым адресом источника, но порт источника при этом обязан быть 53,
-                                    в противном случае пакет будет уничтожен маршрутизатором. 
-                                </p>
-                              </li>
-                            </ol>
-
-                            <h4>Настройка динамического DNS (DDNS)</h4>
-                            <p>
-                              Если у вас белый, но динамический IP-адрес, он будет регулярно меняться. Чтобы не узнавать его заново перед каждым подключением, используется технология DDNS. 
-                              Она присваивает вашему роутеру постоянное доменное имя (например, myhome.keenetic.link или myhome.ddns.net). 
-                              Роутер автоматически сообщает серверу DDNS о смене своего IP-адреса, и доменное имя всегда указывает на актуальный адрес домашней сети.
-                              Для настройки DDNS зайдите в веб-интерфейс роутера в раздел «Динамический DNS» («DDNS»). Обратите внимание на встроенные бесплатные сервисы от производителя роутера.
-                            </p>
-
-                            <p>Подробнее:</p>
-                            <ul>
-                              <li><a href="https://habr.com/ru/articles/583172/">NAT (Network Address Translation) для новичков</a></li>
-                              <li><a href="https://netflow.by/blog/inet-setup/4669-rukovodstvo-po-nat-v-mikrotik-perevod-ofitsialnogo-wiki">Руководство по NAT в MikroTik. Перевод WiKi </a></li>
-                            </ul>
-                          </div>
-                        </span>
-
                         <span class="d-block">  
                           <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemDevices" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemDevices">
-                            <i class="bi bi-chevron-down"></i> Поиск проблемных устройств в сети
+                            <i class="bi bi-chevron-down"></i> Поиск устройств перегружающих канал доступа
                           </a>
                           <div class="collapse" id="collapseNetworkProblemDevices">
                             <h5>Загрузка канала</h5>
@@ -1055,8 +1091,14 @@
                                 Аналоги <a href="https://www.nirsoft.net/utils/cports.html">CurrPorts</a> и <a href="https://www.nirsoft.net/utils/network_traffic_view.html">NetworkTrafficView</a>.  
                               </li>
                             </ul>
+                          </div>
+                        </span>
 
-                            <h5>Коллизии MAC-адресов</h5>
+                        <span class="d-block">  
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemMacflood" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemMacflood">
+                            <i class="bi bi-chevron-down"></i> Коллизии MAC-адресов и MAC-flood
+                          </a>
+                          <div class="collapse" id="collapseNetworkProblemMacflood">
                             <p>
                               <a hre="https://habr.com/ru/articles/155265/">Коллизии MAC-адресов</a> — это ситуации, когда двум устройствам в одной сети присвоен одинаковый физический адрес. 
                               Это нарушает маршрутизацию пакетов, вызывает перебои со связью, внезапные обрывы соединений или полную блокировку доступа к интернету.
@@ -1077,8 +1119,14 @@
                                 Если в один момент в VLAN приходит слишком много случайных адресов, адреса могут "накладываться" друг на друга в памяти коммутатора, что приводит к потере пакетов.
                               </li>
                             </ul>
+                          </div>
+                        </span>
 
-                            <h5>Аномальный траффик</h5>
+                        <span class="d-block">  
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemTraffic" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemTraffic">
+                            <i class="bi bi-chevron-down"></i> Поиск аномального траффика
+                          </a>
+                          <div class="collapse" id="collapseNetworkProblemTraffic">
                             <p>
                               При отправке с пользовательского оборудования в секунду более 10 пакетов широковещательного (broadcast) трафика или 10 пакетов, 
                               отправленных по адресу групповой рассылки (multicast), на несколько секунд на порту "замораживается" весь трафик - не принимается и не передается. 
@@ -1119,15 +1167,15 @@
                               </li>
                               
                               <li>
-                                Режим сети <i class="bi bi-apple"></i>iPhone: Настройки – Сотовая связь – Параметры данных – Голос и данные – 3G.<br> 
-                                Режим сети <i class="bi bi-android"></i>Android: Настройки – Сотовая связь – Параметры данных – Голос и данные – 3G.<br>
-                                Внимание: Путь может несколько отличаться в зависимости от модели телефона.
+                                Режим сети <i class="bi bi-apple"></i>iPhone:<br>Настройки – Сотовая связь – Параметры данных – Голос и данные – 3G.<br> 
+                                Режим сети <i class="bi bi-android"></i>Android:<br>Настройки – Сотовая связь – Параметры данных – Голос и данные – 3G.<br>
+                                <blockquote>Внимание: Путь может несколько отличаться в зависимости от модели телефона.</blockquote> 
                               </li>
   
                               <li>
                                 Восстановите настройки Интернета по умолчанию на вашем устройстве, выполнив следующие действия:<br>
                                 Для устройств на ОС <i class="bi bi-android"></i>Android: Настройки – SIM-карты и мобильные сети. Далее выбираем нужную SIM-карту и нажимаем на нее. Затем открываем Точки доступа APN – Сбросить.<br>
-                                * Путь в настройках может немного отличаться в зависимости от модели телефона.
+                                <blockquote>* Путь в настройках может немного отличаться в зависимости от модели телефона.</blockquote>
                               </li>
                             </ul>
                           </div>
@@ -1196,23 +1244,153 @@
                           </div>
                         </span>
 
+                        VPN:
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
+                            <i class="bi bi-chevron-down"></i> Не работает VPN 
+                          </a>
+                          <div class="collapse" id="collapseVPNFail">
+                            <ul>
+                              <li>Сначала зафиксируйте масштабность вопроса с VPN: речь идет об одном или нескольких (всех) пользователях, которые не могут обмениваться данными.</li>
+                              <li>Если вопрос наблюдается локально у одного или выборочных абонентов, рекомендуем проверить настройки оборудования этих пользователей. </li>
+                              <li>Если проблема наблюдается у всех пользователей, и Вы используете схему с маршрутизатором и/или сервером доступа, рекомендуем Вам проверить корректность настроек данного оборудования.</li>
+                              <li>Проверьте сетевую связанность: рекомендуем выполнить команду ping и tracert (traceroute) с одной точки до другой, между которыми должен происходить обмен данными, и наоборот. Если подключение пользователей происходит через маршрутизатор к серверу, то эти же команды к адресу сервера и наоборот.</li>
+                            </ul>
+                           Проверить доступность точки: На ноутбуке/компьютере нажимаем сочетание двух клавиш Win + R. В появившемся окне пишем команду cmd. В окне командной строки вводим команду ping X.Х.Х.Х (адрес точки). Нажимаем клавишу Enter.
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
+                            <i class="bi bi-chevron-down"></i> Настройка сети под VPN 
+                          </a>
+                          <div class="collapse" id="collapseVPNethconfig">
+                            <ul>
+                              <li>CE — Customer Edge router — граничный маршрутизатор клиента, который подключен в сеть провайдера.</li>
+                              <li>PE — Provider Edge router — граничный маршрутизатор провайдера. Собственно к нему и подключаются CE. </li>
+                            </ul>
+                            
+                            Настройки под VPN:
+                            <ul>
+                              <li>В поле "IP address" вводим значение CE</li>
+                              <li>в поле "Default gateway" вводим значение PE</li>
+                              <li>Подобрать маску подсети с помощью <a href="https://ip-calculator.ru">IP-калькулятора</a></li>
+                              <li>VLAN ID - 70</li>
+                              <li>802.1p - 3</li>
+                              <li>MTU - 1492</li>
+                              <li>IP Acquisition Mode - Static</li>
+                              <li>Выключаем Firewall на модеме БТК
+                                <ul>
+                                  <li>ZTE: Security - Firewall и в выпадающем списке Firewall level выбрать low</li>
+                                  <li>HUAWEI: Advanced - Firewall - Firewall level - Off</li>
+                                </ul>
+                              </li>
+                              <li>ACL - Service type: ICMP - Acess direction: WAN - Submit</li> 
+                            </ul>
+                            
+                            Специфичные параметры для ADSL:
+                            <ul>
+                              <li>VPI/VCI: 0/33</li>
+                              <li>Link type: IP</li>
+                              <li>IP type: Static</li>
+                              <li>Enable NAT - отключаем</li>
+                            </ul>
+                            
+                            <blockquote>
+                              Внимание! Для доступа к <a href="https://nces.by/helpdesk_reg/#%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8">системе НЦЭС</a> через VPN-канал на рабочем месте пользователя необходимо предварительно добавить запись 10.103.1.195 support.nces.by в конец файла: для пользователей Windows - файл %windir%\System32\drivers\etc\hosts, для пользователей Linux - файл /etc/hosts
+                            </blockquote>
+                            Статьи:
+                            <ul class="list-unstyled">
+                              <li><a href="https://lan1.by/5087">Настройка VPN на HUAWEI HG8245A</a></li>
+                              <li><a href="https://lan1.by/2169">Настройка VPN на модеме ZXHN H208N</a></li>
+                            </ul>
+
+                            Документация по VPN на Nextcloud:
+                            <ul class="list-unstyled">
+                              <li><a href="https://chat.datacenter.by/index.php/f/1465469" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Настройка VPN (БТК)</a></li>                           
+                            </ul>
+
+                          </div>
+                        </span>
+
                       </div>
                     </div>  
-                    
                   </div>
-                  
-                  <div class="col-sm-6 mb-3 mb-sm-3">
+
+                  <div class="col-sm-7 mb-3 mb-sm-3">
                     <div class="card">
                       <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
                         <h3 class="fs-4 card-title"><i class="bi bi-wifi"></i> Сети Wi-fi</h3></i>
                       </div>
                       <div class="card-body">
-                        <!-- <img src="../assets/img/faq/cover/pub-wifi.png" class="img-thumbnail rounded border-0 d-block" alt=""> -->
+
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col">
+                              <img src="../assets/img/faq/cover/pub-wifi.png" class="img-thumbnail rounded border-0 d-block" alt="">
+                            </div>
+                            <div class="col">
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiAPmodes" role="button" aria-expanded="false" aria-controls="collapseWifiAPmodes">
+                                  <i class="bi bi-chevron-down"></i> Режимы работы точки доступа
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiClass" role="button" aria-expanded="false" aria-controls="collapseWifiClass">
+                                  <i class="bi bi-chevron-down"></i> Классы и стандарты Wi-Fi
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTechnology" role="button" aria-expanded="false" aria-controls="collapseWifiTechnology">
+                                  <i class="bi bi-chevron-down"></i> Технологии Wi-Fi
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col-6">
+                              Выбор местоположения:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiPlace" role="button" aria-expanded="false" aria-controls="collapseWifiPlace">
+                                  <i class="bi bi-chevron-down"></i> Выбор места установки оборудования
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalTable" role="button" aria-expanded="false" aria-controls="collapseWifiSignalTable">
+                                  <i class="bi bi-chevron-down"></i> Затухание сигнала через препядствия
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiInterference" role="button" aria-expanded="false" aria-controls="collapseWifiInterference">
+                                  <i class="bi bi-chevron-down"></i> Возможные причины и помехи
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalQuality" role="button" aria-expanded="false" aria-controls="collapseWifiSignalQuality">
+                                  <i class="bi bi-chevron-down"></i> Соответствие Wi-Fi сигнала
+                                </a>
+                              </span>
+                            </div>
+                            <div class="col-6">
+                              Выбор оборудования:
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChooseRouter" role="button" aria-expanded="false" aria-controls="collapseWifiChooseRouter">
+                                  <i class="bi bi-chevron-down"></i> Выбор Wi-Fi роутера
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiextender" role="button" aria-expanded="false" aria-controls="collapseWifiextender">
+                                  <i class="bi bi-chevron-down"></i> Виды Wi-fi оборудования
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiAPmodes" role="button" aria-expanded="false" aria-controls="collapseWifiAPmodes">
-                            <i class="bi bi-chevron-down"></i> Режимы работы точки доступа
-                          </a>
                           <div class="collapse" id="collapseWifiAPmodes">
                             
                             <a href="../assets/img/faq/Speed-and-Duplex.jpg" target="_blank"><img src="../assets/img/faq/LAN-WAN-router-connection.jpg" class="img-fluid" alt=""></a>
@@ -1242,9 +1420,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiClass" role="button" aria-expanded="false" aria-controls="collapseWifiClass">
-                            <i class="bi bi-chevron-down"></i> Классы и стандарты Wi-Fi (Расшифровка классов Wi-Fi)
-                          </a>
                           <div class="collapse" id="collapseWifiClass">
                             <p>Дополнительную информацию о стандартах 802.11 вы найдете в статьях:</p>
                             <ul>
@@ -1359,9 +1534,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTechnology" role="button" aria-expanded="false" aria-controls="collapseWifiTechnology">
-                            <i class="bi bi-chevron-down"></i> Технологии Wi-Fi
-                          </a>
                           <div class="collapse" id="collapseWifiTechnology">
                             <h5>MU-MIMO</h5>
                             <p>
@@ -1439,12 +1611,8 @@
                             </p>
                           </div>
                         </span>
-                        
-                        Выбор оборудования: 
+                                             
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChooseRouter" role="button" aria-expanded="false" aria-controls="collapseWifiChooseRouter">
-                            <i class="bi bi-chevron-down"></i> Выбор Wi-Fi роутера
-                          </a>
                           <div class="collapse" id="collapseWifiChooseRouter">
                             <h5>Почему мощный роутер не пробивает стены</h5>
                             <p>
@@ -1484,9 +1652,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiextender" role="button" aria-expanded="false" aria-controls="collapseWifiextender">
-                            <i class="bi bi-chevron-down"></i>  Усиление с помощью дополнительного оборудования
-                          </a>
                           <div class="collapse" id="collapseWifiextender">
                             <p>
                               <h4>Установка репитера</h4>
@@ -1511,11 +1676,7 @@
                           </div>
                         </span>
 
-                        Выбор местоположения:
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiPlace" role="button" aria-expanded="false" aria-controls="collapseWifiPlace">
-                            <i class="bi bi-chevron-down"></i> Выбор места установки оборудования
-                          </a>
                           <div class="collapse" id="collapseWifiPlace">
                             <p>От положения роутера зависит качество сигнала. Как и где нужно устанавливать устройство </p>
                             <ul>
@@ -1545,9 +1706,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalTable" role="button" aria-expanded="false" aria-controls="collapseWifiSignalTable">
-                            <i class="bi bi-chevron-down"></i> Затухание сигнала через препядствия
-                          </a>
                           <div class="collapse" id="collapseWifiSignalTable">
                             <div class="table-responsive">
                               <table class="table table-striped">
@@ -1613,9 +1771,6 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiInterference" role="button" aria-expanded="false" aria-controls="collapseWifiInterference">
-                            <i class="bi bi-chevron-down"></i> Возможные причины и помехи
-                          </a>
                           <div class="collapse" id="collapseWifiInterference">
                             Физические препядствия
                             <ul>
@@ -1643,9 +1798,6 @@
                         </span>
                         
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalQuality" role="button" aria-expanded="false" aria-controls="collapseWifiSignalQuality">
-                            <i class="bi bi-chevron-down"></i> Соответствие силы сигнала Wi-Fi и его качества
-                          </a>
                           <div class="collapse" id="collapseWifiSignalQuality">
                             <p>Вот примерные значения соответствия силы сигнала Wi-Fi и его качества:</p>
                             <ul>
@@ -1662,7 +1814,151 @@
                           </div>
                         </span>
 
-                        Рекомендации:
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-sm-5 mb-3 mb-sm-3">
+                    <div class="card">
+                      <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
+                        <h3 class="fs-4 card-title"><i class="bi bi-wifi-off"></i> Решение проблем сети Wi-fi</h3></i>
+                      </div>
+                      <div class="card-body">
+
+                        Решение проблем с подключением на устройствах:
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseRecreateWLAN" role="button" aria-expanded="false" aria-controls="collapseRecreateWLAN">
+                            <i class="bi bi-chevron-down"></i> Забыть сеть Wi-fi
+                          </a>
+                          <div class="collapse" id="collapseRecreateWLAN">
+                            <h4 class="text-center">На смартфонах и планшетах</h4>
+                                  
+                            <h5><i class="bi bi-android"></i>Android</h5>
+                            <ul>
+                              <li>Откройте Настройки и перейдите в раздел Wi-Fi (или «Сеть и интернет» → «Интернет»).</li>
+                              <li>Найдите нужную сеть в списке доступных или сохраненных.</li>
+                              <li>Нажмите на иконку шестеренки (или стрелки) рядом с названием сети.</li>
+                              <li>Внизу экрана нажмите кнопку «Удалить» (или «Забыть»).</li>
+                            </ul>
+                            
+                            <h5><i class="bi bi-apple"></i>iPhone / iPad</h5>
+                            <ul>
+                              <li>Зайдите в Настройки и выберите Wi-Fi.</li>
+                              <li>Если вы подключены к этой сети, нажмите на синюю иконку «i» справа от неё.</li>
+                              <li>Если сеть неактивна, нажмите «Изменить» в верхнем углу (потребуется Face ID/Touch ID).</li>
+                              <li>Нажмите «Забыть эту сеть» и подтвердите действие.</li>
+                            </ul>
+                            
+                            <h4 class="text-center">На компьютерах и ноутбуках</h4>
+                            <h5><i class="bi bi-windows"></i>Windows 10 и Windows 11</h5>
+                            <ul>
+                              <li>Нажмите на значок Wi-Fi в правом нижнем углу экрана (на панели задач).</li>
+                              <li>Выберите «Параметры сети и Интернета».</li>
+                              <li>Перейдите во вкладку Wi-Fi, а затем выберите «Управление известными сетями».</li>
+                              <li>Найдите нужную сеть в списке, кликните по ней и нажмите кнопку «Забыть».</li>
+                            </ul>
+                            
+                            <h5><i class="bi bi-apple"></i>macOS</h5>
+                            <ul>
+                              <li>Откройте Системные настройки (через значок <i class="bi bi-apple"></i> Apple в углу экрана).</li>
+                              <li>Перейдите в раздел Wi-Fi в боковом меню.Прокрутите страницу вниз и нажмите кнопку «Дополнительно...».</li>
+                              <li>Найдите нужную сеть в списке, нажмите на три точки (...) рядом с ней и выберите «Удалить из списка».</li>
+                            </ul>
+  
+                            <p>
+                              <a href="https://remontka.pro/forget-wi-fi-network/">Как забыть Wi-Fi сеть в Windows, MacOS, iOS и Android</a>
+                            </p>
+                          </div>
+                        <span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootMobile" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootMobile">
+                            <i class="bi bi-chevron-down"></i> Решения для мобильных устройств
+                          </a>
+                          <div class="collapse" id="collapseWifiTroubleshootMobile">                            
+                            <h4>Для устройств <i class="bi bi-apple"></i>Apple, Samsung, Xiaomi</h4>
+                            <p>
+                              Увеличить скорость работы беспроводной сети Wi-Fi с некоторыми устройствами компании Apple может помочь смена страны на United States.
+                              Сейчас ещё активно используются мобильные устройства (Samsung, Apple, Xiaomi и др.), которые умеют работать в сети 5 ГГц, 
+                              но не имеют поддержки каналов выше 140 (а некоторые устройства не поддерживают работу сети 5 ГГц на каналах выше 56 или 48).
+                            </p>
+                            <p>В некоторых устройствах мощность передатчика снижена на крайних каналах (1 и 11/13 для 2.4 ГГц) примерно в 2 раза, чем на средних. Для увеличения зоны покрытия попробуйте использовать канал 6.</p>
+                            <p>
+                              <h4>Проблема с подключением на мобильных устройствах <i class="bi bi-phone"></i></h4>
+                              При использовании точки доступа 5 ГГц в двухдиапазонном роутере доступны 17 рабочих каналов с номерами от 36 до 165 (диапазон частот от 5.180 ГГц до 5.825 ГГц). По умолчанию включен режим автоматического выбора канала.
+                            </p>
+                            <p>Можно предположить, что при авто-выборе канала точка доступа 5 ГГц выбирает канал выше 140 (например 149), и мобильное устройство тогда не увидит точку доступа. Попробуйте вручную установить номер канала ниже 56 (например 36, 48 или 52). </p>
+                            <a href="https://help.keenetic.com/hc/ru/articles/115005487805-%D0%9C%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B8%D0%BB%D0%B8-%D0%BD%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B8%D1%82-%D1%81%D0%B5%D1%82%D1%8C-Wi-Fi-5-%D0%93%D0%93%D1%86">Мобильное устройство не подключается или не видит сеть Wi-Fi 5 ГГц</a>
+
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootTV" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootTV">
+                            <i class="bi bi-chevron-down"></i> Решения для телевизоров
+                          </a>
+                          <div class="collapse" id="collapseWifiTroubleshootTV">
+                            <p>
+                              <h5><i class="bi bi-tv"></i>TV SAMSUNG есть поддержка Wi-Fi 5 GHz, но не находит сети</h5>
+                            </p>
+                            <p>Бывают ситуации, когда конкретная модель телевизора Samsung поддерживает Wi-Fi 5 GHz (Wi-Fi 5, 802.11ac), об этом написано в характеристиках на официальном сайте, но телевизор все равно не видит Wi-Fi сети в диапазоне 5 ГГц и смена канала в настройках роутера не помогает. Как оказалось, причина в том, что поддержка этого диапазона может быть заблокирована в самом телевизоре. По причине того, что конкретно этот телевизор поставлялся в страны, где запрещено использовать диапазон 5 ГГц.</p>
+                            <p>
+                              <a href="https://help-wifi.com/samsung-smart-tv/televizor-samsung-ne-vidit-wi-fi-ne-podklyuchaetsya-k-internetu-oshibka-podklyucheniya-v-menyu-smart-tv-i-ne-rabotaet-internet/">Решение есть. Можно попробовать разблокировать поддержку данного диапазона в сервисном меню телевизора</a>
+                            </p>
+                            <h5><i class="bi bi-tv"></i>TV LG</h5>
+                            <p>
+                              Отключите фоновые службы (Wi-Fi Direct, Miracast). Технологии Wi-Fi Direct и Miracast могут влиять на стабильность соединения. Выключить «Режим прослушивания» для Miracast можно в настройках Screen Share.
+                            </p>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootPC" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootPC">
+                            <i class="bi bi-chevron-down"></i> Решения для компьютеров и ноутбуков
+                          </a>
+                          <div class="collapse" id="collapseWifiTroubleshootPC">
+                            <p>
+                              <h5>Для устройств на <i class="bi bi-windows"></i>Windows</h5>
+                              На ноутбуке с ОС Windows в свойствах беспроводного адаптера на вкладке &quot;Управление электропитанием&quot; попробуйте выключить опцию &quot;Разрешить отключение этого устройства для экономии энергии&quot;. Также может наблюдаться низкая скорость Wi-Fi после выхода устройства из режима сна. В этом случае попробуйте просто выключить устройство (завершить работу системы) и заново его включить.
+                            </p>
+                            <p>
+                              <h5>Используйте актуальный драйвер беспроводного адаптера</h5>
+                              Низкая скорость соединения может быть следствием плохой совместимости драйверов различных производителей оборудования Wi-Fi. Нередки случаи, когда установив другую версию драйвера беспроводного адаптера от его производителя или от производителя используемого в нем чипсета, можно получить существенное увеличение скорости. Посетите веб-сайты производителей ваших беспроводных устройств и ноутбуков, чтобы проверить наличие новых драйверов и других обновлений. Установите самую последнюю версию драйверов беспроводного адаптера.
+                            </p>
+
+                            <h5><i class="bi bi-laptop"></i>Включить Wi-Fi модуль на ноутбуке кнопкой</h5>
+                            <p>
+                              Приведём примеры этих сочетаний для самых распространённых моделей ноутбуков<br>
+                              (в большинстве случаев используется именно клавиатура, в редких – специальный
+                              переключатель):
+                              <ul>
+                                <li>HP – <kbd>Fn + F12</kbd></li>
+                                <li>Acer – <kbd>Fn + F3</kbd></li>
+                                <li>Asus – <kbd>Fn + F2</kbd></li>
+                                <li>Lenovo – <kbd>Fn + F5</kbd></li>
+                                <li>Samsung – <kbd>Fn + F12</kbd> или <kbd>Fn + F9</kbd></li>
+                                <li>Dell – <kbd>Fn + F12</kbd> или <kbd>Fn + F2</kbd></li>
+                                <li>MSI – <kbd>Fn + F10</kbd></li>
+                                <li>Toshiba – <kbd>Fn+ F8</kbd></li>
+                              </ul>
+                            </p>
+                            
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseLowSecIphone" role="button" aria-expanded="false" aria-controls="collapseLowSecIphone">
+                            <i class="bi bi-chevron-down"></i> Слабая защита Wi-Fi в iPhone
+                          </a>
+                          <div class="collapse" id="collapseLowSecIphone">
+                            <p>
+                              Предупреждение «Слабая защита» на iPhone означает, что терминал использует устаревший метод шифрования (например, WEP или TKIP). 
+                              Для исправления зайдите в настройки роутера и смените тип безопасности на WPA2-PSK с шифрованием AES, либо на WPA3.
+                              WPA3 – самый новый и безопасный стандарт, пока что не очень популярный, так как много устройств его не поддерживают. 
+                            </p>
+                          </div>
+                        </span>
+                        Рекомендации по настройке Wi-Fi:
                         <span class="d-block">
                           <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChannelsTips" role="button" aria-expanded="false" aria-controls="collapseWifiChannelsTips">
                             <i class="bi bi-chevron-down"></i> Настройка канала Wi-Fi
@@ -1905,7 +2201,6 @@
                             <p><a href="https://help.keenetic.com/hc/ru/articles/213968709">Что влияет на работу беспроводных сетей Wi-Fi? Что может являться источником помех и каковы их возможные причины?</a></p>        
                           </div>
                         </span>
-
                         Общедоступные точки Wi-fi:
                         <span class="d-block">
                           <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseByflyWifi" role="button" aria-expanded="false" aria-controls="collapseByflyWifi">
@@ -1944,16 +2239,24 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePortalCiscoWifi" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifi">
-                            <i class="bi bi-chevron-down"></i> Точки Wi-fi для юр.лиц
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiSSID" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiSSID">
+                            <i class="bi bi-chevron-down"></i> Точки Wi-fi для юр.лиц настройка SSID
                           </a>
-                          <div class="collapse" id="collapsePortalCiscoWifi">
+                          <div class="collapse" id="collapsePortalCiscoWifiSSID">
                             Настройки SSID:
                             <ul>
                                <li>6.11 Возможное расширение созданной сети Wi-Fi осуществляется персоналом Оператора по факту обращения Абонента с внесением изменений в договорные отношения.</li>
                                <li>6.12 Индивидуальное название точки доступа (SSID) для всех вариантов Услуги выбирается Абонентом самостоятельно и может содержать до 32 символов цифр и/или латинских букв верхнего и нижнего регистра.</li>
                                <li>6.13 Для одного Абонента допускается выделение не более 5 сетей Wi-Fi (SSID) с любым количеством точек доступа в них.</li>
                             </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiPin" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiPin">
+                            <i class="bi bi-chevron-down"></i> Точки Wi-fi PIN-коды
+                          </a>
+                          <div class="collapse" id="collapsePortalCiscoWifiPin">
                             PIN коды:
                             <ul>
                               <li>
@@ -1976,280 +2279,15 @@
                                 Пин для подключения действует 12 часов для 1 устройства. Запросить можно до 3-х пинов с одного номера. Можно запросить PIN на одном устройстве, но подключиться по нему на другом устр-ве к той же точке.
                               </blockquote>
                             </ul>
-                            Касательно скорости на точках wi-fi из <a href="https://beltelecom.by/business/additional-services/business-solutions-networking/predostavlenie-v-polzovanie-seti-wi-fi">ПОУ</a>:
-                            <ul>
-                              При использовании Абонентом технологии беспроводного доступа Wi-Fi для подключения абонентского устройства к точке доступа скорость передачи данных будет ограничена факторами, 
-                              влияющими на распространение радиосигнала: удаленности от точки доступа, наличия помех и препятствий, технических характеристик подключаемого абонентского устройства
-                              (смартфон, ноутбук, планшет и др.), зашумленности радиоэфира. В данной строке подразумевается скорость передачи данных для одного Абонента/пользователя при условии 
-                              использования ресурсов точки доступа только одним абонентским устройством и превышении величины "отношение сигнал-шум" в радиоканале Wi-Fi 25 дБ в области уверенного
-                              приема (часть зоны доступа Wi-Fi без существенных внутрисистемных и межсистемных помех, ограниченная уровнем сигнала на входе приемника не менее - 80 дБм).
-                              Отношение "сигнал-шум" для канала подключения точки доступа на основе DSL должно быть не менее 12 дБ. 
-                              *Возможные перерывы предоставления Услуги обусловлены необходимостью проведения на оборудовании Оператора периодических планово-профилактических работ, ремонтно-восстановительных работ, а также погодными и иными факторами, влияющими на распространение радиосигнала.
-                            </ul>
-                          </div>
-                        </span>
-
-                        Решение проблем с подключением на устройствах:
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseRecreateWLAN" role="button" aria-expanded="false" aria-controls="collapseRecreateWLAN">
-                            <i class="bi bi-chevron-down"></i> Забыть сеть Wi-fi
-                          </a>
-                          <div class="collapse" id="collapseRecreateWLAN">
-                            <h4 class="text-center">На смартфонах и планшетах</h4>
-                                  
-                            <h5><i class="bi bi-android"></i>Android</h5>
-                            <ul>
-                              <li>Откройте Настройки и перейдите в раздел Wi-Fi (или «Сеть и интернет» → «Интернет»).</li>
-                              <li>Найдите нужную сеть в списке доступных или сохраненных.</li>
-                              <li>Нажмите на иконку шестеренки (или стрелки) рядом с названием сети.</li>
-                              <li>Внизу экрана нажмите кнопку «Удалить» (или «Забыть»).</li>
-                            </ul>
-                            
-                            <h5><i class="bi bi-apple"></i>iPhone / iPad</h5>
-                            <ul>
-                              <li>Зайдите в Настройки и выберите Wi-Fi.</li>
-                              <li>Если вы подключены к этой сети, нажмите на синюю иконку «i» справа от неё.</li>
-                              <li>Если сеть неактивна, нажмите «Изменить» в верхнем углу (потребуется Face ID/Touch ID).</li>
-                              <li>Нажмите «Забыть эту сеть» и подтвердите действие.</li>
-                            </ul>
-                            
-                            <h4 class="text-center">На компьютерах и ноутбуках</h4>
-                            <h5><i class="bi bi-windows"></i>Windows 10 и Windows 11</h5>
-                            <ul>
-                              <li>Нажмите на значок Wi-Fi в правом нижнем углу экрана (на панели задач).</li>
-                              <li>Выберите «Параметры сети и Интернета».</li>
-                              <li>Перейдите во вкладку Wi-Fi, а затем выберите «Управление известными сетями».</li>
-                              <li>Найдите нужную сеть в списке, кликните по ней и нажмите кнопку «Забыть».</li>
-                            </ul>
-                            
-                            <h5><i class="bi bi-apple"></i>macOS</h5>
-                            <ul>
-                              <li>Откройте Системные настройки (через значок <i class="bi bi-apple"></i> Apple в углу экрана).</li>
-                              <li>Перейдите в раздел Wi-Fi в боковом меню.Прокрутите страницу вниз и нажмите кнопку «Дополнительно...».</li>
-                              <li>Найдите нужную сеть в списке, нажмите на три точки (...) рядом с ней и выберите «Удалить из списка».</li>
-                            </ul>
-  
-                            <p>
-                              <a href="https://remontka.pro/forget-wi-fi-network/">Как забыть Wi-Fi сеть в Windows, MacOS, iOS и Android</a>
-                            </p>
-                          </div>
-                        <span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootMobile" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootMobile">
-                            <i class="bi bi-chevron-down"></i> Решения для мобильных устройств
-                          </a>
-                          <div class="collapse" id="collapseWifiTroubleshootMobile">                            
-                            <h4>Для устройств <i class="bi bi-apple"></i>Apple, Samsung, Xiaomi</h4>
-                            <p>
-                              Увеличить скорость работы беспроводной сети Wi-Fi с некоторыми устройствами компании Apple может помочь смена страны на United States.
-                              Сейчас ещё активно используются мобильные устройства (Samsung, Apple, Xiaomi и др.), которые умеют работать в сети 5 ГГц, 
-                              но не имеют поддержки каналов выше 140 (а некоторые устройства не поддерживают работу сети 5 ГГц на каналах выше 56 или 48).
-                            </p>
-                            <p>В некоторых устройствах мощность передатчика снижена на крайних каналах (1 и 11/13 для 2.4 ГГц) примерно в 2 раза, чем на средних. Для увеличения зоны покрытия попробуйте использовать канал 6.</p>
-                            <p>
-                              <h4>Проблема с подключением на мобильных устройствах <i class="bi bi-phone"></i></h4>
-                              При использовании точки доступа 5 ГГц в двухдиапазонном роутере доступны 17 рабочих каналов с номерами от 36 до 165 (диапазон частот от 5.180 ГГц до 5.825 ГГц). По умолчанию включен режим автоматического выбора канала.
-                            </p>
-                            <p>Можно предположить, что при авто-выборе канала точка доступа 5 ГГц выбирает канал выше 140 (например 149), и мобильное устройство тогда не увидит точку доступа. Попробуйте вручную установить номер канала ниже 56 (например 36, 48 или 52). </p>
-                            <a href="https://help.keenetic.com/hc/ru/articles/115005487805-%D0%9C%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%B8%D0%BB%D0%B8-%D0%BD%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B8%D1%82-%D1%81%D0%B5%D1%82%D1%8C-Wi-Fi-5-%D0%93%D0%93%D1%86">Мобильное устройство не подключается или не видит сеть Wi-Fi 5 ГГц</a>
-
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootTV" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootTV">
-                            <i class="bi bi-chevron-down"></i> Решения для телевизоров
-                          </a>
-                          <div class="collapse" id="collapseWifiTroubleshootTV">
-                            <p>
-                              <h5><i class="bi bi-tv"></i>TV SAMSUNG есть поддержка Wi-Fi 5 GHz, но не находит сети</h5>
-                            </p>
-                            <p>Бывают ситуации, когда конкретная модель телевизора Samsung поддерживает Wi-Fi 5 GHz (Wi-Fi 5, 802.11ac), об этом написано в характеристиках на официальном сайте, но телевизор все равно не видит Wi-Fi сети в диапазоне 5 ГГц и смена канала в настройках роутера не помогает. Как оказалось, причина в том, что поддержка этого диапазона может быть заблокирована в самом телевизоре. По причине того, что конкретно этот телевизор поставлялся в страны, где запрещено использовать диапазон 5 ГГц.</p>
-                            <p>
-                              <a href="https://help-wifi.com/samsung-smart-tv/televizor-samsung-ne-vidit-wi-fi-ne-podklyuchaetsya-k-internetu-oshibka-podklyucheniya-v-menyu-smart-tv-i-ne-rabotaet-internet/">Решение есть. Можно попробовать разблокировать поддержку данного диапазона в сервисном меню телевизора</a>
-                            </p>
-                            <h5><i class="bi bi-tv"></i>TV LG</h5>
-                            <p>
-                              Отключите фоновые службы (Wi-Fi Direct, Miracast). Технологии Wi-Fi Direct и Miracast могут влиять на стабильность соединения. Выключить «Режим прослушивания» для Miracast можно в настройках Screen Share.
-                            </p>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootPC" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootPC">
-                            <i class="bi bi-chevron-down"></i> Решения для компьютеров и ноутбуков
-                          </a>
-                          <div class="collapse" id="collapseWifiTroubleshootPC">
-                            <p>
-                              <h5>Для устройств на <i class="bi bi-windows"></i>Windows</h5>
-                              На ноутбуке с ОС Windows в свойствах беспроводного адаптера на вкладке &quot;Управление электропитанием&quot; попробуйте выключить опцию &quot;Разрешить отключение этого устройства для экономии энергии&quot;. Также может наблюдаться низкая скорость Wi-Fi после выхода устройства из режима сна. В этом случае попробуйте просто выключить устройство (завершить работу системы) и заново его включить.
-                            </p>
-                            <p>
-                              <h5>Используйте актуальный драйвер беспроводного адаптера</h5>
-                              Низкая скорость соединения может быть следствием плохой совместимости драйверов различных производителей оборудования Wi-Fi. Нередки случаи, когда установив другую версию драйвера беспроводного адаптера от его производителя или от производителя используемого в нем чипсета, можно получить существенное увеличение скорости. Посетите веб-сайты производителей ваших беспроводных устройств и ноутбуков, чтобы проверить наличие новых драйверов и других обновлений. Установите самую последнюю версию драйверов беспроводного адаптера.
-                            </p>
-
-                            <h5><i class="bi bi-laptop"></i>Включить Wi-Fi модуль на ноутбуке кнопкой</h5>
-                            <p>
-                              Приведём примеры этих сочетаний для самых распространённых моделей ноутбуков<br>
-                              (в большинстве случаев используется именно клавиатура, в редких – специальный
-                              переключатель):
-                              <ul>
-                                <li>HP – <kbd>Fn + F12</kbd></li>
-                                <li>Acer – <kbd>Fn + F3</kbd></li>
-                                <li>Asus – <kbd>Fn + F2</kbd></li>
-                                <li>Lenovo – <kbd>Fn + F5</kbd></li>
-                                <li>Samsung – <kbd>Fn + F12</kbd> или <kbd>Fn + F9</kbd></li>
-                                <li>Dell – <kbd>Fn + F12</kbd> или <kbd>Fn + F2</kbd></li>
-                                <li>MSI – <kbd>Fn + F10</kbd></li>
-                                <li>Toshiba – <kbd>Fn+ F8</kbd></li>
-                              </ul>
-                            </p>
-                            
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseLowSecIphone" role="button" aria-expanded="false" aria-controls="collapseLowSecIphone">
-                            <i class="bi bi-chevron-down"></i> Слабая защита Wi-Fi в iPhone
-                          </a>
-                          <div class="collapse" id="collapseLowSecIphone">
-                            <p>
-                              Предупреждение «Слабая защита» на iPhone означает, что терминал использует устаревший метод шифрования (например, WEP или TKIP). 
-                              Для исправления зайдите в настройки роутера и смените тип безопасности на WPA2-PSK с шифрованием AES, либо на WPA3.
-                              WPA3 – самый новый и безопасный стандарт, пока что не очень популярный, так как много устройств его не поддерживают. 
-                            </p>
-                          </div>
-                        </span>
-                      </div>
-                    </div>
-
-                    <div class="card">
-                      <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
-                        <h3 class="fs-4 card-title"><i class="bi bi-ethernet"></i> Физика подключения</h3>
-                      </div>
-                      <div class="card-body">
-                        <!-- <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt=""> -->
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
-                            <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ45 (сетевой кабель)
-                          </a>
-                          <div class="collapse" id="collapseCableConnectorsRJ45">
-                            <h4 class="text-center">Сетевой кабель (RJ-45)</h4>
-                            <p>
-                            Для <a href="https://lan1.by/3831">обжатия сетевого кабеля</a> (витой пары) в коннектор RJ-45 используется <a href="https://ru.wikipedia.org/wiki/TIA/EIA-568-B">стандарт T568B (Прямое обжатие)</a>.
-                            Прямой обжим (Straight-through) Применяется для соединения разных типов устройств
-                            (например, компьютер – роутер, роутер – телевизор, ПК – коммутатор). 
-                            </p>
-                            <p>
-                            Отсчет контактов всегда ведется слева направо, если держать коннектор пластиковой защелкой-фиксатором вниз, а медными контактами к себе. Оба конца кабеля обжимаются абсолютно одинаково.
-                            </p>
-                            <p>
-                            <a href="https://lan1.by/wp-content/uploads/4-2.jpg">Стандарт T568B (Рекомендуемый)</a>: бело-зеленый, зеленый, бело-оранжевый, синий, бело-синий, оранжевый, бело-коричневый, коричневый. 
-                            Другая сторона имеет такой же порядок контактов. Лучше всего использовать это вариант.
-                            </p>     
-
-                            Категория (Cat. / CAT): Определяет пропускную способность и частоту:
-                            <ul>
-                              <li>Cat.5e: Частота 100 МГц, скорость до 1 Гбит/с, длина до 100 м.</li>
-                              <li>Cat.6: Частота 250 МГц, скорость до 10 Гбит/с (на длине до 55 м).</li>
-                              <li>Cat.6a / Cat.7: Частота 500–600 МГц, скорость до 10 Гбит/с на полный метр.</li>
-                            </ul>
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
-                            <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ11 и RJ12 (телефонный кабель)
-                          </a>
-                          <div class="collapse" id="collapseCableConnectorsRJ12">
-                            <h4 class="text-center">Телефонный кабель (RJ-11/12)</h4>
-                            <p>
-                              <a href="https://wifigid.ru/poleznoe-i-interesnoe/obzhim-telefonnogo-kabelya-2-4-zhily">Схема обжима телефонного кабеля</a> зависит от количества жил: для стандартного аналогового телефона используются два средних контакта разъема RJ-11 (контакты №3 и №4),
-                              порядок цветов роли не играет, а для четырехжильного кабеля жилы подключаются в разъемы RJ-14 по порядку в центральные каналы:
-                              <ul>
-                                <li>2 жилы (разъем RJ-11, 4P4C или 6P2C): проводники вставляются строго в два центральных гнезда коннектора (номера 3 и 4). Цвета значения не имеют.</li>
-                                <li>4 жилы (разъем RJ-14, 6P4C): задействуются четыре центральных контакта (со второго по пятый), жилы раскладываются по порядку слева направо зеркально на обоих концах кабеля.</li>
-                              </ul>
-                            </p>
-                            
-                            При маркировке кабелей используют следующие обозначения:
-                            <ul>
-                              <li>TP (Twisted Pair) – тип скрутки, витая пара.</li>
-                              <li>U (Unshielded) – защитный экран отсутствует.</li>
-                              <li>F (Foiled) – в качестве экрана используется фольга.</li>
-                              <li>S (Shielded) – в качестве экрана используется проволочная оплетка.</li>
-                            </ul>
-
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
-                            <i class="bi bi-chevron-down"></i> Кабели и коннекторы (SC/APC - SC/UPC)
-                          </a>
-                          <div class="collapse" id="collapseCableConnectorsPON">
-                            <h4 class="text-center">Оптоволоконный кабель (SC/APC - SC/UPC)</h4>
-                            <a href="../assets/img/faq/PON-Cable-SC.jpg" target="_blank"><img src="../assets/img/faq/PON-Cable-SC.jpg" class="img-fluid" alt=""></a>
-                            <p>
-                              Основная разница между оптическими коннекторами SC UPC и SC APC заключается в типе полировки торца оптоволокна, определяющей величину отраженного сигнала. 
-                              Разъемы SC UPC отполированы прямо, а SC APC — под углом 8°, из-за чего они имеют разную форму, цвет и область применения. Коннекторы SC UPC и SC APC физически нельзя соединять между собой. 
-                              Их стыковка приведет к повреждению обоих коннекторов и сильному падению мощности сигнала.
-                            </p>
-                            <p>
-                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-success">SC/APC</span> самый распостранненный тип подключения (ZTE, TS4224, MA670)<br>
-                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-primary">SC/UPC</span> в осноновном применяется для терминалов HUAWEI<br>
-                              <a href="https://chat.datacenter.by/index.php/f/1470313" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Визуальное сравнение патч-кордов SC/APC и SC/UPC</a>
-                            </p>
-  
-                            <p>
-                              Расшифровка:
-                              <ul>
-                                <li>Тип разъемов: SC — квадратные пластиковые коннекторы.</li>
-                                <li>Тип полировки: APC либо UPC (обозначается зеленым цветом для APC либо синим для UPC).</li>
-                                <li>Тип волокна: Одномодовое (Single Mode — SM), стандарт G.657.A1 или G.657.A2 (устойчивое к изгибам, что критично для квартирной разводки).
-                                <li>Конструкция: Simplex (одинарный кабель, передача идет по одному волокну).</li>
-                              </ul>
-                            </p>
-                            
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHalfDuplex" role="button" aria-expanded="false" aria-controls="collapseHalfDuplex">
-                            <i class="bi bi-chevron-down"></i> Скорость не поднимается выше 100 Мбит-с
-                          </a>
-                          <div class="collapse" id="collapseHalfDuplex">
-                            Возможные причины:
-                            <ul>
-                              <li>
-                                Сетевой кабель. Используется кабель с 4 жилами вместо 8, или повреждена одна из жил (для 1 Гбит/с нужны все 8 контактов).
-                                Проверьте, сколько жил обжато в коннекторе RJ-45. Если видно только 4 проводника (оранжевую и зеленую пары), гигабита не будет.
-                              </li>
-                              <li>
-                                Сетевая карта. В настройках драйвера включено ограничение (Speed & Duplex), либо старый порт на ПК. 
-                                В Диспетчере устройств, найдите вашу сетевую карту, перейдите в её свойства, вкладку «Дополнительно» (Advanced) и найдите параметр Speed & Duplex (Скорость и дуплекс) — значение должно стоять 1.0 Gbps Full Duplex или Автосогласование (Auto Negotiation).
-                              </li>
-                              <li>
-                                Розетки и патч-корды. Промежуточные ethernet розетки, соединители, PLC адаптеры могут обрывать передачу данных.
-                                Замените патч-корд (кабель от роутера до ПК) на заведомо исправный фабричный кабель категории 5e или выше, где обжаты все 8 контактов и подключитесь напрямую в модем
-                              </li>
-                            </ul>
                           </div>
                         </span>
 
                       </div>
                     </div>
-
+                    <!--end card-->
                   </div>
-                </div>
 
-              </div>
+                </div>
               </div>
             </div>
 
