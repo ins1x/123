@@ -1197,6 +1197,18 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.1.1" target="_blank">192.168.1.1</a> вход с правами Администратора: <strong class="text-danger">Administrator / qazwsx</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>При первом входе в админку предложит сменить пароль, вне зависимости под каким логином был вход</li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseMA670portforwarding" role="button" aria-expanded="false" aria-controls="collapseMA670portforwarding">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseMA670portforwarding"> 
+                                      Заходим в вкладку Firewall, затем в пункт Port Forwarding. Создаем новое правило с произвольным именем, задаем локальный адрес, 
+                                      с котрого пробрасываем порт, сам порт в local from, local to, remote from, remote to везде одинаковый (исключение - только если вы не хотите переназначить один порт на другой)
+                                      и НЕ указываем ничего в Remote IP, если хотите чтобы к вам могли подключаться с любого IP. Добавляем само правило кнопкой Add ниже.
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1280,6 +1292,18 @@
                                 <li>При первом входе в админку предложит сменить пароль, вне зависимости под каким логином был вход</li>
                                 <li>Возможно подключение на блоки ZTE и Huawei</li>
                                 <li>Серийный номер отображается в формате <strong class="text-primary">DPDPXXXXXXXX</strong> либо <strong class="text-primary">44504450AAAAAAAA</strong></li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseMA670Uportforwarding" role="button" aria-expanded="false" aria-controls="collapseMA670Uportforwarding">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseMA670Uportforwarding"> 
+                                      Заходим в вкладку Firewall, затем в пункт Port Forwarding. Создаем новое правило с произвольным именем, задаем локальный адрес, 
+                                      с котрого пробрасываем порт, сам порт в local from, local to, remote from, remote to везде одинаковый (исключение - только если вы не хотите переназначить один порт на другой)
+                                      и НЕ указываем ничего в Remote IP, если хотите чтобы к вам могли подключаться с любого IP. Добавляем само правило кнопкой Add ниже.
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1801,70 +1825,11 @@
                                 <li><strong class="text-primary">Reset</strong> расположен на задней панели рядом с подключением блока питания. Удерживать 10 секунд</li>
                                 <li>Белая пластиковая кнопка <strong class="text-primary">WLAN</strong> похожа на заглушку, и расположена на боковой панели рядом с белой кнопкой включения</li>
                                 <li>По-умолчанию устанавливается вертикально, но есть крепляния для фиксации на стене. HG552d не имеет креплений на стену!</li>
+                                <li>Модель HG552f-11 имеет только <b class="text-secondary">1 FXS</b> порт под телефонию, остальные HG552 имеют 2 порта</li>
                               </ul>
                               <strong>Недостатки и возможные проблемы:</strong>
                               <ul>
                                 <li>Не устанавливать модели HG552d, HG552e для услуги Облачная АТС, возможна некорректная работа сервисов.</li>
-                                <li>Данные устройства на базе технологии ADSL в стандартных прошивках работают только с IPv4, <u>нет поддержки IPv6</u></li>
-                              </ul>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>
-                            <a class="nav-link" data-bs-toggle="collapse" href="#collapseHG552f-11" role="button" aria-expanded="false" aria-controls="collapseHG552f-11">
-                              <i class="bi bi-chevron-down"></i> Huawei HG552f-11
-                            </a>
-                          </td>
-                          <td class="d-none d-sm-table-cell"><a href="http://192.168.1.1" target="_blank"><small>192.168.1.1</small></a></td>
-                          <td class="d-none d-sm-table-cell"><small>admin / admin</small></td>
-                          <td>ADSL2+</td>
-                          <td>
-                            <a href="#" style="text-decoration: none;" data-bs-toggle="tooltip" data-bs-title="Все LAN порты до 100 Мбит/с (FE - Fast Ethernet)">
-                              <span class="badge text-bg-warning"><i class="bi bi-ethernet"></i>LAN 1-4 FE</span>  
-                            </a>  
-                            <a href="#" style="text-decoration: none;" data-bs-toggle="tooltip" data-bs-title="FXS-порт (Foreign Exchange Station) аналоговый телефонный порт (под подключение RJ-11) предоставляет сервис POTS (Plain Old Telephone Service)">
-                              <span class="badge bg-secondary">1 FXS<i class="bi bi-telephone-inbound"></i></span> 
-                            </a>
-                            <span class="badge bg-success"><i class="bi bi-usb-symbol"></i>USB</span>
-                          </td>
-                          <td>
-                            <a href="#" style="text-decoration: none;" data-bs-toggle="tooltip" data-bs-title="Wi-fi 4 - 802.11b/g/n - 2.4Ghz">
-                              <span class="badge" style="background-color: SteelBlue;"><i class="bi bi-wifi"></i> Wi-fi 4</span>
-                            </a>
-                            <a href="#" style="text-decoration: none;" data-bs-toggle="tooltip" data-bs-title="WPA 2 (Wi-Fi Protected Access 2) также известный как WPA2-Personal, тип шифрования PSK (Pre-Shared Key)">
-                              <span class="badge" style="background-color: gray;">WPA2</span>
-                            </a>
-                          </td>
-                          <td>
-                            <a class="navbar-brand" title="Паспорт модема" target="_blank"
-                            href="https://www.cleancss.com/user-manuals/QIS/HG552E/1" aria-label="Up">
-                              <span class="badge" style="background-color: LightSlateGray;"><i class="bi bi-file-earmark"></i></span>
-                            </a>
-                            
-                            <a class="navbar-brand" title="Nextcloud информация по оборудованию" target="_blank"
-                            href="https://chat.datacenter.by/index.php/f/1468502" aria-label="Up">
-                              <span class="badge" style="background-color: DodgerBlue;"><i class="bi bi-cloud"></i></span>
-                            </a>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td colspan="7">
-                            <div class="collapse" id="collapseHG552f-11">
-                              <strong>Интерфейс и настройка:</strong>
-                              <ul>
-                                <li>Вход с правами Администратора для серии Huawei HG5XXX логин: <strong class="text-danger">superadmin</strong>, пароль: <strong class="text-danger">!@HuaweiHgw</strong></li>
-                                <li>Пользовательский логин и пароль для входа в настройки модема - Логин <strong class="text-danger">admin</strong>, <strong class="text-danger">admin</strong></li>
-                              </ul>
-                              <strong>Расположение кнопок и разъемов:</strong>
-                              <ul>
-                                <li><strong class="text-primary">Reset</strong> расположен на задней панели рядом с подключением блока питания. Удерживать 10 секунд</li>
-                                <li>Белая пластиковая кнопка <strong class="text-primary">WLAN</strong> похожа на заглушку, и расположена на боковой панели рядом с белой кнопкой включения</li>
-                                <li>По-умолчанию устанавливается вертикально, но есть крепляния для фиксации на стене</li>
-                              </ul>
-                              <strong>Недостатки и возможные проблемы:</strong>
-                              <ul>
-                                <li>Не устанавливать модели HG552f-11, HG552f для услуги Облачная АТС, возможна некорректная работа сервисов.</li>
                                 <li>Данные устройства на базе технологии ADSL в стандартных прошивках работают только с IPv4, <u>нет поддержки IPv6</u></li>
                               </ul>
                             </div>

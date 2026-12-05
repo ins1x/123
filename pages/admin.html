@@ -333,6 +333,7 @@
             <div class="alert alert-light" role="alert">
               <p>Тестовая страница Админки собрана с помощью &#x1F37A; &#x1F37A; &#x1F37A; не сломай раньше времени!</p>
               <button type="button" class="btn btn-outline-warning" id="liveToastBtn">Не нажимать!</button>
+              <button type="button" class="btn btn-primary" id="cookiesToastBtn">Принять cookies</button>
             </div>
 
             <div class="toast-container position-fixed bottom-0 end-0 p-3">
@@ -345,6 +346,22 @@
                 </div>
                 <div class="toast-body">
                   Написано ведь - не нажимать на кнопку! 
+                </div>
+              </div>
+            </div>
+
+            <div class="toast-container position-fixed bottom-0 end-0 p-3">
+              <div id="cookiesToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                  <strong class="me-auto"><i class="bi bi-chat-left-dots"></i>  Уведомление</strong>
+                  <small>Cookies</small>
+                  <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+                <div class="toast-body">
+                  <img src="https://media.tenor.com/LJtMw0AjIbsAAAAM/champagne-barbie-cookie-monster.gif" class="img-fluid">
+                  <p>
+                    Внимание-внимание сайт использует cookies по назначению. Спасибо за внимание!
+                  </p>
                 </div>
               </div>
             </div>
@@ -671,17 +688,18 @@
                   <div id="chart"></div>
                   <!-- end: charts-->
                   
-                  <div class="row">
+                  <!-- <div class="row">
                     <div class="position-relative m-4">
-                      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"">
+                      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
                         <div class="progress-bar" style="width: 50%"></div>
                       </div>
-                      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;">1994</button>
-                      <button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;">2007</button>
-                      <button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 3rem; height:3rem;">2026</button>
+                      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" data-toggle="tooltip" data-placement="top" title="ByFly">2006</button>
+                      <button type="button" class="position-absolute top-0 start-20 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="ZALA">2008</button>
+                      <button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="IMS">2012</button>
+                      <button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 3rem; height:3rem;" title=">">2026</button>
                     </div>
                   </div>
-                </div>
+                </div> -->
               </div>
             </div>
             <!-- End tabs block-->
@@ -757,12 +775,22 @@
 
     <!-- only for this page-->    
     <script language="javascript">
-      const toastTrigger = document.getElementById('liveToastBtn')
-      const toastLiveExample = document.getElementById('liveToast')
+      const toastLiveTrigger = document.getElementById('liveToastBtn')
+      const toastLive = document.getElementById('liveToast')
       
-      if (toastTrigger) {
-        const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLiveExample)
-        toastTrigger.addEventListener('click', () => {
+      if (toastLiveTrigger) {
+        const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLive)
+        toastLiveTrigger.addEventListener('click', () => {
+          toastBootstrap.show()
+        })
+      }
+
+      const toastCookiesTrigger = document.getElementById('cookiesToastBtn')
+      const toastCookies = document.getElementById('cookiesToast')
+      
+      if (toastCookiesTrigger) {
+        const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastCookies)
+        toastCookiesTrigger.addEventListener('click', () => {
           toastBootstrap.show()
         })
       }
