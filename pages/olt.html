@@ -711,20 +711,6 @@
                                   <code>tracert -q 5 10.10.0.10</code>
                                 </td>
                               </tr>
-
-                              <tr>
-                                <td class="category">Поиск двойной регистрации IMS</td>
-                              </tr>
-                              <tr>
-                                <td>
-                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
-                                    <i class="bi bi-copy"></i>
-                                  </button>
-                                  <code style="white-space: pre-line;">ping 10.164.197.139
-                                    display arp 10.164.197.139
-                                  </code>
-                                </td>
-                              </tr>
                               
                             </tbody>
                           </table>
@@ -761,6 +747,20 @@
                                   </button>
                                   <code>
                                     display ont pots state 0/14/2
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="category">Поиск двойной регистрации IMS</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">ping 10.164.197.139
+                                    display arp 10.164.197.139
                                   </code>
                                 </td>
                               </tr>
@@ -1474,7 +1474,7 @@
                       </div>
     
                       <div class="card-header text-bg-gray py-2">
-                        <h3 class="card-title fs-5"><i class="bi bi-gear-wide-connected"></i> Сервисы</h3>
+                        <h3 class="card-title fs-5"><i class="bi bi-gear-wide-connected"></i> Услуги</h3>
                       </div>
                       <div class="card-body" style="box-sizing: border-box; display: block;">
                         <div class="table-responsive"> 
@@ -1900,20 +1900,6 @@
                                   <code>traceroute 192.168.5.50</code>
                                 </td>
                               </tr>
-                              
-                              <tr>
-                                <td class="category">Поиск двойной регистрации IMS</td>
-                              </tr>
-                              <tr>
-                                <td>
-                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
-                                    <i class="bi bi-copy"></i>
-                                  </button>
-                                  <code style="white-space: pre-line;">ping 10.164.197.139
-                                    show arp 10.164.197.139
-                                  </code>
-                                </td>
-                              </tr>
 
                             </tbody>
                           </table>
@@ -1964,6 +1950,39 @@
                               </tr>
 
                               <tr>
+                                <td class="category">Настроить порт на Охрану</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                    (config)#pon-onu-mng gpon-onu_1/7/4:18
+                                    (gpon-onu-mng)#vlan port eth_0/2 mode tag vlan 60 pri 5
+                                    end
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Настроить порт на VKS</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                    (config)#pon-onu-mng gpon-onu_1/7/4:18
+                                    (gpon-onu-mng)#vlan port eth_0/2 mode tag vlan 100 pri 4
+                                    (gpon-onu-mng)#dhcp-ip ethuni eth_0/2 from-internet
+                                    end
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
                                 <td class="category">Удалить услуги с 4-го порта</td>
                               </tr>
                               <tr>
@@ -1979,7 +1998,21 @@
                                   </code>
                                 </td>
                               </tr>
-                      
+                              
+                              <tr>
+                                <td class="category">Настроенные сервисы на ONT</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    show service-port interface gpon-onu_1/5/5:17
+                                  </code>
+                                </td>
+                              </tr>
+
                             </tbody>
                           </table>
                         </div>
@@ -2092,6 +2125,35 @@
                                     pon-onu-mng gpon-onu_1/7/4:20
                                     no sip-user pots_0/1
                                     no sip-service pots_0/1 - если не отработал первый вариант
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Добавить сервис телефонии</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                  pon-onu-mng gpon-onu_1/7/4:20
+                                  service VOIP gemport 5 iphost 2 vlan 50
+                                  </code>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="category">Поиск двойной регистрации IMS</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">ping 10.164.197.139
+                                    show arp 10.164.197.139
                                   </code>
                                 </td>
                               </tr>
@@ -2211,7 +2273,7 @@
                                   </button>
                                   <code style="white-space: pre-line;">conf t
                                     interface gpon-olt_1/2/2
-                                    (config-if)onu 17 type F670L sn ZTEGC11F4854     
+                                    (config-if)onu 17 type F670L sn ZTEGCXXXXXXX     
                                     exit
                                   </code>
                                 </td>
@@ -2227,7 +2289,7 @@
                                   </button>
                                   <code style="white-space: pre-line;">conf t
                                     interface gpon-onu_x/y/z:a
-                                    (config-if)#registration-method sn ZTEGBxxxxx
+                                    (config-if)#registration-method sn ZTEGCXXXXXXX
                                     exit
                                   </code>
                                 </td>
@@ -2290,7 +2352,7 @@
                       </div>
     
                       <div class="card-header text-bg-gray py-2" style="background-color:#008ED3;">
-                        <h3 class="card-title fs-5"><i class="bi bi-gear-wide-connected"></i> Сервисы</h3>
+                        <h3 class="card-title fs-5"><i class="bi bi-gear-wide-connected"></i> Услуги</h3>
                       </div>
                       <div class="card-body" style="box-sizing: border-box; display: block;">
                         <div class="table-responsive"> 
@@ -2363,7 +2425,7 @@
                       </div>
 
                       <div class="card-header text-bg-gray py-2" style="background-color:#008ED3;">
-                        <h3 class="card-title fs-5"><i class="bi bi-building-fill-check"></i> Активировать ONT на порту</h3>
+                        <h3 class="card-title fs-5"><i class="bi bi-pci-card-network"></i> Активировать ONT на порту OLT</h3>
                       </div>
                       <div class="card-body" style="box-sizing: border-box; display: block;">
                         <div class="table-responsive"> 
@@ -2395,6 +2457,48 @@
                                   <code style="white-space: pre-line;">conf t
                                     (config)#interface gpon-onu_1/8/7:1
                                     (config-if)#shutdown
+                                  </code>
+                                </td>
+                              </tr>
+                              
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                      <div class="card-header text-bg-gray py-2" style="background-color:#008ED3;">
+                        <h3 class="card-title fs-5"><i class="bi bi-ethernet"></i> Выключить порт Ethernet на ONT</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Включить ETH порт</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                    (config)#pon-onu-mng gpon-onu_1/1/8:5
+                                    (gpon-onu-mng)#interface eth eth_0/2 state unlock
+                                  </code>
+                                </td>
+                              </tr>
+    
+                              <tr>
+                                <td class="category">Выключить ETH порт</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                    (config)#pon-onu-mng gpon-onu_1/1/8:5
+                                    (gpon-onu-mng)# interface eth eth_0/2 state lock
                                   </code>
                                 </td>
                               </tr>
@@ -2504,6 +2608,20 @@
                                   </code>
                                 </td>
                               </tr>
+
+                              <tr>
+                                <td class="category">Активные мультикасты по плате</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code>
+                                    show igmp dynamic-member slot 16
+                                  </code>
+                                </td>
+                              </tr>
                               
                             </tbody>
                           </table>
@@ -2539,6 +2657,34 @@
                         </div>
                       </div>
 
+                      <div class="card-header text-bg-gray py-2" style="background-color:#008ED3;">
+                        <h3 class="card-title fs-5"><i class="bi bi-wifi"></i> Wi-fi</h3>
+                      </div>
+                      <div class="card-body" style="box-sizing: border-box; display: block;">
+                        <div class="table-responsive"> 
+                          <table class="table table-hover table-striped table-borderless">
+                            <tbody>
+                              <tr>
+                                <td class="category">Связка Wifi-LAN</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <button class="btn btn-sm btn-link copy-btn text-secondary" title="Копировать в буфер обмена" onclick="copyCodeToClipboard()">
+                                    <i class="bi bi-copy"></i>
+                                  </button>
+                                  <code style="white-space: pre-line;">conf t
+                                  pon-onu-mng gpon-onu_1/13/11:5
+                                  vlan port wifi_0/1 mode tag vlan 10
+                                  либо vlan port wifi_0/1 mode tag vlan 3114
+                                  </code>
+                                </td>
+                              </tr>
+    
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                      
                     <!--end::Card-->
                     </div>
                   </div>
