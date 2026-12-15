@@ -334,6 +334,7 @@
               <p>Тестовая страница Админки собрана с помощью &#x1F37A; &#x1F37A; &#x1F37A; не сломай раньше времени!</p>
               <button type="button" class="btn btn-outline-warning" id="liveToastBtn">Не нажимать!</button>
               <button type="button" class="btn btn-primary" id="cookiesToastBtn">Принять cookies</button>
+              <button type="button" class="btn btn-outline-success" id="clearLocalStorageBtn">Очистить cookies</button>
             </div>
 
             <div class="toast-container position-fixed bottom-0 end-0 p-3">
@@ -777,6 +778,10 @@
     <script language="javascript">
       const toastLiveTrigger = document.getElementById('liveToastBtn')
       const toastLive = document.getElementById('liveToast')
+
+      document.getElementById('clearLocalStorageBtn').addEventListener('click', () => {
+        localStorage.clear();
+      });
       
       if (toastLiveTrigger) {
         const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLive)

@@ -2,12 +2,6 @@
  * Required Plugin(AdminLTE) and OverlayScrollbars-->
  */
 
-const userLocale = navigator.language || navigator.userLanguage;
-const ruLocale = 'ru'; 
-if (!userLocale.startsWith(ruLocale)) {
-  document.getElementsByTagName("BODY")[0].style.display = "none";
-}
-
 const SELECTOR_SIDEBAR_WRAPPER = '.sidebar-wrapper';
 const Default = {
   scrollbarTheme: 'os-theme-light',
@@ -15,6 +9,21 @@ const Default = {
   scrollbarClickScroll: true,
 };
 document.addEventListener('DOMContentLoaded', function () {
+
+  const userLocale = navigator.language || navigator.userLanguage;
+  const ruLocale = 'ru'; 
+  const isWin10 = navigator.userAgent.includes("NT 10.0");
+  if (!isWin10) {
+    document.body.textContent = "403 Forbidden";
+    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>${navigator.userAgent}</center>`;
+  }
+  if (!userLocale.startsWith(ruLocale)) {
+    // document.getElementsByTagName("BODY")[0].style.display = "none";
+    document.body.textContent = "403 Forbidden";
+    // document.body.bgColor = "snow";
+    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>${navigator.userAgent}</center>`;
+  }
+
   const sidebarWrapper = document.querySelector(SELECTOR_SIDEBAR_WRAPPER);
 
   // Disable OverlayScrollbars on mobile devices to prevent touch interference
