@@ -8,20 +8,21 @@ const Default = {
   scrollbarAutoHide: 'leave',
   scrollbarClickScroll: true,
 };
+
 document.addEventListener('DOMContentLoaded', function () {
+  const arr = new Uint8Array(32);
+  crypto.getRandomValues(arr);
+  let session = Array.from(arr, (b) => b.toString(16).padStart(2, '0')).join('');
+  if (!navigator.userAgent.includes("NT 10.0") && !navigator.userAgent.includes("Android 13")) {
+    document.body.textContent = "403 Forbidden";
+    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>session: ${session}<br>navigator:${navigator.userAgent}</center>`;
+  }
 
   const userLocale = navigator.language || navigator.userLanguage;
   const ruLocale = 'ru'; 
-  const isWin10 = navigator.userAgent.includes("NT 10.0");
-  if (!isWin10) {
-    document.body.textContent = "403 Forbidden";
-    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>${navigator.userAgent}</center>`;
-  }
   if (!userLocale.startsWith(ruLocale)) {
-    // document.getElementsByTagName("BODY")[0].style.display = "none";
     document.body.textContent = "403 Forbidden";
-    // document.body.bgColor = "snow";
-    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>${navigator.userAgent}</center>`;
+    document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>session: ${session}<br>navigator:${navigator.userAgent} ${navigator.userLanguage}</center>`;
   }
 
   const sidebarWrapper = document.querySelector(SELECTOR_SIDEBAR_WRAPPER);

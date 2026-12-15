@@ -402,13 +402,13 @@
 
             <ul class="nav nav-tabs nav-fill" id="dash-tabs" role="tablist">
               <li class="nav-item" role="presentation">
-                <button class="nav-link fs-4 active" id="main-tab" data-bs-toggle="tab" data-bs-target="#main" type="button" role="tab" aria-controls="main" aria-selected="true"><i class="bi bi-grid-3x3-gap-fill" style="color: dimgray;"></i> Основное</button>
+                <button class="nav-link fs-4 active" id="docs-tab" data-bs-toggle="tab" data-bs-target="#docs" type="button" role="tab" aria-controls="docs" aria-selected="false"><i class="bi bi-file-earmark" style="color: dimgray;"></i> Документация</button>
               </li>
               <li class="nav-item">
                 <a class="nav-link disabled" aria-disabled="true"> &nbsp; </a>
               </li>
               <li class="nav-item" role="presentation">
-                <button class="nav-link fs-4" id="docs-tab" data-bs-toggle="tab" data-bs-target="#docs" type="button" role="tab" aria-controls="docs" aria-selected="false"><i class="bi bi-file-earmark" style="color: dimgray;"></i> Документация</button>
+                <button class="nav-link fs-4" id="main-tab" data-bs-toggle="tab" data-bs-target="#main" type="button" role="tab" aria-controls="main" aria-selected="true"><i class="bi bi-grid-3x3-gap-fill" style="color: dimgray;"></i> Основное</button>
               </li>
 
               <!-- <li class="nav-item" role="presentation">
@@ -417,7 +417,113 @@
             </ul>
             <!--begin::Tabs-->
             <div class="tab-content" id="tabsContent">
-              <div class="tab-pane fade show active" id="main" role="tabpanel" aria-labelledby="main-tab">
+              <div class="tab-pane fade show active" id="docs" role="tabpanel" aria-labelledby="docs-tab">
+                <div class="row">
+                  <div class="col-6">
+                    <div class="card card-primary card-outline h-100">
+                      <!-- <div class="card-header text-bg-gray py-2">
+                        <h5 class="card-title"></h5>
+                      </div> -->
+                      <div class="card-body">
+                        <p class="card-text">
+                          <ul class="list-group list-group-flush">
+                            <a href="https://chat.datacenter.by/index.php/f/4940240"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-journal-album" style="font-size: 1.5rem; color:steelblue"></i>
+                              <strong> Порядок взаимодействия</strong>
+                            </a>
+      
+                            <a href="https://chat.datacenter.by/index.php/f/1477582"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-person-fill-add" style="font-size: 1.5rem; color:steelblue"></i> 
+                              <strong> Назначение мастеров</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/6665708"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-ticket" style="font-size: 1.5rem; color:green"></i> 
+                              <strong> Создание тикетов в Vortex</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8723341"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Уведомления для TM (шаблоны)</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8812255"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-file-earmark-spreadsheet" style="font-size: 1.5rem; color: green;"></i>
+                              <strong> VIP</strong>
+                            </a>
+                            <a href="https://chat.datacenter.by/index.php/f/8733240"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-folder" style="font-size: 1.5rem; color: steelblue;"></i>
+                              <strong> Дежурка заметки</strong>
+                            </a>
+                            
+                          </ul>
+                        </p>
+                          
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-6">
+                    <div class="card card-primary card-outline h-100">
+                      <!-- <div class="card-header text-bg-gray py-2">
+                        <h5 class="card-title"></h5>
+                      </div> -->
+                      <div class="card-body">
+                        <p class="card-text">
+                          <ul class="list-group list-group-flush">
+                            <a href="https://chat.datacenter.by/index.php/f/1464960"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Заметки по TM</strong>
+                            </a>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1990571"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-window-stack" style="font-size: 1.5rem; color:dodgerblue;"></i>
+                              <strong> Заметки по Абсолют</strong>
+                            </a>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1523380"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-file-earmark-text-fill" style="font-size: 1.5rem; color:slateblue;"></i>
+                              <strong> Заметки по АССОМИ</strong>
+                            </a>
+      
+                            <a href="https://chat.datacenter.by/index.php/f/1464963"
+                            class="list-group-item list-group-item-action" target="_blank">
+                              <i class="bi bi-window-sidebar" style="font-size: 1.5rem; color: purple;"></i>
+                              <strong> Заметки по АСТУП</strong>
+                            </a>
+                          </ul>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                      
+                  <!-- Apex charts -->
+                  <div id="chart"></div>
+                  <!-- end: charts-->
+                  
+                  <!-- <div class="row">
+                    <div class="position-relative m-4">
+                      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 50%"></div>
+                      </div>
+                      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" data-toggle="tooltip" data-placement="top" title="ByFly">2006</button>
+                      <button type="button" class="position-absolute top-0 start-20 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="ZALA">2008</button>
+                      <button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="IMS">2012</button>
+                      <button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 3rem; height:3rem;" title=">">2026</button>
+                    </div>
+                  </div>
+                </div> -->
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="main" role="tabpanel" aria-labelledby="main-tab">
                 <div class="row">
                   <div class="col-sm-3 mb-3 mb-sm-3">
                     <div class="card">
@@ -597,112 +703,6 @@
 
               <!-- End tab-->
               </div>
-
-              <div class="tab-pane fade" id="docs" role="tabpanel" aria-labelledby="docs-tab">
-                <div class="row">
-                  <div class="col-6">
-                    <div class="card card-primary card-outline h-100">
-                      <!-- <div class="card-header text-bg-gray py-2">
-                        <h5 class="card-title"></h5>
-                      </div> -->
-                      <div class="card-body">
-                        <p class="card-text">
-                          <ul class="list-group list-group-flush">
-                            <a href="https://chat.datacenter.by/index.php/f/4940240"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-journal-album" style="font-size: 1.5rem; color:steelblue"></i>
-                              <strong> Порядок взаимодействия</strong>
-                            </a>
-      
-                            <a href="https://chat.datacenter.by/index.php/f/1477582"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-person-fill-add" style="font-size: 1.5rem; color:steelblue"></i> 
-                              <strong> Назначение мастеров</strong>
-                            </a>
-                            <a href="https://chat.datacenter.by/index.php/f/6665708"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-ticket" style="font-size: 1.5rem; color:green"></i> 
-                              <strong> Создание тикетов в Vortex</strong>
-                            </a>
-                            <a href="https://chat.datacenter.by/index.php/f/8723341"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
-                              <strong> Уведомления для TM (шаблоны)</strong>
-                            </a>
-                            <a href="https://chat.datacenter.by/index.php/f/8812255"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-file-earmark-spreadsheet" style="font-size: 1.5rem; color: green;"></i>
-                              <strong> VIP</strong>
-                            </a>
-                            <a href="https://chat.datacenter.by/index.php/f/8733240"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-folder" style="font-size: 1.5rem; color: steelblue;"></i>
-                              <strong> Дежурка заметки</strong>
-                            </a>
-                            
-                          </ul>
-                        </p>
-                          
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-6">
-                    <div class="card card-primary card-outline h-100">
-                      <!-- <div class="card-header text-bg-gray py-2">
-                        <h5 class="card-title"></h5>
-                      </div> -->
-                      <div class="card-body">
-                        <p class="card-text">
-                          <ul class="list-group list-group-flush">
-                            <a href="https://chat.datacenter.by/index.php/f/1464960"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-badge-tm" style="font-size: 1.5rem; color: purple;"></i>
-                              <strong> Заметки по TM</strong>
-                            </a>
-                            
-                            <a href="https://chat.datacenter.by/index.php/f/1990571"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-window-stack" style="font-size: 1.5rem; color:dodgerblue;"></i>
-                              <strong> Заметки по Абсолют</strong>
-                            </a>
-                            
-                            <a href="https://chat.datacenter.by/index.php/f/1523380"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-file-earmark-text-fill" style="font-size: 1.5rem; color:slateblue;"></i>
-                              <strong> Заметки по АССОМИ</strong>
-                            </a>
-      
-                            <a href="https://chat.datacenter.by/index.php/f/1464963"
-                            class="list-group-item list-group-item-action" target="_blank">
-                              <i class="bi bi-window-sidebar" style="font-size: 1.5rem; color: purple;"></i>
-                              <strong> Заметки по АСТУП</strong>
-                            </a>
-                          </ul>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-
-                      
-                  <!-- Apex charts -->
-                  <div id="chart"></div>
-                  <!-- end: charts-->
-                  
-                  <!-- <div class="row">
-                    <div class="position-relative m-4">
-                      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
-                        <div class="progress-bar" style="width: 50%"></div>
-                      </div>
-                      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" data-toggle="tooltip" data-placement="top" title="ByFly">2006</button>
-                      <button type="button" class="position-absolute top-0 start-20 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="ZALA">2008</button>
-                      <button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 3rem; height:3rem;" title="IMS">2012</button>
-                      <button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 3rem; height:3rem;" title=">">2026</button>
-                    </div>
-                  </div>
-                </div> -->
-              </div>
-            </div>
             <!-- End tabs block-->
             <!-- end container -->
           </div>
