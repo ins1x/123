@@ -45,6 +45,16 @@
     
     <!--begin::Custom-->
     <link rel="stylesheet" href="../css/custom.css" />
+
+    <!-- custom style only for this page -->
+    <style>
+      .title {
+        font-weight: bold;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+        text-transform: uppercase;
+      }
+    </style>
     <!--end::Custom-->
 
     <!--begin::Color Mode Toggle-->
@@ -256,10 +266,10 @@
         <div class="app-content">
           <!--begin::Container-->
           <div class="container-fluid">
-            <div class="alert alert-light" role="alert">
+            <!-- <div class="alert alert-light" role="alert">
               На данной странице расположена техническая информация по настройке оборудования и различных услуг Белтелеком.<br>
               Если вас интересуют готовые ответы на <u>часто задаваемые вопросы</u> по услугам перейдите в раздел <i class="bi bi-person-badge"></i><a href="mbtk.html">Шаблоны МБТК</a>.
-            </div>
+            </div> -->
             <ul class="nav nav-tabs nav-fill" id="quicksetup-tabs" role="tablist">
               <li class="nav-item" role="presentation">
                 <h4><button class="nav-link active" id="byfly-tab" data-bs-toggle="tab" data-bs-target="#byfly" type="button" role="tab" aria-controls="byfly" aria-selected="true"><i class="bi bi-pci-card-network" style="color: DodgerBlue;"></i> ByFly</button></h4>
@@ -298,15 +308,15 @@
                               <img src="../assets/img/faq/cover/windows-network-status.png" class="img-thumbnail rounded border-0 d-block" alt="">
                             </div>
                             <div class="col">
-                              Справочные данные для настройки:
+                              <strong class="title text-secondary-emphasis">Справочные данные для настройки</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsecollapseDNStable" role="button" aria-expanded="false" aria-controls="collapseDNStable">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsecollapseDNStable" role="button" aria-expanded="false" aria-controls="collapseDNStable">
                                   <i class="bi bi-chevron-down"></i> Адреса DNS серверов
                                 </a>
                               </span>
 
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkPrefix" role="button" aria-expanded="false" aria-controls="collapseNetworkPrefix">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkPrefix" role="button" aria-expanded="false" aria-controls="collapseNetworkPrefix">
                                   <i class="bi bi-chevron-down"></i> Префиксы сети
                                 </a>
                               </span>
@@ -381,18 +391,7 @@
                               </tbody>
                             </table>
                           </div>
-                          <br>
 
-                          <h5>xDSL VPI-VCI</h5>
-                          <table class="table table-bordered table-striped-columns">
-                            <tbody>
-                              <tr>
-                                <td>Byfly - <strong>VPI 0 VCI 33</strong></td>
-                                <td>IPTV  - <strong>VPI 1 VCI 34</strong></td>
-                              </tr>
-                            </tbody>
-                          </table>
-      
                         </div>
 
                         <div class="collapse" id="collapseNetworkPrefix">
@@ -415,47 +414,47 @@
                         <div class="container">
                           <div class="row align-items-start">
                             <div class="col-6">
-                              Базовые настройки сетевого адаптера:
+                              <strong class="title text-secondary-emphasis">Базовые настройки сетевого адаптера</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCheckLocalIp" role="button" aria-expanded="false" aria-controls="collapseCheckLocalIp">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCheckLocalIp" role="button" aria-expanded="false" aria-controls="collapseCheckLocalIp">
                                   <i class="bi bi-chevron-down"></i> Проверить присвоенный IP
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapter" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapter">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapter" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapter">
                                   <i class="bi bi-chevron-down"></i> Настройка сетевой на PC
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapterTV" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapterTV">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseConfigureNetworkAdapterTV" role="button" aria-expanded="false" aria-controls="collapseConfigureNetworkAdapterTV">
                                   <i class="bi bi-chevron-down"></i> Настройка сети на TV
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkNetworkPPPoEconf" role="button" aria-expanded="false" aria-controls="collapseNetworkPPPoEconf">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkNetworkPPPoEconf" role="button" aria-expanded="false" aria-controls="collapseNetworkPPPoEconf">
                                   <i class="bi bi-chevron-down"></i> Настройка PPPoE
                                 </a>
                               </span>
                             </div>
                             <div class="col-6">
-                              Расширенные настройки сетевого адаптера:
+                              <strong class="title text-secondary-emphasis">Расширенные параметры адаптера</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6set" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6set">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkIpv6set" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6set">
                                   <i class="bi bi-chevron-down"></i> Настройка сетевой для IPv6
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkIpv6features" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6features">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkIpv6features" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6features">
                                   <i class="bi bi-chevron-down"></i> Особенности работы IPv6
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSpeedAndDuplex" role="button" aria-expanded="false" aria-controls="collapseSpeedAndDuplex">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSpeedAndDuplex" role="button" aria-expanded="false" aria-controls="collapseSpeedAndDuplex">
                                   <i class="bi bi-chevron-down"></i> Настройка авто-согласования (дуплекс)
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePPPoE32to29" role="button" aria-expanded="false" aria-controls="collapsePPPoE32to29">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePPPoE32to29" role="button" aria-expanded="false" aria-controls="collapsePPPoE32to29">
                                   <i class="bi bi-chevron-down"></i> Настройка блока статических IP под маску /29
                                 </a>
                               </span>
@@ -468,19 +467,19 @@
                               <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt="">
                             </div> -->
                             <div class="col-8">
-                              Физика подключения:
+                              <strong class="title text-secondary-emphasis">Физика подключения</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
                                   <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ45 (сетевой кабель)
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
                                   <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ11 и RJ12 (телефонный кабель)
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
                                   <i class="bi bi-chevron-down"></i> Кабели и коннекторы (SC/APC - SC/UPC)
                                 </a>
                               </span>
@@ -987,7 +986,7 @@
                       </div>
                       <div class="card-body">
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseModemWebInterface" role="button" aria-expanded="false" aria-controls="collapseModemWebInterface">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseModemWebInterface" role="button" aria-expanded="false" aria-controls="collapseModemWebInterface">
                             <i class="bi bi-chevron-down"></i> Если не заходит в веб-интерфейс модема
                           </a>
                           <div class="collapse" id="collapseModemWebInterface">
@@ -1001,7 +1000,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHalfDuplex" role="button" aria-expanded="false" aria-controls="collapseHalfDuplex">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseHalfDuplex" role="button" aria-expanded="false" aria-controls="collapseHalfDuplex">
                             <i class="bi bi-chevron-down"></i> Скорость не поднимается выше 100 Мбит-с
                           </a>
                           <div class="collapse" id="collapseHalfDuplex">
@@ -1024,7 +1023,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseResetNetwork" role="button" aria-expanded="false" aria-controls="collapseResetNetwork">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseResetNetwork" role="button" aria-expanded="false" aria-controls="collapseResetNetwork">
                             <i class="bi bi-chevron-down"></i> Сброс сети (Windows)
                           </a>
                           <div class="collapse" id="collapseResetNetwork">
@@ -1058,104 +1057,39 @@
                         </span>
 
                         <span class="d-block">  
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemDevices" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemDevices">
-                            <i class="bi bi-chevron-down"></i> Поиск устройств перегружающих канал доступа
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkTroubleshootingDNS" role="button" aria-expanded="false" aria-controls="collapseNetworkTroubleshootingDNS">
+                            <i class="bi bi-chevron-down"></i> Проблемы с настройкой DNS
                           </a>
-                          <div class="collapse" id="collapseNetworkProblemDevices">
-                            <h5>Загрузка канала</h5>
-                            <p>
-                              Причиной нестабильной работы сети может быть устройство которое занимает весь доступный канал. 
-                              Проанализировать сеть можно:
-                            </p>
+                          <div class="collapse" id="collapseNetworkTroubleshootingDNS">
+                            Частые причины, почему служба DNS не работает корректно:
                             <ul>
-                              <li>
-                                Встроенной командой <a href="https://putty.org.ru/articles/netstat-linux-examples">netstat</a> через консоль. Отобразит список всех активных подключений и портов (TCP, и UDP) <code>netstat -an</code>
-                                <code>
-                                  <pre style="white-space: pre-line;">
-                                    Активные подключения
-
-                                    Имя    Локальный адрес        Внешний адрес          Состояние
-                                    TCP    127.0.0.1:61459        127.0.0.1:61460        ESTABLISHED
-                                    TCP    192.168.1.108:139      0.0.0.0:0              LISTENING
-                                    TCP    192.168.1.108:49524    98.66.133.184:443      ESTABLISHED
-                                    TCP    192.168.56.1:139       0.0.0.0:0              LISTENING
-                                    TCP    [::]:135               [::]:0                 LISTENING
-                                    TCP    [::]:445               [::]:0                 LISTENING          
-                                  </pre>
-                                </code>
-                              </li>
-                              <li>
-                                Бесплатной программой <a href="https://learn.microsoft.com/ru-ru/sysinternals/downloads/tcpview">TCPView</a> 
-                                которая будет отображать подробные описания всех конечных точек TCP и UDP в вашей системе, 
-                                включая локальные и удаленные адреса и состояние TCP-подключений. 
-                                Аналоги <a href="https://www.nirsoft.net/utils/cports.html">CurrPorts</a> и <a href="https://www.nirsoft.net/utils/network_traffic_view.html">NetworkTrafficView</a>.  
-                              </li>
+                              <li>Начать стоит с проверки сетевой, какие DNS указаны в настройках сетевой</li> 
+                              <li>Проверить не сбрасывает ли система адреса на «автомат» (часто из-за VPN/антивируса или конфликта IPv4/IPv6) и работает ли вообще разрешение имён в обход кэша.</li>
+                              <li>Перехват роутером или провайдером. Если в роутере включён DNS-прокси/DHCP-переназначение или блокировка сторонних резолверов, ручной DNS на ПК может работать криво либо таймаутить.</li>
+                              <li>Конфликт IPv4 и IPv6. В свойствах адаптера прописан IPv4 DNS, а IPv6 оставлен в авторежиме и отдаёт нерабочий адрес.</li>
+                              <li>VPN, прокси, фаервол и антивирусы. «Умная» защита и туннели часто подменяют DNS или режут 53-й порт/DoH.</li>
+                              <li>Служба DNS-клиент. Проверьте через services.msc, что DNS Client запущен, а системная дата и время выставлены верно (критично для защищённого DNS / DoH).</li>
+                              <li>Несколько активных интерфейсов. В ncpa.cpl (<kbd>Win+R</kbd> - ncpa.cpl) убедитесь, что меняете свойства нужного подключения (Ethernet/Wi-Fi), а не виртуального адаптера.</li>
+                              <li>Если настраиваете PPPoE или роутер в режиме моста, проверьте, не перезаписывает ли сессия параметры при переподключении.</li>
+                            </ul>
+                            Откройте cmd или PowerShell и посмотрите, что реально подхватил адаптер:
+                            <ul>
+                              <li><code>ipconfig /all</code> — проверьте поля DNS-серверы и нет ли лишнего IPv6-резолвера.</li>
+                              <li>nslookup <code>example.com 8.8.8.8</code> — если запрос идёт, а обычный nslookup example.com падает, проблема в локальной настройке или службе.</li>
+                            </ul>
+                            Очистка кэша DNS и перезапрос (от имени администратора):
+                            <code class="language-shell" data-lang="shell">
+                              <pre style="white-space: pre-line;">
+                                ipconfig /flushdns
+                                ipconfig /registerdns
+                              </pre>
+                            </code>
                             </ul>
                           </div>
                         </span>
 
                         <span class="d-block">  
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemMacflood" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemMacflood">
-                            <i class="bi bi-chevron-down"></i> Коллизии MAC-адресов и MAC-flood
-                          </a>
-                          <div class="collapse" id="collapseNetworkProblemMacflood">
-                            <p>
-                              <a hre="https://habr.com/ru/articles/155265/">Коллизии MAC-адресов</a> — это ситуации, когда двум устройствам в одной сети присвоен одинаковый физический адрес. 
-                              Это нарушает маршрутизацию пакетов, вызывает перебои со связью, внезапные обрывы соединений или полную блокировку доступа к интернету.
-                            </p>
-                            
-                            <p>Причины:</p>
-                            <ul>
-                              <li>
-                                Рандомизации. Современные ОС (iOS, Android, Windows) генерируют случайные MAC-адреса для приватности, и иногда они могут совпасть. 
-                                Cбой в работе ПО может привести к генерации множество MAC адресов и переполенения <a href="https://linkmeup.gitbook.io/sdsm/14.-packet-life/3.-tipov-chipov/2-cam-content-addressable-memory">таблицы CAM</a> на роутере.
-                              </li>
-                              <li>
-                                Программные сбои такие как ошибки клонирования MAC на роутерах, сбои в работе сетевых интерфейсов (драйвера) или установки операционной системы из образа или виртуальной машины. 
-                                Могут вызывать ситуации когда двум сетевым адаптерам присваивается одинаковый MAC адрес
-                              </li>
-                              <li>
-                                Аппаратных ограничений свитчей (<a herf="https://habr.com/ru/articles/155265/">хэш-коллизии</a>). Многие коммутаторы используют хэш-таблицы для быстрого поиска. 
-                                Если в один момент в VLAN приходит слишком много случайных адресов, адреса могут "накладываться" друг на друга в памяти коммутатора, что приводит к потере пакетов.
-                              </li>
-                            </ul>
-                          </div>
-                        </span>
-
-                        <span class="d-block">  
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkProblemTraffic" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemTraffic">
-                            <i class="bi bi-chevron-down"></i> Поиск аномального траффика
-                          </a>
-                          <div class="collapse" id="collapseNetworkProblemTraffic">
-                            <p>
-                              При отправке с пользовательского оборудования в секунду более 10 пакетов широковещательного (broadcast) трафика или 10 пакетов, 
-                              отправленных по адресу групповой рассылки (multicast), на несколько секунд на порту "замораживается" весь трафик - не принимается и не передается. 
-                              По истечении этих секунд порт возвращается в нормальное состояние. Трафик на Вашем порту автоматически блокируется при обнаружении паразитного multicast или broadcast трафика.
-                            </p>
-                            <ul>
-                              <li>
-                                Broadcast/Multicast шторм на порту. Причиной могут быть некоторые сетевые программы, например Hamachi (программа для создания виртуальных ЛС) и приложения для поиска устройств в локальной сети (поиск принтеров, снифферы и сканеры сети, антивирусы). 
-                                Некоторые сетевые игрушки с неоптимизированным сетевым стеком, в следствие чего данные игры достаточно сильно флудят бродкастом во время поиска серверов, и работы в целом. 
-                              </li>
-                              <li>
-                                P2P-клиенты могут искать пиров в локальной сети при определённых обстоятельствах. Например активный торрент клиент каждые несколько минут высылает пачкой N запросов, где N - число запущенных торрентов: 
-                                <code>BT-SEARCH * HTTP/1.1 Host: 239.192.152.143:6771</code> что при большом количестве торрентов вызывает Multicast storm на порту.
-                              </li>
-                              <li>
-                                Закольцовка (сетевая петля, loop) — это аварийная ситуация в локальной сети, при которой пакеты данных начинают бесконечно циркулировать (ходить по кругу) между сетевыми устройствами. Это перегружает оборудование и полностью парализует работу сети.
-                                Причины в неправильном монтаже сетевых кабелей, либо распиновке сетевых розеток оба вывода которых подключаются к одному роутеру. Учитывайте, что кольца иногда бывают "нематериальные". 
-                                Может зависить от конфигурации сервисов абонентом в локальной либо беспроводной сети. Например некорректно настроенный мост между беспроводным и проводным сегментами сети. 
-                              </li>
-                              <li>
-                                NetBIOS-трафик. NetBIOS применяется для поиска устройств и разрешения имен в локальных сетях (LAN), он устарел. Основной источник флуда в сети и инициатор лавинных ARP-запросов.  
-                                В современных сетях Microsoft рекомендует <a href="https://winitpro.ru/index.php/2017/08/21/otklyuchenie-netbios-cherez-tcpip-i-llmnr-v-domene-s-pomoshhyu-gpo/">отключать NetBIOS</a> over TCP/IP для повышения безопасности и использовать вместо него службу DNS и протоколы вроде SMB2/3 
-                              </li>
-                            </ul>
-                          </div>
-                        </span>
-
-                        <span class="d-block">  
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkLTEtrouble" role="button" aria-expanded="false" aria-controls="collapseNetworkLTEtrouble">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkLTEtrouble" role="button" aria-expanded="false" aria-controls="collapseNetworkLTEtrouble">
                             <i class="bi bi-chevron-down"></i> Решение проблем с подключением к LTE
                           </a>
                           <div class="collapse" id="collapseNetworkLTEtrouble">
@@ -1182,8 +1116,8 @@
                         </span>
 
                         <span class="d-block">  
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseNetworkTroubleshooting" role="button" aria-expanded="false" aria-controls="collapseNetworkTroubleshooting">
-                            <i class="bi bi-chevron-down"></i> Решение возможных проблем при сетевом подключении
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkTroubleshooting" role="button" aria-expanded="false" aria-controls="collapseNetworkTroubleshooting">
+                            <i class="bi bi-chevron-down"></i> Решение возможных проблем с сетевым подключением
                           </a>
                           <div class="collapse" id="collapseNetworkTroubleshooting">
                             <p>
@@ -1244,9 +1178,109 @@
                           </div>
                         </span>
 
-                        VPN:
+                        <strong class="title text-secondary-emphasis">Поиск проблемных устройств в сети</strong>
+
+                        
+                        <span class="d-block">  
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkProblemDevices" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemDevices">
+                            <i class="bi bi-chevron-down"></i> Поиск устройств перегружающих канал доступа
+                          </a>
+                          <div class="collapse" id="collapseNetworkProblemDevices">
+                            <h5>Загрузка канала</h5>
+                            <p>
+                              Причиной нестабильной работы сети может быть устройство которое занимает весь доступный канал. 
+                              Проанализировать сеть можно:
+                            </p>
+                            <ul>
+                              <li>
+                                Встроенной командой <a href="https://putty.org.ru/articles/netstat-linux-examples">netstat</a> через консоль. Отобразит список всех активных подключений и портов (TCP, и UDP) <code>netstat -an</code>
+                                <code>
+                                  <pre style="white-space: pre-line;">
+                                    Активные подключения
+
+                                    Имя    Локальный адрес        Внешний адрес          Состояние
+                                    TCP    127.0.0.1:61459        127.0.0.1:61460        ESTABLISHED
+                                    TCP    192.168.1.108:139      0.0.0.0:0              LISTENING
+                                    TCP    192.168.1.108:49524    98.66.133.184:443      ESTABLISHED
+                                    TCP    192.168.56.1:139       0.0.0.0:0              LISTENING
+                                    TCP    [::]:135               [::]:0                 LISTENING
+                                    TCP    [::]:445               [::]:0                 LISTENING          
+                                  </pre>
+                                </code>
+                              </li>
+                              <li>
+                                Бесплатной программой <a href="https://learn.microsoft.com/ru-ru/sysinternals/downloads/tcpview">TCPView</a> 
+                                которая будет отображать подробные описания всех конечных точек TCP и UDP в вашей системе, 
+                                включая локальные и удаленные адреса и состояние TCP-подключений. 
+                                Аналоги <a href="https://www.nirsoft.net/utils/cports.html">CurrPorts</a> и <a href="https://www.nirsoft.net/utils/network_traffic_view.html">NetworkTrafficView</a>.  
+                              </li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">  
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkProblemMacflood" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemMacflood">
+                            <i class="bi bi-chevron-down"></i> Коллизии MAC-адресов и MAC-flood
+                          </a>
+                          <div class="collapse" id="collapseNetworkProblemMacflood">
+                            <p>
+                              <a hre="https://habr.com/ru/articles/155265/">Коллизии MAC-адресов</a> — это ситуации, когда двум устройствам в одной сети присвоен одинаковый физический адрес. 
+                              Это нарушает маршрутизацию пакетов, вызывает перебои со связью, внезапные обрывы соединений или полную блокировку доступа к интернету.
+                            </p>
+                            
+                            <p>Причины:</p>
+                            <ul>
+                              <li>
+                                Рандомизации. Современные ОС (iOS, Android, Windows) генерируют случайные MAC-адреса для приватности, и иногда они могут совпасть. 
+                                Cбой в работе ПО может привести к генерации множество MAC адресов и переполенения <a href="https://linkmeup.gitbook.io/sdsm/14.-packet-life/3.-tipov-chipov/2-cam-content-addressable-memory">таблицы CAM</a> на роутере.
+                              </li>
+                              <li>
+                                Программные сбои такие как ошибки клонирования MAC на роутерах, сбои в работе сетевых интерфейсов (драйвера) или установки операционной системы из образа или виртуальной машины. 
+                                Могут вызывать ситуации когда двум сетевым адаптерам присваивается одинаковый MAC адрес
+                              </li>
+                              <li>
+                                Аппаратных ограничений свитчей (<a herf="https://habr.com/ru/articles/155265/">хэш-коллизии</a>). Многие коммутаторы используют хэш-таблицы для быстрого поиска. 
+                                Если в один момент в VLAN приходит слишком много случайных адресов, адреса могут "накладываться" друг на друга в памяти коммутатора, что приводит к потере пакетов.
+                              </li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">  
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkProblemTraffic" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemTraffic">
+                            <i class="bi bi-chevron-down"></i> Поиск аномального траффика
+                          </a>
+                          <div class="collapse" id="collapseNetworkProblemTraffic">
+                            <p>
+                              При отправке с пользовательского оборудования в секунду более 10 пакетов широковещательного (broadcast) трафика или 10 пакетов, 
+                              отправленных по адресу групповой рассылки (multicast), на несколько секунд на порту "замораживается" весь трафик - не принимается и не передается. 
+                              По истечении этих секунд порт возвращается в нормальное состояние. Трафик на Вашем порту автоматически блокируется при обнаружении паразитного multicast или broadcast трафика.
+                            </p>
+                            <ul>
+                              <li>
+                                Broadcast/Multicast шторм на порту. Причиной могут быть некоторые сетевые программы, например Hamachi (программа для создания виртуальных ЛС) и приложения для поиска устройств в локальной сети (поиск принтеров, снифферы и сканеры сети, антивирусы). 
+                                Некоторые сетевые игрушки с неоптимизированным сетевым стеком, в следствие чего данные игры достаточно сильно флудят бродкастом во время поиска серверов, и работы в целом. 
+                              </li>
+                              <li>
+                                P2P-клиенты могут искать пиров в локальной сети при определённых обстоятельствах. Например активный торрент клиент каждые несколько минут высылает пачкой N запросов, где N - число запущенных торрентов: 
+                                <code>BT-SEARCH * HTTP/1.1 Host: 239.192.152.143:6771</code> что при большом количестве торрентов вызывает Multicast storm на порту.
+                              </li>
+                              <li>
+                                Закольцовка (сетевая петля, loop) — это аварийная ситуация в локальной сети, при которой пакеты данных начинают бесконечно циркулировать (ходить по кругу) между сетевыми устройствами. Это перегружает оборудование и полностью парализует работу сети.
+                                Причины в неправильном монтаже сетевых кабелей, либо распиновке сетевых розеток оба вывода которых подключаются к одному роутеру. Учитывайте, что кольца иногда бывают "нематериальные". 
+                                Может зависить от конфигурации сервисов абонентом в локальной либо беспроводной сети. Например некорректно настроенный мост между беспроводным и проводным сегментами сети. 
+                              </li>
+                              <li>
+                                NetBIOS-трафик. NetBIOS применяется для поиска устройств и разрешения имен в локальных сетях (LAN), он устарел. Основной источник флуда в сети и инициатор лавинных ARP-запросов.  
+                                В современных сетях Microsoft рекомендует <a href="https://winitpro.ru/index.php/2017/08/21/otklyuchenie-netbios-cherez-tcpip-i-llmnr-v-domene-s-pomoshhyu-gpo/">отключать NetBIOS</a> over TCP/IP для повышения безопасности и использовать вместо него службу DNS и протоколы вроде SMB2/3 
+                              </li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <strong class="title text-secondary-emphasis">VPN</strong>
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
                             <i class="bi bi-chevron-down"></i> Не работает VPN 
                           </a>
                           <div class="collapse" id="collapseVPNFail">
@@ -1256,12 +1290,15 @@
                               <li>Если проблема наблюдается у всех пользователей, и Вы используете схему с маршрутизатором и/или сервером доступа, рекомендуем Вам проверить корректность настроек данного оборудования.</li>
                               <li>Проверьте сетевую связанность: рекомендуем выполнить команду ping и tracert (traceroute) с одной точки до другой, между которыми должен происходить обмен данными, и наоборот. Если подключение пользователей происходит через маршрутизатор к серверу, то эти же команды к адресу сервера и наоборот.</li>
                             </ul>
-                           Проверить доступность точки: На ноутбуке/компьютере нажимаем сочетание двух клавиш Win + R. В появившемся окне пишем команду cmd. В окне командной строки вводим команду ping X.Х.Х.Х (адрес точки). Нажимаем клавишу Enter.
+                            Проверить доступность точки: 
+                            <ul>
+                              На ноутбуке/компьютере нажимаем сочетание двух клавиш <kbd>Win + R</kbd>. В появившемся окне пишем команду cmd - В окне командной строки вводим команду <code>ping X.Х.Х.Х</code> (где X.X.X.X адрес точки PE) - Нажимаем клавишу Enter.
+                            </ul>
                           </div>
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
                             <i class="bi bi-chevron-down"></i> Настройка сети под VPN 
                           </a>
                           <div class="collapse" id="collapseVPNethconfig">
@@ -1313,6 +1350,29 @@
                           </div>
                         </span>
 
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNprotocols" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Протоколы VPN
+                          </a>
+                          <div class="collapse" id="collapseVPNprotocols">
+                            <p>
+                              VPN-протокол — это набор правил, по которому устройство и сервер договариваются о шифровании, проверке подлинности и передаче трафика. 
+                              На практике выбор упирается в три вещи: скорость, совместимость и устойчивость к блокировкам/DPI.
+                            </p>
+                            
+                            Основные протоколы:
+                            <ul>
+                              <li>PPTP — быстрый, но криптографически слабый.</li>
+                              <li>L2TP/IPSec (без обфускации) — медленнее современных аналогов из-за двойной инкапсуляции и хуже переносит жёсткую фильтрацию.</li>
+                              <li>IKEv2/IPSec — хорошо держит соединение при переключении между Wi-Fi и мобильным интернетом. Часто встречается во встроенных клиентах и корпоративных сценариях.</li>
+                              <li>Протоколы с маскировкой (VLESS / XTLS-Reality, Trojan, Shadowsocks, Amnezia/FakeTLS) — нужны там, где важен обход фильтрации: трафик маскируется под обычный HTTPS или прокси-поток.</li>
+                              <li>GRE (Generic Routing Encapsulation) — это протокол туннелирования (IP-протокол № 47), который заворачивает пакеты одного протокола внутрь другого без шифрования. Сам по себе он не является полноценным защищённым VPN, но часто используется для связки сетей «точка-точка» или в паре с IPsec.</li>
+                              <li>WireGuard — быстрый и лёгкий современный протокол с шифрованием ChaCha20. Хорош для игр, стриминга и повседневного трафика, но «чистый» вариант без обфускации проще распознать при глубоком анализе пакетов.</li>
+                              <li>OpenVPN — проверенный временем стандарт с открытым кодом и гибкой настройкой (UDP быстрее, TCP стабильнее в проблемных сетях). Уступает WireGuard по скорости и накладным расходам.</li>
+                            </ul>
+                          </div>
+                        </span>
+
                       </div>
                     </div>  
                   </div>
@@ -1327,21 +1387,21 @@
                         <div class="container">
                           <div class="row align-items-start">
                             <div class="col">
-                              <img src="../assets/img/faq/cover/pub-wifi.png" class="img-thumbnail rounded border-0 d-block" alt="">
+                              <img src="../assets/img/faq/cover/pub-wifi.png" class="img-thumbnail rounded border-0 d-block" height="100" width="150" alt="">
                             </div>
                             <div class="col">
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiAPmodes" role="button" aria-expanded="false" aria-controls="collapseWifiAPmodes">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiAPmodes" role="button" aria-expanded="false" aria-controls="collapseWifiAPmodes">
                                   <i class="bi bi-chevron-down"></i> Режимы работы точки доступа
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiClass" role="button" aria-expanded="false" aria-controls="collapseWifiClass">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiClass" role="button" aria-expanded="false" aria-controls="collapseWifiClass">
                                   <i class="bi bi-chevron-down"></i> Классы и стандарты Wi-Fi
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTechnology" role="button" aria-expanded="false" aria-controls="collapseWifiTechnology">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiTechnology" role="button" aria-expanded="false" aria-controls="collapseWifiTechnology">
                                   <i class="bi bi-chevron-down"></i> Технологии Wi-Fi
                                 </a>
                               </span>
@@ -1352,37 +1412,37 @@
                         <div class="container">
                           <div class="row align-items-start">
                             <div class="col-6">
-                              Выбор местоположения:
+                              <strong class="title text-secondary-emphasis">Выбор местоположения</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiPlace" role="button" aria-expanded="false" aria-controls="collapseWifiPlace">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiPlace" role="button" aria-expanded="false" aria-controls="collapseWifiPlace">
                                   <i class="bi bi-chevron-down"></i> Выбор места установки оборудования
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalTable" role="button" aria-expanded="false" aria-controls="collapseWifiSignalTable">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiSignalTable" role="button" aria-expanded="false" aria-controls="collapseWifiSignalTable">
                                   <i class="bi bi-chevron-down"></i> Затухание сигнала через препядствия
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiInterference" role="button" aria-expanded="false" aria-controls="collapseWifiInterference">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiInterference" role="button" aria-expanded="false" aria-controls="collapseWifiInterference">
                                   <i class="bi bi-chevron-down"></i> Возможные причины и помехи
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiSignalQuality" role="button" aria-expanded="false" aria-controls="collapseWifiSignalQuality">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiSignalQuality" role="button" aria-expanded="false" aria-controls="collapseWifiSignalQuality">
                                   <i class="bi bi-chevron-down"></i> Соответствие Wi-Fi сигнала
                                 </a>
                               </span>
                             </div>
                             <div class="col-6">
-                              Выбор оборудования:
+                              <strong class="title text-secondary-emphasis">Выбор оборудования</strong>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChooseRouter" role="button" aria-expanded="false" aria-controls="collapseWifiChooseRouter">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChooseRouter" role="button" aria-expanded="false" aria-controls="collapseWifiChooseRouter">
                                   <i class="bi bi-chevron-down"></i> Выбор Wi-Fi роутера
                                 </a>
                               </span>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiextender" role="button" aria-expanded="false" aria-controls="collapseWifiextender">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiextender" role="button" aria-expanded="false" aria-controls="collapseWifiextender">
                                   <i class="bi bi-chevron-down"></i> Виды Wi-fi оборудования
                                 </a>
                               </span>
@@ -1825,9 +1885,9 @@
                       </div>
                       <div class="card-body">
 
-                        Решение проблем с подключением на устройствах:
+                        <strong class="title text-secondary-emphasis">Решение проблем с подключением на устройствах</strong>
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseRecreateWLAN" role="button" aria-expanded="false" aria-controls="collapseRecreateWLAN">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseRecreateWLAN" role="button" aria-expanded="false" aria-controls="collapseRecreateWLAN">
                             <i class="bi bi-chevron-down"></i> Забыть сеть Wi-fi
                           </a>
                           <div class="collapse" id="collapseRecreateWLAN">
@@ -1872,7 +1932,7 @@
                         <span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootMobile" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootMobile">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiTroubleshootMobile" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootMobile">
                             <i class="bi bi-chevron-down"></i> Решения для мобильных устройств
                           </a>
                           <div class="collapse" id="collapseWifiTroubleshootMobile">                            
@@ -1894,7 +1954,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootTV" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootTV">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiTroubleshootTV" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootTV">
                             <i class="bi bi-chevron-down"></i> Решения для телевизоров
                           </a>
                           <div class="collapse" id="collapseWifiTroubleshootTV">
@@ -1913,7 +1973,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiTroubleshootPC" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootPC">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiTroubleshootPC" role="button" aria-expanded="false" aria-controls="collapseWifiTroubleshootPC">
                             <i class="bi bi-chevron-down"></i> Решения для компьютеров и ноутбуков
                           </a>
                           <div class="collapse" id="collapseWifiTroubleshootPC">
@@ -1947,7 +2007,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseLowSecIphone" role="button" aria-expanded="false" aria-controls="collapseLowSecIphone">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseLowSecIphone" role="button" aria-expanded="false" aria-controls="collapseLowSecIphone">
                             <i class="bi bi-chevron-down"></i> Слабая защита Wi-Fi в iPhone
                           </a>
                           <div class="collapse" id="collapseLowSecIphone">
@@ -1958,9 +2018,10 @@
                             </p>
                           </div>
                         </span>
-                        Рекомендации по настройке Wi-Fi:
+
+                        <strong class="title text-secondary-emphasis">Рекомендации по настройке Wi-Fi</strong>
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChannelsTips" role="button" aria-expanded="false" aria-controls="collapseWifiChannelsTips">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelsTips" role="button" aria-expanded="false" aria-controls="collapseWifiChannelsTips">
                             <i class="bi bi-chevron-down"></i> Настройка канала Wi-Fi
                           </a>
                           <div class="collapse" id="collapseWifiChannelsTips">
@@ -1999,7 +2060,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiEncryption" role="button" aria-expanded="false" aria-controls="collapseWifiEncryption">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiEncryption" role="button" aria-expanded="false" aria-controls="collapseWifiEncryption">
                             <i class="bi bi-chevron-down"></i> Настройка шифрования WPA2 - WPA3
                           </a>
                           <div class="collapse" id="collapseWifiEncryption">
@@ -2017,7 +2078,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiChannelWidth" role="button" aria-expanded="false" aria-controls="collapseWifiChannelWidth">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelWidth" role="button" aria-expanded="false" aria-controls="collapseWifiChannelWidth">
                             <i class="bi bi-chevron-down"></i> Настройка ширины канала
                           </a>
                           <div class="collapse" id="collapseWifiChannelWidth">
@@ -2082,7 +2143,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiRecomendations" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations">
                             <i class="bi bi-chevron-down"></i> Общие рекомендации по улучшению сигнала
                           </a>
                           <div class="collapse" id="collapseWifiRecomendations">
@@ -2177,7 +2238,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseWifiRecomendations5G" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations5G">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations5G" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations5G">
                             <i class="bi bi-chevron-down"></i> Рекомендации для сетей 5G
                           </a>
                           <div class="collapse" id="collapseWifiRecomendations5G">
@@ -2201,9 +2262,10 @@
                             <p><a href="https://help.keenetic.com/hc/ru/articles/213968709">Что влияет на работу беспроводных сетей Wi-Fi? Что может являться источником помех и каковы их возможные причины?</a></p>        
                           </div>
                         </span>
-                        Общедоступные точки Wi-fi:
+                        
+                        <strong class="title text-secondary-emphasis">Общедоступные точки Wi-fi</strong>
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseByflyWifi" role="button" aria-expanded="false" aria-controls="collapseByflyWifi">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseByflyWifi" role="button" aria-expanded="false" aria-controls="collapseByflyWifi">
                             <i class="bi bi-chevron-down"></i> Общедоступный Wi-fi (ciscowifi.beltelecom.by) 
                           </a>
                           <div class="collapse" id="collapseByflyWifi">
@@ -2239,7 +2301,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiSSID" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiSSID">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiSSID" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiSSID">
                             <i class="bi bi-chevron-down"></i> Точки Wi-fi для юр.лиц настройка SSID
                           </a>
                           <div class="collapse" id="collapsePortalCiscoWifiSSID">
@@ -2253,7 +2315,7 @@
                         </span>
 
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiPin" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiPin">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePortalCiscoWifiPin" role="button" aria-expanded="false" aria-controls="collapsePortalCiscoWifiPin">
                             <i class="bi bi-chevron-down"></i> Точки Wi-fi PIN-коды
                           </a>
                           <div class="collapse" id="collapsePortalCiscoWifiPin">
@@ -2297,12 +2359,12 @@
               <div class="col-sm-6 mb-3 mb-sm-3">
                 <div id="zala-manual" class="card">
                   <div class="card-header text-bg-gray py-2">
-                    <h3 class="fs-4 card-title"><i class="bi bi-book"></i> Руководства пользователя</h3>
+                    <h3 class="fs-4 card-title"><i class="bi bi-book"></i> Руководства пользователя ZALA</h3>
                   </div>
                   <div class="card-body">
                     <!-- <img src="https://www.beltelecom.by/sites/default/files/brands_200x100/zala-color.png" height="300" width="200" class="img-fluid" alt=""> -->
 
-                    <img src="../assets/brands/zala.png" class="img-thumbnail border-0 d-block" height="200" width="200" alt="">
+                    <img src="../assets/brands/zala.png" class="img-thumbnail border-0 d-block" height="100" width="150" alt="">
 
                     Руководство пользователя IPTV:
                     <ul>
@@ -2343,10 +2405,10 @@
                   </div>
                   <div class="card-body">
                     
-                    <img src="../assets/img/faq/cover/zala-stb-logo.png" class="img-thumbnail border-0 rounded mx-auto d-block" height="200" width="200" alt="">
+                    <img src="../assets/img/faq/cover/zala-stb-logo.png" class="img-thumbnail border-0 rounded mx-auto d-block" height="120" width="150" alt="">
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBiptvsetup" role="button" aria-expanded="false" aria-controls="collapseSTBiptvsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBiptvsetup" role="button" aria-expanded="false" aria-controls="collapseSTBiptvsetup">
                         <i class="bi bi-chevron-down"></i> Настройка STB приставки интерактивного ТВ
                       </a>
                       <div class="collapse" id="collapseSTBiptvsetup">
@@ -2368,7 +2430,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBsmartDVsetup" role="button" aria-expanded="false" aria-controls="collapseSTBsmartDVsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBsmartDVsetup" role="button" aria-expanded="false" aria-controls="collapseSTBsmartDVsetup">
                         <i class="bi bi-chevron-down"></i> Настройка DV приставки
                       </a>
                       <div class="collapse" id="collapseSTBsmartDVsetup">
@@ -2430,7 +2492,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBsmartSMLsetup" role="button" aria-expanded="false" aria-controls="collapseSTBsmartSMLsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBsmartSMLsetup" role="button" aria-expanded="false" aria-controls="collapseSTBsmartSMLsetup">
                         <i class="bi bi-chevron-down"></i> Настройка SML приставки
                       </a>
                       <div class="collapse" id="collapseSTBsmartSMLsetup">
@@ -2472,7 +2534,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBDVBTsetup" role="button" aria-expanded="false" aria-controls="collapseSTBDVBTsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBDVBTsetup" role="button" aria-expanded="false" aria-controls="collapseSTBDVBTsetup">
                         <i class="bi bi-chevron-down"></i> Настройка DVB-T приставки эфирного ТВ
                       </a>
                       <div class="collapse" id="collapseSTBDVBTsetup">
@@ -2502,7 +2564,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBreset" role="button" aria-expanded="false" aria-controls="collapseSTBreset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBreset" role="button" aria-expanded="false" aria-controls="collapseSTBreset">
                         <i class="bi bi-chevron-down"></i> Сброс настроек на приставках
                       </a>
                       <div class="collapse" id="collapseSTBreset">
@@ -2514,7 +2576,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBwificonnect" role="button" aria-expanded="false" aria-controls="collapseSTBwificonnect">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBwificonnect" role="button" aria-expanded="false" aria-controls="collapseSTBwificonnect">
                         <i class="bi bi-chevron-down"></i> Подключить STB к Wi-fi
                       </a>
                       <div class="collapse" id="collapseSTBwificonnect">
@@ -2530,7 +2592,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSTBusb" role="button" aria-expanded="false" aria-controls="collapseSTBusb">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSTBusb" role="button" aria-expanded="false" aria-controls="collapseSTBusb">
                         <i class="bi bi-chevron-down"></i> Поддержка мультимедиа через USB 
                       </a>
                       <div class="collapse" id="collapseSTBusb">
@@ -2575,7 +2637,7 @@
                     </ul>                    
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBcammod" role="button" aria-expanded="false" aria-controls="collapseDVBcammod">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBcammod" role="button" aria-expanded="false" aria-controls="collapseDVBcammod">
                         <i class="bi bi-chevron-down"></i> Какой телевизионный приемник совместим с CAM-модулем
                       </a>
                       <div class="collapse" id="collapseDVBcammod">
@@ -2587,7 +2649,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBsmartcardpos" role="button" aria-expanded="false" aria-controls="collapseDVBsmartcardpos">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBsmartcardpos" role="button" aria-expanded="false" aria-controls="collapseDVBsmartcardpos">
                         <i class="bi bi-chevron-down"></i> Какой стороной вставлять CAM модуль и SMART карту
                       </a>
                       <div class="collapse" id="collapseDVBsmartcardpos">
@@ -2599,7 +2661,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBcaminit" role="button" aria-expanded="false" aria-controls="collapseDVBcaminit">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBcaminit" role="button" aria-expanded="false" aria-controls="collapseDVBcaminit">
                         <i class="bi bi-chevron-down"></i> Проверить определение СAM-модуля телевизором
                       </a>
                       <div class="collapse" id="collapseDVBcaminit">
@@ -2629,12 +2691,21 @@
                   </div>
                   <div class="card-body">
 
-                    <a href="../assets/img/equip/zala-remote-control.jpg" target="_blank">
-                      <img src="../assets/img/equip/zala-remote-control.jpg" class="img-thumbnail border-0 d-block" height="300" width="300">
-                    </a>
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVremotecontrol" role="button" aria-expanded="false" aria-controls="collapseIPTVremotecontrol">
+                        <i class="bi bi-chevron-down"></i> Все пульты от ZALA
+                      </a>
+                      <div class="collapse" id="collapseIPTVremotecontrol">
+
+                        <a href="../assets/img/equip/zala-remote-control.jpg" target="_blank">
+                          <img src="../assets/img/equip/zala-remote-control.jpg" class="img-thumbnail border-0 d-block" height="300" width="300">
+                        </a>
+    
+                      </div>
+                    </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVkeyprog" role="button" aria-expanded="false" aria-controls="collapseIPTVkeyprog">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVkeyprog" role="button" aria-expanded="false" aria-controls="collapseIPTVkeyprog">
                         <i class="bi bi-chevron-down"></i> Программирование пульта
                       </a>
                       <div class="collapse" id="collapseIPTVkeyprog">
@@ -2686,7 +2757,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARThdmicec" role="button" aria-expanded="false" aria-controls="collapseSMARThdmicec">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARThdmicec" role="button" aria-expanded="false" aria-controls="collapseSMARThdmicec">
                         <i class="bi bi-chevron-down"></i> HDMI-CEC
                       </a>
                       <div class="collapse" id="collapseSMARThdmicec">
@@ -2707,7 +2778,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTDVkeybind" role="button" aria-expanded="false" aria-controls="collapseSMARTDVkeybind">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTDVkeybind" role="button" aria-expanded="false" aria-controls="collapseSMARTDVkeybind">
                         <i class="bi bi-chevron-down"></i> DV9135 привязка пульта
                       </a>
                       <div class="collapse" id="collapseSMARTDVkeybind">
@@ -2724,12 +2795,15 @@
               <div class="col-sm-6 mb-3 mb-sm-3">
                 <div id="IPTV-setup" class="card">
                   <div class="card-header text-bg-gray py-2">
-                    <h3 class="fs-4 card-title" id="iptv"><i class="bi bi-usb-c"></i> IPTV</h3>
+                    <h3 class="fs-4 card-title" id="iptv"><i class="bi bi-usb-c"></i> Интерактивное ТВ (IPTV/OTT)</h3> 
                   </div>
                   <div class="card-body">
-                    Сервисы:
+                    
+                    <img src="../assets/brands/iptv-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
+
+                    <strong class="title text-secondary-emphasis">Сервисы</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVSubtitles" role="button" aria-expanded="false" aria-controls="collapseIPTVSubtitles">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVSubtitles" role="button" aria-expanded="false" aria-controls="collapseIPTVSubtitles">
                         <i class="bi bi-chevron-down"></i> Субтитры
                       </a>
                       <div class="collapse" id="collapseIPTVSubtitles">
@@ -2740,7 +2814,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVUnblockChannel" role="button" aria-expanded="false" aria-controls="collapseIPTVUnblockChannel">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVUnblockChannel" role="button" aria-expanded="false" aria-controls="collapseIPTVUnblockChannel">
                         <i class="bi bi-chevron-down"></i> Снять пароль с канала
                       </a>
                       <div class="collapse" id="collapseIPTVUnblockChannel">
@@ -2750,7 +2824,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVFavorites" role="button" aria-expanded="false" aria-controls="collapseIPTVFavorites">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVFavorites" role="button" aria-expanded="false" aria-controls="collapseIPTVFavorites">
                         <i class="bi bi-chevron-down"></i> Добавить в избранные
                       </a>
                       <div class="collapse" id="collapseIPTVFavorites">
@@ -2764,7 +2838,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVpvr" role="button" aria-expanded="false" aria-controls="collapseIPTVpvr">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVpvr" role="button" aria-expanded="false" aria-controls="collapseIPTVpvr">
                         <i class="bi bi-chevron-down"></i> Запись телепередач (PVR)
                       </a>
                       <div class="collapse" id="collapseIPTVpvr">
@@ -2783,7 +2857,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVvideoteka" role="button" aria-expanded="false" aria-controls="collapseIPTVvideoteka">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVvideoteka" role="button" aria-expanded="false" aria-controls="collapseIPTVvideoteka">
                         <i class="bi bi-chevron-down"></i> Видеотека (Видео по запросу / VOD)
                       </a>
                       <div class="collapse" id="collapseIPTVvideoteka">
@@ -2795,9 +2869,9 @@
                       </div>
                     </span>
                     
-                    Дополнительные настройки:
+                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTV1080" role="button" aria-expanded="false" aria-controls="collapseIPTV1080">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTV1080" role="button" aria-expanded="false" aria-controls="collapseIPTV1080">
                         <i class="bi bi-chevron-down"></i> В чем разница 1080i и 1080р
                       </a>
                       <div class="collapse" id="collapseIPTV1080">
@@ -2814,7 +2888,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVvideoset" role="button" aria-expanded="false" aria-controls="collapseIPTVvideoset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVvideoset" role="button" aria-expanded="false" aria-controls="collapseIPTVvideoset">
                         <i class="bi bi-chevron-down"></i> Дополнительные настройки видео
                       </a>
                       <div class="collapse" id="collapseIPTVvideoset">
@@ -2832,7 +2906,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVSwitchStbIntreface" role="button" aria-expanded="false" aria-controls="collapseIPTVSwitchStbIntreface">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVSwitchStbIntreface" role="button" aria-expanded="false" aria-controls="collapseIPTVSwitchStbIntreface">
                         <i class="bi bi-chevron-down"></i> Сменить интерфейс на B800
                       </a>
                       <div class="collapse" id="collapseIPTVSwitchStbIntreface">
@@ -2841,9 +2915,9 @@
                       </div>
                     </span>
 
-                    Ошибки и решение проблем:
+                    <strong class="title text-secondary-emphasis">Ошибки и решение проблем</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVnosignal" role="button" aria-expanded="false" aria-controls="collapseIPTVnosignal">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVnosignal" role="button" aria-expanded="false" aria-controls="collapseIPTVnosignal">
                         <i class="bi bi-chevron-down"></i> Нет изображения (Нет загрузки на экране)
                       </a>
                       <div class="collapse" id="collapseIPTVnosignal">
@@ -2856,7 +2930,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVnosound" role="button" aria-expanded="false" aria-controls="collapseIPTVnosound">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVnosound" role="button" aria-expanded="false" aria-controls="collapseIPTVnosound">
                         <i class="bi bi-chevron-down"></i> Нет звука
                       </a>
                       <div class="collapse" id="collapseIPTVnosound">
@@ -2872,7 +2946,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVbadwlan" role="button" aria-expanded="false" aria-controls="collapseIPTVbadwlan">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVbadwlan" role="button" aria-expanded="false" aria-controls="collapseIPTVbadwlan">
                         <i class="bi bi-chevron-down"></i> IPTV плохо работает через Wi-Fi
                       </a>
                       <div class="collapse" id="collapseIPTVbadwlan">
@@ -2889,7 +2963,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIPTVerrorCodes" role="button" aria-expanded="false" aria-controls="collapseIPTVerrorCodes">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVerrorCodes" role="button" aria-expanded="false" aria-controls="collapseIPTVerrorCodes">
                         <i class="bi bi-chevron-down"></i> Нестандартные ошибки IPTV
                       </a>
                       <div class="collapse" id="collapseIPTVerrorCodes">
@@ -2915,9 +2989,12 @@
                   </div>
                   <div class="card-body">
                     <span class="d-block">
-                      Приложения SMART ZALA и ZALA yasna:
+                      
+                      <img src="../assets/brands/smart-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
+
+                      <strong class="title text-secondary-emphasis">Приложения SMART ZALA и ZALA yasna</strong>
                       <span class="d-block">
-                        <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTsupporteddevices" role="button" aria-expanded="false" aria-controls="collapseSMARTsupporteddevices">
+                        <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTsupporteddevices" role="button" aria-expanded="false" aria-controls="collapseSMARTsupporteddevices">
                           <i class="bi bi-chevron-down"></i> Поддерживаемые устройства
                         </a>
                         <div class="collapse" id="collapseSMARTsupporteddevices">
@@ -2949,7 +3026,7 @@
                         </div>
                       </span>
 
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTappsetup" role="button" aria-expanded="false" aria-controls="collapseSMARTappsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTappsetup" role="button" aria-expanded="false" aria-controls="collapseSMARTappsetup">
                         <i class="bi bi-chevron-down"></i> Установка приложения и актуальные версии
                       </a>
                       <div class="collapse" id="collapseSMARTappsetup">
@@ -3010,7 +3087,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTcleancache" role="button" aria-expanded="false" aria-controls="collapseSMARTcleancache">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTcleancache" role="button" aria-expanded="false" aria-controls="collapseSMARTcleancache">
                         <i class="bi bi-chevron-down"></i> Очистка кэша приложения
                       </a>
                       <div class="collapse" id="collapseSMARTcleancache">
@@ -3054,7 +3131,7 @@
 
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTaccess" role="button" aria-expanded="false" aria-controls="collapseSMARTaccess">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTaccess" role="button" aria-expanded="false" aria-controls="collapseSMARTaccess">
                         <i class="bi bi-chevron-down"></i> Какие разрешения запрашивает приложение
                       </a>
                       <div class="collapse" id="collapseSMARTaccess">
@@ -3078,9 +3155,9 @@
                       </div>
                     </span>
 
-                    Сервисы:
+                    <strong class="title text-secondary-emphasis">Сервисы</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTmultiroom" role="button" aria-expanded="false" aria-controls="collapseSMARTmultiroom">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTmultiroom" role="button" aria-expanded="false" aria-controls="collapseSMARTmultiroom">
                         <i class="bi bi-chevron-down"></i> Мультирум
                       </a>
                       <div class="collapse" id="collapseSMARTmultiroom">
@@ -3091,7 +3168,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTsubtitles" role="button" aria-expanded="false" aria-controls="collapseSMARTsubtitles">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTsubtitles" role="button" aria-expanded="false" aria-controls="collapseSMARTsubtitles">
                         <i class="bi bi-chevron-down"></i> Субтитры
                       </a>
                       <div class="collapse" id="collapseSMARTsubtitles">
@@ -3106,7 +3183,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTtimeshift" role="button" aria-expanded="false" aria-controls="collapseSMARTtimeshift">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTtimeshift" role="button" aria-expanded="false" aria-controls="collapseSMARTtimeshift">
                         <i class="bi bi-chevron-down"></i> Перемотка (timeshift)
                       </a>
                       <div class="collapse" id="collapseSMARTtimeshift">
@@ -3115,9 +3192,9 @@
                       </div>
                     </span>
 
-                    Дополнительные настройки:
+                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTpowerofftimer" role="button" aria-expanded="false" aria-controls="collapseSMARTpowerofftimer">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTpowerofftimer" role="button" aria-expanded="false" aria-controls="collapseSMARTpowerofftimer">
                         <i class="bi bi-chevron-down"></i> Таймер сна
                       </a>
                       <div class="collapse" id="collapseSMARTpowerofftimer">
@@ -3126,7 +3203,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTblockedchannel" role="button" aria-expanded="false" aria-controls="collapseSMARTblockedchannel">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTblockedchannel" role="button" aria-expanded="false" aria-controls="collapseSMARTblockedchannel">
                         <i class="bi bi-chevron-down"></i> Снять пароль с канала
                       </a>
                       <div class="collapse" id="collapseSMARTblockedchannel">
@@ -3135,7 +3212,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTvideoset" role="button" aria-expanded="false" aria-controls="collapseSMARTvideoset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTvideoset" role="button" aria-expanded="false" aria-controls="collapseSMARTvideoset">
                         <i class="bi bi-chevron-down"></i> Настройки видео
                       </a>
                       <div class="collapse" id="collapseSMARTvideoset">
@@ -3146,7 +3223,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTprofileset" role="button" aria-expanded="false" aria-controls="collapseSMARTprofileset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTprofileset" role="button" aria-expanded="false" aria-controls="collapseSMARTprofileset">
                         <i class="bi bi-chevron-down"></i> Настройки профиля
                       </a>
                       <div class="collapse" id="collapseSMARTprofileset">
@@ -3167,7 +3244,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTchannelssort" role="button" aria-expanded="false" aria-controls="collapseSMARTchannelssort">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTchannelssort" role="button" aria-expanded="false" aria-controls="collapseSMARTchannelssort">
                         <i class="bi bi-chevron-down"></i> Сортировка каналов
                       </a>
                       <div class="collapse" id="collapseSMARTchannelssort">
@@ -3176,9 +3253,9 @@
                     </span>
                     
 
-                    Ошибки и возможные проблемы:
+                    <strong class="title text-secondary-emphasis">Ошибки и возможные проблемы</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTrecommendations" role="button" aria-expanded="false" aria-controls="collapseSMARTrecommendations">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTrecommendations" role="button" aria-expanded="false" aria-controls="collapseSMARTrecommendations">
                         <i class="bi bi-chevron-down"></i> Общие рекомендации
                       </a>
                       <div class="collapse" id="collapseSMARTrecommendations">
@@ -3192,8 +3269,8 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTmediaaccess" role="button" aria-expanded="false" aria-controls="collapseSMARTmediaaccess">
-                        <i class="bi bi-chevron-down"></i> Разрешение на запуск (черный/белый/серый экран либо сворачивается)
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTmediaaccess" role="button" aria-expanded="false" aria-controls="collapseSMARTmediaaccess">
+                        <i class="bi bi-chevron-down"></i> Разрешение на запуск (не запускается прил.)
                       </a>
                       <div class="collapse" id="collapseSMARTmediaaccess">
                         <p>
@@ -3206,7 +3283,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTthreaderror" role="button" aria-expanded="false" aria-controls="collapseSMARTthreaderror">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTthreaderror" role="button" aria-expanded="false" aria-controls="collapseSMARTthreaderror">
                         <i class="bi bi-chevron-down"></i> Ошибка потока / Веб-страница не найдена
                       </a>
                       <div class="collapse" id="collapseSMARTthreaderror">
@@ -3226,7 +3303,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSMARTerrorCodes" role="button" aria-expanded="false" aria-controls="collapseSMARTerrorCodes">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTerrorCodes" role="button" aria-expanded="false" aria-controls="collapseSMARTerrorCodes">
                         <i class="bi bi-chevron-down"></i> Нестандартные ошибки SMARTTV
                       </a>
                       <div class="collapse" id="collapseSMARTerrorCodes">
@@ -3256,9 +3333,12 @@
                     <h3 class="fs-4 card-title" id="dvbt"><i class="bi bi-radar"></i> Эфирное ТВ</h3>
                   </div>
                   <div class="card-body">
-                    Активация:
+                    
+                    <img src="../assets/brands/dvb-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
+
+                    <strong class="title text-secondary-emphasis">Активация</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBactivation" role="button" aria-expanded="false" aria-controls="collapseDVBactivation">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBactivation" role="button" aria-expanded="false" aria-controls="collapseDVBactivation">
                         <i class="bi bi-chevron-down"></i> Порядок активации
                       </a>
                       <div class="collapse" id="collapseDVBactivation">
@@ -3278,7 +3358,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBcheckactivation" role="button" aria-expanded="false" aria-controls="collapseDVBcheckactivation">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBcheckactivation" role="button" aria-expanded="false" aria-controls="collapseDVBcheckactivation">
                         <i class="bi bi-chevron-down"></i> Проверка факта активации
                       </a>
                       <div class="collapse" id="collapseDVBcheckactivation">
@@ -3295,7 +3375,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBantena" role="button" aria-expanded="false" aria-controls="collapseDVBantena">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBantena" role="button" aria-expanded="false" aria-controls="collapseDVBantena">
                         <i class="bi bi-chevron-down"></i> Параметры антенны
                       </a>
                       <div class="collapse" id="collapseDVBantena">
@@ -3321,7 +3401,7 @@
 
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBmux" role="button" aria-expanded="false" aria-controls="collapseDVBmux">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBmux" role="button" aria-expanded="false" aria-controls="collapseDVBmux">
                         <i class="bi bi-chevron-down"></i> Мультиплексы
                       </a>
                       <div class="collapse" id="collapseDVBmux">
@@ -3353,7 +3433,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBrecieverfail" role="button" aria-expanded="false" aria-controls="collapseDVBrecieverfail">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBrecieverfail" role="button" aria-expanded="false" aria-controls="collapseDVBrecieverfail">
                         <i class="bi bi-chevron-down"></i> Возможные проблемы и особенности приема сигнала
                       </a>
                       <div class="collapse" id="collapseDVBrecieverfail">
@@ -3369,7 +3449,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBremovechannels" role="button" aria-expanded="false" aria-controls="collapseDVBremovechannels">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBremovechannels" role="button" aria-expanded="false" aria-controls="collapseDVBremovechannels">
                         <i class="bi bi-chevron-down"></i> Удаление повторяющихся телепрограмм
                       </a>
                       <div class="collapse" id="collapseDVBremovechannels">
@@ -3388,9 +3468,9 @@
                       </div>
                     </span>
                     
-                    Дополнительные настройки:
+                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBtvradio" role="button" aria-expanded="false" aria-controls="collapseDVBtvradio">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBtvradio" role="button" aria-expanded="false" aria-controls="collapseDVBtvradio">
                         <i class="bi bi-chevron-down"></i> Переключение TV / Радио
                       </a>
                       <div class="collapse" id="collapseDVBtvradio">
@@ -3402,7 +3482,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDVBpvr" role="button" aria-expanded="false" aria-controls="collapseDVBpvr">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBpvr" role="button" aria-expanded="false" aria-controls="collapseDVBpvr">
                         <i class="bi bi-chevron-down"></i> Запись телепередач (PVR)
                       </a>
                       <div class="collapse" id="collapseDVBpvr">
@@ -3431,14 +3511,21 @@
                   </div>
                   <div class="card-body">
                     
-                    <img src="../assets/brands/videocontrol.png" class="img-thumbnail border-0 d-block" height="120" width="220" alt="" style="background-color: ghostwhite;">
-
-                    <ul class="list-unstyled">
-                      <li>Веб-портал Видеоконтроль: <a href="https://myvideo.beltelecom.by" target="_blank">myvideo.beltelecom.by</a></li>
-                      <li>Описание услуги Видеоконтроль: <a href="https://vc.beltelecom.by/" target="_blank">vc.beltelecom.by</a></li>
-                      <li>Приложения и инструкции: <a href="https://myvideo.beltelecom.by/download" target="_blank">myvideo.beltelecom.by/download</a></li>
-                      <li>Порядок оказания услуги: <a href="https://www.beltelecom.by/private/videokontrol-private/poryadok-okazaniya-uslugi-videokontrol-v-zhilyx-domax" target="_blank">beltelecom.by</a></li>
-                    </ul>
+                    <div class="container">
+                      <div class="row align-items-start">
+                        <div class="col-2">
+                          <img src="../assets/brands/vks.png" class="img-thumbnail border-0 d-block" height="100" width="170" alt="" style="background-color: ghostwhite;">
+                        </div>
+                        <div class="col-10">
+                          <ul class="list-unstyled">
+                            <li>Веб-портал Видеоконтроль: <a href="https://myvideo.beltelecom.by" target="_blank">myvideo.beltelecom.by</a></li>
+                            <li>Описание услуги Видеоконтроль: <a href="https://vc.beltelecom.by/" target="_blank">vc.beltelecom.by</a></li>
+                            <li>Приложения и инструкции: <a href="https://myvideo.beltelecom.by/download" target="_blank">myvideo.beltelecom.by/download</a></li>
+                            <li>Порядок оказания услуги: <a href="https://www.beltelecom.by/private/videokontrol-private/poryadok-okazaniya-uslugi-videokontrol-v-zhilyx-domax" target="_blank">beltelecom.by</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
                     
                     Руководство пользователя:
                     <ul>
@@ -3462,23 +3549,33 @@
                     <h3 class="fs-4 card-title"><i class="bi bi-book-half"></i> Видеодомофон документация</h3>
                   </div>
                   <div class="card-body">
-                    <p>
-                      Видеодомофон: <a href="https://www.beltelecom.by/private/video-intercom" target="_blank">beltelecom.by</a>,
-                      <a href="https://www.beltelecom.by/private/video-intercom/procedure-providing-video-intercom-service" target="_blank">ПОУ Видеодомофон</a>
-                    </p>
-                    <ul class="list-unstyled">
-                      <li><a href="http://10.248.4.95/index.php?r=helper/index&part=313&chapt=4065" target="_blank">Руководство пользователя услуги Видеодомофон (123-wiki)</a></li>
-                    </ul>
-  
-                    <ul class="list-unstyled">
-                      <li><a href="https://chat.datacenter.by/index.php/f/3904162" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Видеодомофон - Интерфейс приложения</a></li>
-                      <li><a href="https://chat.datacenter.by/index.php/f/5972608" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Видеодомофон - Панель</a></li>
-                    </ul>
+                    <div class="container">
+                      <div class="row align-items-start">
+                        <div class="col-2">
+                          <img src="../assets/brands/intercom.jpg" class="img-thumbnail border-0 d-block" height="100" width="170" alt="">
+                        </div>
+                        <div class="col-10">
+                          <p>
+                            Видеодомофон: <a href="https://www.beltelecom.by/private/video-intercom" target="_blank">beltelecom.by</a>,
+                            <a href="https://www.beltelecom.by/private/video-intercom/procedure-providing-video-intercom-service" target="_blank">ПОУ Видеодомофон</a>
+                            <ul class="list-unstyled">
+                              <li><a href="http://10.248.4.95/index.php?r=helper/index&part=313&chapt=4065" target="_blank">Руководство пользователя услуги Видеодомофон (123-wiki)</a></li>
+                            </ul>
+                          </p>
+                        </div>
+      
+                        <ul class="list-unstyled">
+                          <li><a href="https://chat.datacenter.by/index.php/f/3904162" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Видеодомофон - Интерфейс приложения</a></li>
+                          <li><a href="https://chat.datacenter.by/index.php/f/5972608" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Видеодомофон - Панель</a></li>
+                        </ul>
+                        
+                        <ul class="list-unstyled">
+                          <li><a href="https://chat.datacenter.by/index.php/f/1599598" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Nextcloud - Домофонная сеть</a></li>
+                          <li><a href="https://chat.datacenter.by/index.php/f/1519729" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Nextcloud - Видеодомофон</a></li>
+                        </ul>
+                      </div>
+                    </div>
                     
-                    <ul class="list-unstyled">
-                      <li><a href="https://chat.datacenter.by/index.php/f/1599598" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Nextcloud - Домофонная сеть</a></li>
-                      <li><a href="https://chat.datacenter.by/index.php/f/1519729" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i>Nextcloud - Видеодомофон</a></li>
-                    </ul>
                   </div>
                 </div> 
 
@@ -3497,7 +3594,7 @@
                     </ul>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDomofonTelOpen" role="button" aria-expanded="false" aria-controls="collapseDomofonTelOpen">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDomofonTelOpen" role="button" aria-expanded="false" aria-controls="collapseDomofonTelOpen">
                         <i class="bi bi-chevron-down"></i> Как открыть домофон с городского телефона
                       </a>
                       <div class="collapse" id="collapseDomofonTelOpen">
@@ -3509,7 +3606,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseDomofonTelCentrex" role="button" aria-expanded="false" aria-controls="collapseDomofonTelCentrex">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDomofonTelCentrex" role="button" aria-expanded="false" aria-controls="collapseDomofonTelCentrex">
                         <i class="bi bi-chevron-down"></i> Как работает набор на панели
                       </a>
                       <div class="collapse" id="collapseDomofonTelCentrex">
@@ -3520,6 +3617,24 @@
                           Для основного вызывного устройства в рамках Centrex-группы короткий номер внутри группы имеет значение 4000. Для дополнительного вызывного устройства (опционально) в рамках Centrex-группы короткий номер имеет значение 4999.
                           Для обеспечения эксплуатационного обслуживания внутриподъездной сети домофонной связи, в рамках Centrex-группы (опционально) может создаваться один дополнительный тестовый номер. В рамках Centrex-группы короткий номер тестового номера имеет значение 4998.
                         </p>
+                      </div>
+                    </span>
+
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDomofoncallredirect" role="button" aria-expanded="false" aria-controls="collapseDomofoncallredirect">
+                        <i class="bi bi-chevron-down"></i> Переадресация с домофона
+                      </a>
+                      <div class="collapse" id="collapseDomofoncallredirect">
+                        <p>
+                          Вызов с домофона можно перенаправить на другой номер через переадресацию квартирного телефона (если домофон завязан на линию IMS/NGN). Если на квартирном номере включена переадресация, вызов с домофона уйдёт на указанный номер.
+                          Кроме самой услуги переадресации, сверх неё оплачивается исходящее соединение на номер, куда уходит вызов. Работа зависит от технологии подключения и настроек конкретного домофона (на части подъездных систем переадресация на мобильные может ограничиваться или не поддерживаться).
+                        </p>
+                        По <a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug">Памятке пользователя дополнительных видов услуг</a> используются стандартные команды с кнопочного аппарата в тональном режиме:
+                        <ul>
+                          <li>Все вызовы: включить *21*<Номер>#, отключить #21#.</li>
+                          <li>При неответе: включить *61*<Номер>#, отключить #61#.</li>
+                          <li>При занятости: включить *67*<Номер>#, отключить #67#.</li>
+                        </ul>
                       </div>
                     </span>
 
@@ -3536,7 +3651,7 @@
                   </div>
                   <div class="card-body">
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKStechinst" role="button" aria-expanded="false" aria-controls="collapseVKStechinst">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKStechinst" role="button" aria-expanded="false" aria-controls="collapseVKStechinst">
                         <i class="bi bi-chevron-down"></i> Требования к установке камер
                       </a>
                       <div class="collapse" id="collapseVKStechinst">
@@ -3553,7 +3668,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSpadik" role="button" aria-expanded="false" aria-controls="collapseVKSpadik">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSpadik" role="button" aria-expanded="false" aria-controls="collapseVKSpadik">
                         <i class="bi bi-chevron-down"></i> О просмотре только камер своего подъезда
                       </a>
                       <div class="collapse" id="collapseVKSpadik">
@@ -3568,7 +3683,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSgosjkh" role="button" aria-expanded="false" aria-controls="collapseVKSgosjkh">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSgosjkh" role="button" aria-expanded="false" aria-controls="collapseVKSgosjkh">
                         <i class="bi bi-chevron-down"></i> О камерах для ЖКХ
                       </a>
                       <div class="collapse" id="collapseVKSgosjkh">
@@ -3585,7 +3700,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSuserlaw" role="button" aria-expanded="false" aria-controls="collapseVKSuserlaw">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSuserlaw" role="button" aria-expanded="false" aria-controls="collapseVKSuserlaw">
                         <i class="bi bi-chevron-down"></i> О ответственности пользователей
                       </a>
                       <div class="collapse" id="collapseVKSuserlaw">
@@ -3620,7 +3735,7 @@
                   <div class="card-body">
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSapps" role="button" aria-expanded="false" aria-controls="collapseVKSapps">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSapps" role="button" aria-expanded="false" aria-controls="collapseVKSapps">
                         <i class="bi bi-chevron-down"></i> Поддерживаемые устройства
                       </a>
                       <div class="collapse" id="collapseVKSapps">
@@ -3687,21 +3802,22 @@
                       </div>
                     </span>   
 
-                    Особенности работы сервиса:
+                    <strong class="title text-secondary-emphasis">Особенности работы сервиса</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSarchive" role="button" aria-expanded="false" aria-controls="collapseVKSarchive">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSarchive" role="button" aria-expanded="false" aria-controls="collapseVKSarchive">
                         <i class="bi bi-chevron-down"></i> Архив
                       </a>
                       <div class="collapse" id="collapseVKSarchive">
                         <ul>
-                          <p>С мобильной версии приложения выгрузить можно отрывок до 10 минут, с браузера до 2х часов.</p>
-                          <p>доступ к архиву со всех установленных видеокамер в мнгоквартирных домах до 30 суток, в частном секторе "Видеоконтроль дом лайт" период хранения видеозаписи 15 дней.</p>
+                          <li>С мобильной версии приложения выгрузить можно отрывок до 10 минут, с браузера до 2х часов.</li>
+                          <li>доступ к архиву со всех установленных видеокамер в мнгоквартирных домах до 30 суток, в частном секторе "Видеоконтроль дом лайт" период хранения видеозаписи 15 дней.</li>
+                          <li>Сгенерированные файлы доступны для скачивания в разделе «Видеозаписи». Файлы хранятся в течение 240 минут с момента создания, после чего удаляются. Также при заполнении стораджей более чем на 80% выполняется автоматическое удаление пяти наиболее ранних архивов</li>
                         </ul>
                       </div>
                     </span>   
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSlayout" role="button" aria-expanded="false" aria-controls="collapseVKSlayout">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSlayout" role="button" aria-expanded="false" aria-controls="collapseVKSlayout">
                         <i class="bi bi-chevron-down"></i> Раскладки
                       </a>
                       <div class="collapse" id="collapseVKSlayout">
@@ -3719,25 +3835,41 @@
                           При переименовании камер и последующего входа под теми же реквизитами с любого другого уст-ва камеры будут отображаться с новыми названиями.
                           Вероятно абонент сделал переименование в разных логинах(основной и суб-пользователь). 
                         </p>
+                        <p>
+                          Просмотр архива доступен только для раскладок, которые включают не более <u>шести камер</u>.
+                        </p>
                         <blockquote>После создания суб-пользователя изменить названия камер можно только под этим суб-пользователем, изменение названия камер в основном логине на суб-пользователя не повлияет. </blockquote>
                       </div>
                     </span>   
                                                             
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSsubusers" role="button" aria-expanded="false" aria-controls="collapseVKSsubusers">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSsubusers" role="button" aria-expanded="false" aria-controls="collapseVKSsubusers">
                         <i class="bi bi-chevron-down"></i> Субпользователи
                       </a>
                       <div class="collapse" id="collapseVKSsubusers">
                         <p>
-                        Дополнительные реквизиты к услуге "Видеоконтроль"* абонент заказывает  самостоятельно через WEB-портал https://myvideo.beltelecom.by (раздел  "Пользователи"), осуществляя вход с помощью реквизитов с правами  администратора.  
-                        Реквизиты с правами АДМИНИСТРАТОРА выделяются при заключении приложения и имеют привычный формат, например 170301XXXXX0002. 
-                        Дополнительные реквизиты имеют права ПОЛЬЗОВАТЕЛЯ, с возможностью  настройки индивидуальных прав доступа. Логин и пароль абонент придумывает самостоятельно. Логин имеет формат почты, например, ohrana-1@mail.ru.
+                        Дополнительные реквизиты к услуге "Видеоконтроль"* абонент заказывает  самостоятельно через WEB-портал <a href="https://myvideo.beltelecom.by">https://myvideo.beltelecom.by</a> (раздел  "Пользователи"), осуществляя вход с помощью реквизитов с правами администратора.  
+                        Реквизиты с правами АДМИНИСТРАТОРА выделяются при заключении приложения и имеют привычный формат, например <code>170301XXXXX0002</code>. 
+                        Дополнительные реквизиты имеют права ПОЛЬЗОВАТЕЛЯ, с возможностью  настройки индивидуальных прав доступа. Логин и пароль абонент придумывает самостоятельно. Логин имеет формат почты, например, <code>ohrana-1@mail.ru</code>.
                         </p>
                         
                         <p>
-                        Добавить суб пользователя могут юрлица но только через web версию!. Раздел вверху Управление – вкладка субпользователи.
+                          Добавить суб пользователя могут юрлица но только через web версию!. Раздел вверху Управление – вкладка субпользователи. Предусмотрена функция дублирования суб-пользователя. Функция позволяет оперативно
+                          создать нового суб-пользователя с уже имеющимися настройками прежнего.При дублировании копируются все настройки, за исключением логина и пароля.
                         </p>
-                        
+
+                        Пользователю будет приходить уведомление об ошибке в случаях, если:
+                        <ul>
+                          <li>Пользователь открыл доступ суб-пользователю к раскладке, но не дал доступ ко всем камерам в раскладке</li>
+                          <li>Пользователь открыл доступ суб-пользователю к группе камер, но не дал доступ ко всем камерам в этой группе</li>
+                          <li>Пользователь забирает доступ к камере у суб-пользователя, но оставляет раскладки с камерой, для которой закрывает доступ</li>
+                          <li>Пользователь забирает доступ к камере у суб-пользователя, но оставляет группы с камерой, для которой закрывает доступ</li>
+                        </ul>
+
+                        <blockquote>
+                          Суб-пользователю можно дать доступ к раскладке и/или группе только в том случае, если суб-пользователю был предоставлен доступ к просмотру камер, имеющиеся на этих раскладках и/или в группах.
+                        </blockquote>
+
                         <p>
                         *Доступно ТП "Видеоконтроль Бизнес" и "Видеоконтроль Квартал" по тарифу  "Предоставление одного комплекта пользовательских реквизитов доступа для  просмотра видеоинформации, в месяц".
                         Абонентам базовых тарифных планов «Видеоконтроль бизнес» и «Видеоконтроль квартал» выдается один комплект реквизитов в рамках одного заключенного договора с <u>правами администратора</u> и возможностью доступа только с <u>одного устройства</u>.
@@ -3745,9 +3877,9 @@
                       </div>
                     </span>
 
-                    Дополнительные настройки:
+                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSendsession" role="button" aria-expanded="false" aria-controls="collapseVKSendsession">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSendsession" role="button" aria-expanded="false" aria-controls="collapseVKSendsession">
                         <i class="bi bi-chevron-down"></i> Завершить сессию
                       </a>
                       <div class="collapse" id="collapseVKSendsession">
@@ -3764,7 +3896,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSbufferset" role="button" aria-expanded="false" aria-controls="collapseVKSbufferset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSbufferset" role="button" aria-expanded="false" aria-controls="collapseVKSbufferset">
                         <i class="bi bi-chevron-down"></i> Настройка буфферизации в приложении (HLS и RTSP)
                       </a>
                       <div class="collapse" id="collapseVKSbufferset">
@@ -3791,7 +3923,7 @@
                     </span>          
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSjoinlogins" role="button" aria-expanded="false" aria-controls="collapseVKSjoinlogins">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSjoinlogins" role="button" aria-expanded="false" aria-controls="collapseVKSjoinlogins">
                         <i class="bi bi-chevron-down"></i> Объединение логинов
                       </a>
                       <div class="collapse" id="collapseVKSjoinlogins">
@@ -3808,7 +3940,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSchangepass" role="button" aria-expanded="false" aria-controls="collapseVKSchangepass">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSchangepass" role="button" aria-expanded="false" aria-controls="collapseVKSchangepass">
                         <i class="bi bi-chevron-down"></i> Смена пароля для доступа
                       </a>
                       <div class="collapse" id="collapseVKSchangepass">
@@ -3819,11 +3951,15 @@
                           <li>web-портал услуги «Видеоконтроль»;</li>
                           <li>версию Desktop-клиент (АРМ).</li>
                         </ul>
+
+                        <blockquote>
+                          Пароль должен содержать не менее 6 символов. Пароль может содержать латинские символы верхнего и нижнего регистров, а также цифры и специальные символы: {6-255} [a-z 0-9 !@#$%&*()_+-=[]{};\ ':"|,.<>/?]
+                        </blockquote>
                       </div>
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSsoundbug" role="button" aria-expanded="false" aria-controls="collapseVKSsoundbug">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSsoundbug" role="button" aria-expanded="false" aria-controls="collapseVKSsoundbug">
                         <i class="bi bi-chevron-down"></i> Пропадает звук в скачанном видео
                       </a>
                       <div class="collapse" id="collapseVKSsoundbug">
@@ -3837,7 +3973,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVKSRTSPstream" role="button" aria-expanded="false" aria-controls="collapseVKSRTSPstream">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSRTSPstream" role="button" aria-expanded="false" aria-controls="collapseVKSRTSPstream">
                         <i class="bi bi-chevron-down"></i> Просмотр RTSP потоков по ссылке
                       </a>
                       <div class="collapse" id="collapseVKSRTSPstream">
@@ -3848,6 +3984,30 @@
                       </div>
                     </span>
          
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSPTZ" role="button" aria-expanded="false" aria-controls="collapseVKSPTZ">
+                        <i class="bi bi-chevron-down"></i> PTZ (Поворотные камеры)
+                      </a>
+                      <div class="collapse" id="collapseVKSPTZ">
+                        <p>
+                          Видеоконтроль поддерживает удаленное управление поворотными PTZ-камерами (поворот, наклон и масштабирование) через веб-портал и клиентские приложения.
+                          PTZ-камера (от английского Pan-Tilt-Zoom — панорамирование, наклон, масштабирование) — это роботизированная видеокамера, которой можно управлять дистанционно: поворачивать в стороны, наклонять вверх-вниз и приближать изображение (зумировать) с помощью оптики.
+                        </p>
+
+                        <ul>
+                          <li>Перейдите в веб-портал Видеоконтроль Белтелеком или запустите приложение и выберите нужную камеру (функция доступна только в режиме реального времени, а не в архиве).</li>
+                          <li>Активируйте панель управления. Нажмите на иконку «Управление PTZ» в панели инструментов плеера — она отображается только для камер, поддерживающих эту функцию.</li>
+                          <li>Измените ракурс и зум. Используйте кнопки направления (стрелки) для перемещения объектива. Нажимайте «+» для приближения и «-» для отдаления.
+                        	<li>Для сброса позиции. Нажмите центральную кнопку джойстика, чтобы вернуть камеру в исходное положение и стандартный масштаб.</li>
+                        </ul>
+
+                        <blockquote>
+                          В некоторых случаях управление камерой может осуществляться с задержкой, поэтому рекомендуется однократно нажать на кнопку направления или изменения масштаба и дождаться реакции камеры.
+                        </blockquote>
+
+                      </div>
+                    </span>
+
                   </div>
                 </div>
 
@@ -3858,7 +4018,7 @@
                   <div class="card-body">
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMarchive" role="button" aria-expanded="false" aria-controls="collapseVDOMarchive">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMarchive" role="button" aria-expanded="false" aria-controls="collapseVDOMarchive">
                         <i class="bi bi-chevron-down"></i> История вызовов (Архив)
                       </a>
                       <div class="collapse" id="collapseVDOMarchive">
@@ -3872,7 +4032,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMcodegen" role="button" aria-expanded="false" aria-controls="collapseVDOMcodegen">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcodegen" role="button" aria-expanded="false" aria-controls="collapseVDOMcodegen">
                         <i class="bi bi-chevron-down"></i> Генерация временного кода для посетителей
                       </a>
                       <div class="collapse" id="collapseVDOMcodegen">
@@ -3891,7 +4051,7 @@
                     </span>
                                
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMchipkey" role="button" aria-expanded="false" aria-controls="collapseVDOMchipkey">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMchipkey" role="button" aria-expanded="false" aria-controls="collapseVDOMchipkey">
                         <i class="bi bi-chevron-down"></i> Чип-ключи
                       </a>
                       <div class="collapse" id="collapseVDOMchipkey">
@@ -3916,7 +4076,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMkeyBLE" role="button" aria-expanded="false" aria-controls="collapseVDOMkeyBLE">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMkeyBLE" role="button" aria-expanded="false" aria-controls="collapseVDOMkeyBLE">
                         <i class="bi bi-chevron-down"></i> BLE ключ
                       </a>
                       <div class="collapse" id="collapseVDOMkeyBLE">
@@ -3930,7 +4090,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMcallcheck" role="button" aria-expanded="false" aria-controls="collapseVDOMcallcheck">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcallcheck" role="button" aria-expanded="false" aria-controls="collapseVDOMcallcheck">
                         <i class="bi bi-chevron-down"></i> Выбрать куда поступает вызов
                       </a>
                       <div class="collapse" id="collapseVDOMcallcheck">
@@ -3959,9 +4119,9 @@
                         </p>
                       </div>
                     </span>
-                    
+
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMcallfail" role="button" aria-expanded="false" aria-controls="collapseVDOMcallfail">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcallfail" role="button" aria-expanded="false" aria-controls="collapseVDOMcallfail">
                         <i class="bi bi-chevron-down"></i> Не поступает вызов в приложение
                       </a>
                       <div class="collapse" id="collapseVDOMcallfail">
@@ -3985,7 +4145,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseVDOMblock" role="button" aria-expanded="false" aria-controls="collapseVDOMblock">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMblock" role="button" aria-expanded="false" aria-controls="collapseVDOMblock">
                         <i class="bi bi-chevron-down"></i> Особенности блокировки услуги
                       </a>
                       <div class="collapse" id="collapseVDOMblock">
@@ -4016,14 +4176,14 @@
                   </div>
                   <div class="card-body">
                     <!-- <img src="https://www.beltelecom.by/themes/beltelecom/logo.svg" height="300" width="300" class="img-fluid" alt=""> -->
-                    Услуги телефонии:
+                    <strong class="title text-secondary-emphasis">Услуги телефонии</strong>
                     <ul>
                       <li><a href="https://beltelecom.by/private/telephony/ustanovka-i-polzovanie-telefonom">Установка и пользование телефоном</a></li>
                       <li><a href="https://beltelecom.by/private/telephony/additional-services">Дополнительные услуги</a></li>
                       <li><a href="https://beltelecom.by/private/telephony/virt-number">Виртуальный номер</a></li>
                       <li><a href="https://beltelecom.by/business/telephony/usluga-isdn-2bd">Услуга ISDN (2B+D)</a></li>
                     </ul>
-                    Памятки пользователя:
+                    <strong class="title text-secondary-emphasis">Памятки пользователя</strong>
                     <ul>
                       <li><a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug">Памятка пользователя дополнительных видов услуг</a></li>
                       <li><a href="https://www.beltelecom.by/tekstovaya-instrukciya-podklyuchenie-oborudovaniya-dlya-uslug-telefonnoy-svyazi-po-tekhnologii-0">Памятка пользователя - Подключение телефона (IAD)</a></li>
@@ -4045,7 +4205,7 @@
                   </div>
                   <div class="card-body">
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSnosignal" role="button" aria-expanded="false" aria-controls="collapseIMSnosignal">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSnosignal" role="button" aria-expanded="false" aria-controls="collapseIMSnosignal">
                         <i class="bi bi-chevron-down"></i> При входящем вызове отсутствует звуковой сигнал
                       </a>
                       <div class="collapse" id="collapseIMSnosignal">
@@ -4081,7 +4241,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSnoout" role="button" aria-expanded="false" aria-controls="collapseIMSnoout">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSnoout" role="button" aria-expanded="false" aria-controls="collapseIMSnoout">
                         <i class="bi bi-chevron-down"></i> Не работает исходящая связь
                       </a>
                       <div class="collapse" id="collapseIMSnoout">
@@ -4101,7 +4261,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSsplitter" role="button" aria-expanded="false" aria-controls="collapseIMSsplitter">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSsplitter" role="button" aria-expanded="false" aria-controls="collapseIMSsplitter">
                         <i class="bi bi-chevron-down"></i> После включения сплиттера/разветвителя телефон не работает
                       </a>
                       <div class="collapse" id="collapseIMSsplitter">
@@ -4130,7 +4290,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSregisterfail" role="button" aria-expanded="false" aria-controls="collapseIMSregisterfail">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSregisterfail" role="button" aria-expanded="false" aria-controls="collapseIMSregisterfail">
                         <i class="bi bi-chevron-down"></i> Возможные проблемы с регистрацией IMS
                       </a>
                       <div class="collapse" id="collapseIMSregisterfail">
@@ -4152,7 +4312,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMScategory" role="button" aria-expanded="false" aria-controls="collapseIMScategory">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMScategory" role="button" aria-expanded="false" aria-controls="collapseIMScategory">
                         <i class="bi bi-chevron-down"></i> Категории связи
                       </a>
                       <div class="collapse" id="collapseIMScategory">
@@ -4171,10 +4331,10 @@
                       </div>
                     </span>
 
-                    Дополнительные виды услуг (<a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug" target="_blank">ДВУ</a>):
+                    <strong class="title text-secondary-emphasis"> Дополнительные виды услуг (<a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug" target="_blank">ДВУ</a>)</strong>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSdvo" role="button" aria-expanded="false" aria-controls="collapseIMSdvo">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSdvo" role="button" aria-expanded="false" aria-controls="collapseIMSdvo">
                         <i class="bi bi-chevron-down"></i> Памятка по активации ДВУ
                       </a>
                       <div class="collapse" id="collapseIMSdvo">
@@ -4381,7 +4541,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSdvoset" role="button" aria-expanded="false" aria-controls="collapseIMSdvoset">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSdvoset" role="button" aria-expanded="false" aria-controls="collapseIMSdvoset">
                         <i class="bi bi-chevron-down"></i> Особенности ДВУ
                       </a>
                       <div class="collapse" id="collapseIMSdvoset">
@@ -4409,7 +4569,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseIMSdvotechreq" role="button" aria-expanded="false" aria-controls="collapseIMSdvotechreq">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSdvotechreq" role="button" aria-expanded="false" aria-controls="collapseIMSdvotechreq">
                         <i class="bi bi-chevron-down"></i> Технические требования к ТА для ДВУ
                       </a>
                       <div class="collapse" id="collapseIMSdvotechreq">
@@ -4448,9 +4608,9 @@
                       <li><a href="https://chat.datacenter.by/index.php/f/1465513" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Облачная АТС</a></li>
                     </ul>
                     
-                    Настройка сервисов:
+                    <strong class="title text-secondary-emphasis">Настройка сервисов</strong>
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXservices" role="button" aria-expanded="false" aria-controls="collapsePBXservices">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXservices" role="button" aria-expanded="false" aria-controls="collapsePBXservices">
                         <i class="bi bi-chevron-down"></i> Номера сервисов
                       </a>
                       <div class="collapse" id="collapsePBXservices">
@@ -4516,7 +4676,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXredirect" role="button" aria-expanded="false" aria-controls="collapsePBXredirect">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXredirect" role="button" aria-expanded="false" aria-controls="collapsePBXredirect">
                         <i class="bi bi-chevron-down"></i> Переадресация
                       </a>
                       <div class="collapse" id="collapsePBXredirect">
@@ -4545,7 +4705,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXaudiofiles" role="button" aria-expanded="false" aria-controls="collapsePBXaudiofiles">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXaudiofiles" role="button" aria-expanded="false" aria-controls="collapsePBXaudiofiles">
                         <i class="bi bi-chevron-down"></i> Аудиофайлы и записи разговоров
                       </a>
                       <div class="collapse" id="collapsePBXaudiofiles">
@@ -4568,7 +4728,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXtips" role="button" aria-expanded="false" aria-controls="collapsePBXtips">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXtips" role="button" aria-expanded="false" aria-controls="collapsePBXtips">
                         <i class="bi bi-chevron-down"></i> Особенности работы сервисов ОАТС
                       </a>
                       <div class="collapse" id="collapsePBXtips">
@@ -4579,10 +4739,10 @@
                       </div>
                     </span>
 
-                    Маршрутизация и вызовы:
+                    <strong class="title text-secondary-emphasis">Маршрутизация и вызовы</strong>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXtimetable" role="button" aria-expanded="false" aria-controls="collapsePBXtimetable">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXtimetable" role="button" aria-expanded="false" aria-controls="collapsePBXtimetable">
                         <i class="bi bi-chevron-down"></i> Расписание
                       </a>
                       <div class="collapse" id="collapsePBXtimetable">
@@ -4595,7 +4755,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXoutboundrestrict" role="button" aria-expanded="false" aria-controls="collapsePBXoutboundrestrict">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXoutboundrestrict" role="button" aria-expanded="false" aria-controls="collapsePBXoutboundrestrict">
                         <i class="bi bi-chevron-down"></i> Запрет исходящих вызовов
                       </a>
                       <div class="collapse" id="collapsePBXoutboundrestrict">
@@ -4611,7 +4771,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXfailcall" role="button" aria-expanded="false" aria-controls="collapsePBXfailcall">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXfailcall" role="button" aria-expanded="false" aria-controls="collapsePBXfailcall">
                         <i class="bi bi-chevron-down"></i> Не проходит звонок
                       </a>
                       <div class="collapse" id="collapsePBXfailcall">
@@ -4645,7 +4805,7 @@
                     </span>
                     
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXmissedcalls" role="button" aria-expanded="false" aria-controls="collapsePBXmissedcalls">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXmissedcalls" role="button" aria-expanded="false" aria-controls="collapsePBXmissedcalls">
                         <i class="bi bi-chevron-down"></i> Уведомление о пропущенных
                       </a>
                       <div class="collapse" id="collapsePBXmissedcalls">
@@ -4655,7 +4815,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapsePBXmodemconf" role="button" aria-expanded="false" aria-controls="collapsePBXmodemconf">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXmodemconf" role="button" aria-expanded="false" aria-controls="collapsePBXmodemconf">
                         <i class="bi bi-chevron-down"></i> Особенности настройки оконечного оборудования
                       </a>
                       <div class="collapse" id="collapsePBXmodemconf">
@@ -4691,7 +4851,7 @@
                   <div class="card-body">
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSIPsetup" role="button" aria-expanded="false" aria-controls="collapseSIPsetup">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSIPsetup" role="button" aria-expanded="false" aria-controls="collapseSIPsetup">
                         <i class="bi bi-chevron-down"></i> Подключение SIP аппарата
                       </a>
                       <div class="collapse" id="collapseSIPsetup">
@@ -4716,7 +4876,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSIPextconf" role="button" aria-expanded="false" aria-controls="collapseSIPextconf">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSIPextconf" role="button" aria-expanded="false" aria-controls="collapseSIPextconf">
                         <i class="bi bi-chevron-down"></i> Тонкие настройки IP телефонии
                       </a>
                       <div class="collapse" id="collapseSIPextconf">
@@ -4732,7 +4892,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSIPdtmf" role="button" aria-expanded="false" aria-controls="collapseSIPdtmf">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSIPdtmf" role="button" aria-expanded="false" aria-controls="collapseSIPdtmf">
                         <i class="bi bi-chevron-down"></i> Настроить DTMF на SIP телефоне FANVIL
                       </a>
                       <div class="collapse" id="collapseSIPdtmf">
@@ -4747,7 +4907,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSIPblf" role="button" aria-expanded="false" aria-controls="collapseSIPblf">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSIPblf" role="button" aria-expanded="false" aria-controls="collapseSIPblf">
                         <i class="bi bi-chevron-down"></i> Индикация занятости линий на SIP-телефонах (BLF)
                       </a>
                       <div class="collapse" id="collapseSIPblf">
@@ -4761,7 +4921,7 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseSIPtrace" role="button" aria-expanded="false" aria-controls="collapseSIPtrace">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSIPtrace" role="button" aria-expanded="false" aria-controls="collapseSIPtrace">
                         <i class="bi bi-chevron-down"></i> SIP типы сигнальных сообщений
                       </a>
                       <div class="collapse" id="collapseSIPtrace">
