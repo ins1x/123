@@ -267,7 +267,7 @@
               <div class="col-sm-6">
                 <h3 class="mb-0 text-secondary"><i class="bi bi-router"></i> Информация по оборудованию</h3>
                 <!-- <p>Последнее обновление: <strong class="text-secondary">28/10/2026</strong> содержит описание для <span id="totalEquipModels"></span></p>  -->
-                <p>Последнее обновление: <strong class="text-secondary">11/12/2026</strong></p> 
+                <p>Последнее обновление: <strong class="text-secondary">20/12/2026</strong></p> 
               </div>
               <div class="col-sm-6">
                 <ol class="breadcrumb float-sm-end">
@@ -552,6 +552,12 @@
                               <strong>Интерфейс и настройка:</strong>
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">telecomadmin / admintelecom</strong>, для пользователя <strong class="text-warning">root / admin</strong></li>
+                                <li><b><a href="https://lan1.by/qa/2031/">Отключить DHCP</a></b>. В разделе LAN ->  DHCP Server Configuartion снимите галочку "Enable Primary DHCP Server" и нажмите Apply.</li>
+                                <li>Изменить пул DHCP-адресов. В разделе LAN -> DHCP Server Configuration задайте новые границы в полях "Start IP Address" и "End IP Address"</li>
+                                <li>
+                                  <b>Отключить Firewall</b>. Откройте вкладку Security в верхнем меню и выберите пункт Firewall Level Configuration (или IPv4 Firewall Level Configuration) в левом столбце. 
+                                  В выпадающем списке Firewall Level выберите значение Disable (вместо стандартного Medium или High) и нажмите кнопку Apply для сохранения изменений.
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -622,6 +628,36 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">telecomadmin / admintelecom</strong>, для пользователя <strong class="text-warning">root / admin</strong></li>
                                 <li>Оптический терминал Huawei HG8245H-256M — это и есть модификация стандартной модели HG8245H с увеличенным объемом оперативной памяти до 256 МБ</li>
+                                <li><b><a href="https://lan1.by/qa/2031/">Отключить DHCP</a></b>. В разделе LAN ->  DHCP Server Configuartion снимите галочку "Enable Primary DHCP Server" и нажмите Apply.</li>
+                                <li>Изменить пул DHCP-адресов. В разделе LAN -> DHCP Server Configuration задайте новые границы в полях "Start IP Address" и "End IP Address"</li>
+                                <li>
+                                  <b>Отключить Firewall</b>. Перейдите в Advanced Configuration -> Security Configuration -> IPv4 Firewall Level Configuration.
+                                  В выпадающем списке Firewall Level выберите значение Disable (вместо стандартного Medium или High) и нажмите кнопку Apply для сохранения изменений.
+                                </li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHG8245Hportforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на HG8245 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseHG8245Hportforwarding"> 
+                                      Перейдите в раздел Forward Rules - Port Mapping Configuration. Нажимаем кнопочку Add для добавления диапазона портов.
+                                      Указываем сам диапазон портов. Для Web сервера например:и добавьте правило с указанием WAN-интерфейса, протокола, портов и локального IP-адреса устройства.
+                                      Нажмите New (или добавить правило) и заполните поля:
+                                      <ul>
+                                        <li>WAN Name — активное интернет-подключение (обычно PPPoE/IPoE для выхода в сеть, не голосовое/ТВ).</li>
+                                        <li>Protocol — TCP, UDP или TCP/UDP.</li>
+                                        <li>External Start / End Port — внешний порт или диапазон, к которому будут обращаться снаружи.</li>
+                                        <li>Internal Start / End Port — внутренний порт службы на устройстве.</li>
+                                        <li>Internal Host — локальный IP-адрес нужного устройства.</li>
+                                        <li>Включите правило (если есть чекбокс Enable) и нажмите Apply / Save.</li>
+                                      </ul>
+                                      <a href="https://netflow.by/3497-probros-otkrytie-portov-na-huawei-hg8245h-256m">Инструкция по пробросу портов</a>.
+                                      <blockquote>
+                                        Если протокол не очень надёжен (RDP), лучше менять внешний порт (External port namber) на нестандартный больший 10 000.
+                                      </blockquote>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -693,7 +729,37 @@
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">telecomadmin / admintelecom</strong>, для пользователя <strong class="text-warning">root / admin</strong></li>
                                 <li><strong class="text-primary">Reset</strong> и <strong class="text-primary">WLAN</strong> расположены на боковой панели модема.</li>
                                 <li>Сброс в бридж через админку. WAN - WAN Configuration - Выбрать в таблице 4_INTERNET_B_VID_10 - WAN Mode - Bridge WAN - Apply</li>
+                                <li><b><a href="https://lan1.by/qa/2031/">Отключить DHCP</a></b>. В разделе LAN ->  DHCP Server Configuartion снимите галочку "Enable Primary DHCP Server" и нажмите Apply.</li>
+                                <li>Изменить пул DHCP-адресов. В разделе LAN -> DHCP Server Configuration задайте новые границы в полях "Start IP Address" и "End IP Address"</li>
+                                <li>
+                                  <b>Отключить Firewall</b>. Откройте вкладку Security в верхнем меню и выберите пункт Firewall Level Configuration (или IPv4 Firewall Level Configuration) в левом столбце. 
+                                  В выпадающем списке Firewall Level выберите значение Disable (вместо стандартного Medium или High) и нажмите кнопку Apply для сохранения изменений.
+                                </li>
                                 <li>Устройство поддерживает Dual Stack (IPv4/IPv6)</li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHG8245v5portforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на HG8245 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseHG8245v5portforwarding"> 
+                                      Перейдите в раздел Forward Rules - Port Mapping Configuration. Нажимаем кнопочку Add для добавления диапазона портов.
+                                      Указываем сам диапазон портов. Для Web сервера например:и добавьте правило с указанием WAN-интерфейса, протокола, портов и локального IP-адреса устройства.
+                                      Нажмите New (или добавить правило) и заполните поля:
+                                      <ul>
+                                        <li>WAN Name — активное интернет-подключение (обычно PPPoE/IPoE для выхода в сеть, не голосовое/ТВ).</li>
+                                        <li>Protocol — TCP, UDP или TCP/UDP.</li>
+                                        <li>External Start / End Port — внешний порт или диапазон, к которому будут обращаться снаружи.</li>
+                                        <li>Internal Start / End Port — внутренний порт службы на устройстве.</li>
+                                        <li>Internal Host — локальный IP-адрес нужного устройства.</li>
+                                        <li>Включите правило (если есть чекбокс Enable) и нажмите Apply / Save.</li>
+                                      </ul>
+                                      <a href="https://netflow.by/3497-probros-otkrytie-portov-na-huawei-hg8245h-256m">Инструкция по пробросу портов</a>.
+                                      <blockquote>
+                                        Если протокол не очень надёжен (RDP), лучше менять внешний порт (External port namber) на нестандартный больший 10 000.
+                                      </blockquote>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -764,6 +830,36 @@
                               <strong>Интерфейс и настройка:</strong>
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">telecomadmin / admintelecom</strong>, для пользователя <strong class="text-warning">root / admin</strong></li>
+                                <li><b><a href="https://lan1.by/qa/2031/">Отключить DHCP</a></b>. В разделе LAN ->  DHCP Server Configuartion снимите галочку "Enable Primary DHCP Server" и нажмите Apply.</li>
+                                <li>Изменить пул DHCP-адресов. В разделе LAN -> DHCP Server Configuration задайте новые границы в полях "Start IP Address" и "End IP Address"</li>
+                                <li>
+                                  <b>Отключить Firewall</b>. Перейдите в Advanced Configuration -> Security Configuration -> IPv4 Firewall Level Configuration.
+                                  В выпадающем списке Firewall Level выберите значение Disable (вместо стандартного Medium или High) и нажмите кнопку Apply для сохранения изменений.
+                                </li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseHG8245h5portforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на HG8245 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseHG8245h5portforwarding"> 
+                                      Перейдите в раздел Forward Rules - Port Mapping Configuration. Нажимаем кнопочку Add для добавления диапазона портов.
+                                      Указываем сам диапазон портов. Для Web сервера например:и добавьте правило с указанием WAN-интерфейса, протокола, портов и локального IP-адреса устройства.
+                                      Нажмите New (или добавить правило) и заполните поля:
+                                      <ul>
+                                        <li>WAN Name — активное интернет-подключение (обычно PPPoE/IPoE для выхода в сеть, не голосовое/ТВ).</li>
+                                        <li>Protocol — TCP, UDP или TCP/UDP.</li>
+                                        <li>External Start / End Port — внешний порт или диапазон, к которому будут обращаться снаружи.</li>
+                                        <li>Internal Start / End Port — внутренний порт службы на устройстве.</li>
+                                        <li>Internal Host — локальный IP-адрес нужного устройства.</li>
+                                        <li>Включите правило (если есть чекбокс Enable) и нажмите Apply / Save.</li>
+                                      </ul>
+                                      <a href="https://netflow.by/3497-probros-otkrytie-portov-na-huawei-hg8245h-256m">Инструкция по пробросу портов</a>.
+                                      <blockquote>
+                                        Если протокол не очень надёжен (RDP), лучше менять внешний порт (External port namber) на нестандартный больший 10 000.
+                                      </blockquote>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -881,14 +977,45 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">admin / admin</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>Действует правило входа в админку после перезагрузки. Если не входит под админским аккаунтом можно попробовать <strong class="text-warning">user/user</strong> (настройка сети вай-фай под user доступна)</li>
-                                <li>Данные для telnet для MT-PON-AT-4</li>
-                                <ul>
-                                  <li>Логин: root, Пароль: Zte521 (буква Z большая)</li>
-                                  <li>
-                                    Посмотреть пароль на вход в веб-интерфейс MT-PON-AT-4
-                                    <code>sendcmd 1 DB p DevAuthInfo (подробнее)</code>
-                                  </li>
-                                </ul>
+                                <li><b>Отключить DHCP</b>. Network - LAN - DHCP Server. Снимите галочку c "Enable DHCP Server". Нажмите Submit / Apply</li>
+                                <li><b>Отключить Firewall</b>. Security - Firewall. Firewall level перевести в "Low". Снять галочку с "Enable Anti-Hacking Protection". Нажмите Submit / Apply</li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseZTEAT4portforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на AT4 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseZTEAT4portforwarding"> 
+                                      <ul>
+                                        <li>Перейдите в Application - Port Forwarding (на части прошивок — через вкладку Advanced).</li>
+                                        <li>Выберите активное интернет-подключение — обычно omci_ipv4_pppoe_1.</li>
+                                        <li>Укажите параметры правила проброса:</li>
+                                        <ul>
+                                        	<li>Протокол (TCP, UDP или оба — под вашу задачу).</li>
+                                        	<li>WAN Start Port / WAN End Port — внешний порт или диапазон.</li>
+                                        	<li>LAN Host Start Port / LAN Host End Port — внутренний порт устройства.</li>
+                                        	<li>IP-адрес устройства в локальной сети (например, камеры, ПК или сервера).</li>
+                                        </ul>
+                                        <li>Сохраните правило и при необходимости перезагрузите устройство.</li>
+                                      </ul>
+                                    </div>
+                                  </span>
+                                </li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseZTEAT4telnet" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Данные для telnet (MT-PON-AT-4)
+                                    </a>
+                                    <div class="collapse" id="collapseZTEAT4telnet"> 
+                                      <ul>
+                                        <li>Логин: root, Пароль: Zte521 (буква Z большая)</li>
+                                        <li>
+                                          Посмотреть пароль на вход в веб-интерфейс MT-PON-AT-4
+                                          <code>sendcmd 1 DB p DevAuthInfo (подробнее)</code>
+                                        </li>
+                                      </ul>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -960,6 +1087,29 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">admin / admin</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>Действует правило входа в админку после перезагрузки. Если не входит под админским аккаунтом можно попробовать <strong class="text-warning">user/user</strong> (настройка сети вай-фай под user доступна)</li>
+                                <li><b>Отключить DHCP</b>. Network - LAN - DHCP Server. Снимите галочку c "Enable DHCP Server". Нажмите Submit / Apply</li>
+                                <li><b>Отключить Firewall</b>. Security - Firewall. Firewall level перевести в "Low". Снять галочку с "Enable Anti-Hacking Protection". Нажмите Submit / Apply</li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseZTEF660V5portforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на F660 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseZTEF660V5portforwarding"> 
+                                      <ul>
+                                        <li>Перейдите в Application - Port Forwarding (на части прошивок — через вкладку Advanced).</li>
+                                        <li>Выберите активное интернет-подключение — обычно omci_ipv4_pppoe_1.</li>
+                                        <li>Укажите параметры правила проброса:</li>
+                                        <ul>
+                                        	<li>Протокол (TCP, UDP или оба — под вашу задачу).</li>
+                                        	<li>WAN Start Port / WAN End Port — внешний порт или диапазон.</li>
+                                        	<li>LAN Host Start Port / LAN Host End Port — внутренний порт устройства.</li>
+                                        	<li>IP-адрес устройства в локальной сети (например, камеры, ПК или сервера).</li>
+                                        </ul>
+                                        <li>Сохраните правило и при необходимости перезагрузите устройство.</li>
+                                      </ul>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1026,6 +1176,30 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.100.1" target="_blank">192.168.100.1</a> вход с правами Администратора: <strong class="text-danger">admin / admin</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>Действует правило входа в админку после перезагрузки. Если не входит под админским аккаунтом можно попробовать <strong class="text-warning">user/user</strong> (настройка сети вай-фай под user доступна)</li>
+                                <li><b>Отключить DHCP</b>. Network - LAN - DHCP Server. Снимите галочку c "Enable DHCP Server". Нажмите Submit / Apply</li>
+                                <li><b>Отключить Firewall</b>. Security - Firewall. Firewall level перевести в "Low". Снять галочку с "Enable Anti-Hacking Protection". Нажмите Submit / Apply</li>
+                                <li>
+                                  <span class="d-block">
+                                    <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseZTEF609portforwarding" role="button" aria-expanded="false">
+                                      <i class="bi bi-chevron-down"></i> Проброс портов на F609 (PortForwarding)
+                                    </a>
+                                    <div class="collapse" id="collapseZTEF609portforwarding"> 
+                                      <ul>
+                                        <li>Перейдите в Application - Port Forwarding (на части прошивок — через вкладку Advanced).</li>
+                                        <li>Выберите активное интернет-подключение — обычно omci_ipv4_pppoe_1.</li>
+                                        <li>Укажите параметры правила проброса:</li>
+                                        <ul>
+                                        	<li>Протокол (TCP, UDP или оба — под вашу задачу).</li>
+                                        	<li>WAN Start Port / WAN End Port — внешний порт или диапазон.</li>
+                                        	<li>LAN Host Start Port / LAN Host End Port — внутренний порт устройства.</li>
+                                        	<li>IP-адрес устройства в локальной сети (например, камеры, ПК или сервера).</li>
+                                        </ul>
+                                        <li>Сохраните правило и при необходимости перезагрузите устройство.</li>
+                                        Источник: <a href="https://netflow.by/blog/tweak-isp/3496-probros-porta-na-promsvyaz-mt-pon-at4-zte-zxhn-f609">netflow.by</a>
+                                      </ul>
+                                    </div>
+                                  </span>
+                                </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1134,6 +1308,8 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.1.1" target="_blank">192.168.1.1</a> пользовательский логин и пароль для входа в настройки модема указан на наклейке модема. Логин <strong class="text-danger">root</strong>, <u class="text-danger">пароль РАЗНЫЙ</u> (не admin).</li>
                                 <li>Вход с правами Администратора под логином <strong class="text-danger">telecomadmin</strong>, пароль: <strong class="text-danger">admintelecom</strong>.</li>
+                                <li>Настройки времени. Advanced - Application - Time Setting</li>
+                                <li>Отключить DHCP. LAN -> DHCP Server Configuration -> снимите галочку "Enable Primary DHCP Server" и нажмите Apply.</li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1197,6 +1373,7 @@
                               <ul>
                                 <li>Шлюз: <a href="http://192.168.1.1" target="_blank">192.168.1.1</a> вход с правами Администратора: <strong class="text-danger">Administrator / qazwsx</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>При первом входе в админку предложит сменить пароль, вне зависимости под каким логином был вход</li>
+                                <li><b>Отключить DHCP</b>. LAN -> DHCP -> "DHCP mode" выставить "None". Сохранить изменения на Apply Changes</li>
                                 <li>
                                   <span class="d-block">
                                     <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseMA670portforwarding" role="button" aria-expanded="false" aria-controls="collapseMA670portforwarding">
@@ -1293,6 +1470,7 @@
                                 <li>При первом входе в админку предложит сменить пароль, вне зависимости под каким логином был вход</li>
                                 <li>Возможно подключение на блоки ZTE и Huawei</li>
                                 <li>Серийный номер отображается в формате <strong class="text-primary">DPDPXXXXXXXX</strong> либо <strong class="text-primary">44504450AAAAAAAA</strong></li>
+                                <li><b>Отключить DHCP</b>. LAN -> DHCP -> "DHCP mode" выставить "None". Сохранить изменения на Apply Changes</li>
                                 <li>
                                   <span class="d-block">
                                     <a class="icon-link icon-link-hover" data-bs-toggle="collapse" href="#collapseMA670Uportforwarding" role="button" aria-expanded="false" aria-controls="collapseMA670Uportforwarding">
@@ -1392,6 +1570,9 @@
                                 <li>При первом входе требует сменить пароль на сложный (цифры-буквы в верхнем регистре)</li>
                                 <li>Серийный номер отображается в формате 54525352AAAAAAAA. Возможно подключение только на блоки Huawei (На блок ZTE стучится как TRSRXXXXXXXX, но не регается)</li>
                                 <li>Интерфейс модема и настройка Wi-fi схожи с модемами ZTE 670v3/MA670v3-H/670v3-U. При входе в настройки модема есть возможность выбора языка интерфейса: русский и английский.</li>
+                                <li>Wifi-LAN изоляция. LAN - Параметры LAN интерфейса - "Ethernet к беспроводной" - Выставить на "Отключено"</li>
+                                <li>Отключить DHCP. Сервисы - DHCP - "DHCP Режим" - Выставить на "Нет". Нажать "Применить изменения".</li>
+                                <li>Изменить пул адресов DHCP. Сервисы - DHCP - "Диапазон IP-Адресов" - Выставить свой диапазон значений. Нажать "Применить изменения".</li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1469,6 +1650,8 @@
                                 <li>Шлюз: <a href="http://192.168.1.1" target="_blank">192.168.1.1</a> вход с правами Администратора: <strong class="text-danger">admin / admin</strong>, для пользователя <strong class="text-warning">user / user</strong></li>
                                 <li>Если не входит под админским аккаунтом можно попробовать <strong class="text-warning">user/user</strong> (настройка сети вай-фай под user доступна)</li>
                                 <li><s>Действует правило входа в админку после перезагрузки</s> 9/11/2026</li>
+                                <li><b>Отключить DHCP</b>. Local Network - LAN - IPv4 - DHCP Port Control - Выставить "Local" на все порты. Нажать Apply.</li>
+                                <li><b>Wifi-LAN связка</b>. Local Network - WLAN - WLAN SSID Configuration - "SSID Isolation" выставить на "Off". Нажать Apply. </li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
                               <ul>
@@ -1538,6 +1721,8 @@
                                   Настройка  <strong class="text-primary">WLAN</strong> отличается от всех модемов. <strong class="text-primary">WLAN</strong> - Security - Encryption - Выбрать тип шифрования WPA 2 Mixed либо WPA3.
                                   После выбора типа шифрования появится поле Pre-Shared-Key для ввода нового пароля и дополнительные параметры настройки Wi-fi.
                                 </li>
+                                <li><b>Отключить DHCP</b>. Services -> DHCP -> "DHCP mode" выставить "None". Сохранить изменения на Apply Changes.</li>
+                                <li><b>Изменить пул DHCP</b>. Services -> DHCP -> IP Pool Range. Изменить пул IP на свой. Сохранить изменения на Apply Changes.</li>
                                 <li>Серийный номер для блока ZTE отображается в формате <strong class="text-primary">HWTCXXXXXXXX</strong>, для HUAWEI <strong class="text-primary">4857XXXXXXXXXX</strong> (появились с серийным <strong class="text-primary">5347544XXXXXXXXX</strong>)</li>
                               </ul>
                               <strong>Расположение кнопок и разъемов:</strong>
@@ -1556,6 +1741,7 @@
                               </ul>
                               <strong>Недостатки и возможные проблемы:</strong>
                               <ul>
+                                <li>После ресета начинает стучаться как <i class="text-danger">SGT (серийник на 5347544)</i>, необходимо еще раз сресетить чтобы выпал на регистрацию в верном формате</li>
                                 <li>Проблемы с неработающей IPTV ZALA на С300 v.1.2.5 пробовать перерегистрировать. После перерегистрации проверять меняется ли VLAN 20 на 1000 для IPTV.</li>
                                 <li>Нет возможности настроить DHCP и Port-Mapping под учеткой <strong class="text-warning">user</strong></li>
                                 <li>Прерывается телефонная связь при просмотре ZALA</li>
