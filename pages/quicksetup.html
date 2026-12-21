@@ -2081,6 +2081,23 @@
                           </div>
                         </span>
                         
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseFailfoundwifi" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Устройство не видит ни одной Wi-Fi-сети
+                          </a>
+                          <div class="collapse" id="collapseFailfoundwifi">
+                            <ul>
+                              <li>Перезагрузите устройство по питанию.</li>
+                              <li>На ТВ и компьютере. Включите и выключите авиарежим на 15–30 секунд, затем перезагрузите устройство.</li>
+                              <li>Проверьте аппаратное отключение. на ноутбуках — клавишу Wi-Fi (часто с Fn) или физический ползунок, на ТВ и приставках — не выбран ли принудительно только Ethernet.</li>
+                              <li>Сверьте диапазон частот. Если рядом есть только 5 ГГц, старые адаптеры и приставки могут их не видеть.</li>
+                              <li>На Windows <i class="bi bi-windows"></i> : откройте «Диспетчер устройств» → «Сетевые адаптеры». Если Wi-Fi-адаптера нет или у него жёлтый значок — обновите/переустановите драйвер.</li>
+                              <li>На Android <i class="bi bi-android"></i> / iOS <i class="bi bi-apple"></i>/ ТВ-приставке <i class="bi bi-tv"></i>: сделайте сброс сетевых настроек (если не жалко сохранённые пароли и Bluetooth-пары).</li>
+                              <li>Если другие устройства рядом видят десятки сетей, а это не видит ни одной даже после сброса и перепрошивки/переустановки ОС — вероятнее всего проблема в Wi-Fi-модуле или антенне на вашем устройстве.</li>
+                            </ul>
+                          </div>
+                        </span>
+
                         <p class="title text-secondary-emphasis">Общедоступные точки Wi-fi</p>
                         <span class="d-block">
                           <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseByflyWifi" role="button" aria-expanded="false" aria-controls="collapseByflyWifi">
@@ -2179,7 +2196,7 @@
                               <p class="title text-secondary-emphasis">GPON</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONscheme" role="button" aria-expanded="false">
-                                  <i class="bi bi-chevron-down"></i> Схема GPON
+                                  <i class="bi bi-chevron-down"></i> Схема GPON и термины
                                 </a>
                               </span>
                               <span class="d-block">
@@ -2197,9 +2214,26 @@
                                   <i class="bi bi-chevron-down"></i> Потоки (upstream/downstream)
                                 </a>
                               </span>
+
+                              <p class="title text-secondary-emphasis">OLT Troubleshooting</p>
                               <span class="d-block">
-                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONincapsulation" role="button" aria-expanded="false">
-                                  <i class="bi bi-chevron-down"></i> Инкапсуляция GPON
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseOLTtroubleshooting" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Поиск причин сбоя на OLT
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseONTofflinereasons" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Причины отключения ONU/ONT
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseLoopback" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Петля коммутации (loopback)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseRogueONT" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Засвет и Rogue ONT
                                 </a>
                               </span>
                             </div>
@@ -2381,7 +2415,7 @@
                               <li>Downstream - Направление передачи данных от OLT к абонентам (ONU/ONT).</li>
                             </ul>
 
-                            <ul class="triangle">
+                            <ul class="list-triangle">
                               <li>TX Transmit(передача) на ONU: передатчик ONU (TX) отправляет данные на OLT, используя длину волны 1310 нм. (Upstream)</li>
                               <li>RX Receive(прием) на ONU: приемник ONU (RX) получает данные от OLT, используя длину волны 1490 нм. (Downstream)</li>
                             </ul>
@@ -2391,19 +2425,8 @@
                         </span>
 
                         <span class="d-block">
-                          <div class="collapse" id="collapseGPONincapsulation">
-                            GPON использует два уровня инкапсуляции:
-                            <ul>
-                              <li>Кадры TDM и Ethernet инкапсулируются в кадры GTC Encapsulation Method (GEM), имеющие формат, подобный GFP (основанный на общей процедуре обработки кадров ITU G.7401). Основное назначение кадра GEM — предоставление кадрово-ориентированного сервиса в качестве альтернативы ATM для эффективного размещения кадров Ethernet и TDM. GEM распределяет весь трафик по сети GPON с использованием варианта SONET/SDH GFP. GEM изначально поддерживает передачу голоса, видео и данных без добавления уровня инкапсуляции ATM или IP.</li>
-                              <li>Кадры ATM и GEM инкапсулируются в кадры GTC, которые в конечном итоге транспортируются по PON.</li>
-                            </ul>
-                            <a href="https://www.itu.int/rec/T-REC-G.984.3">Рекомендация ITU-T G.984</a> определяет GEM как единственную схему передачи данных для GPON. Распределение полосы пропускания в GPON предоставляет индивидуальные возможности передачи трафика ONU в масштабе времени одного кадра.
-                          </div>
-                        </span>
-
-                        <span class="d-block">
                           <div class="collapse" id="collapseGPONscheme">
-                            <p class="fs-5">Схема GPON</p>
+                            <p class="fs-5">Схема GPON и термины</p>
                             <figure class="figure">
                               <a href="../assets/img/faq/GPON.jpg" target="_blank"><img src="../assets/img/faq/GPON.jpg" class="figure-img img-fluid" alt=""></a>
                               <figcaption class="figure-caption text-end">Схема GPON FTTH.</figcaption>
@@ -2413,9 +2436,245 @@
                               <a href="../assets/img/faq/GPON-distr.png" target="_blank"><img src="../assets/img/faq/GPON-distr.png" class="figure-img img-fluid" alt=""></a>
                               <figcaption class="figure-caption text-end">Схема доставки в GPON FTTH.</figcaption>
                             </figure>
+
+                            <p>
+                              <strong>CLI (Command Line Interface)</strong> - <a href="https://nag.wiki/pages/viewpage.action?pageId=49709330">Интерфейс командной строки</a>. В основе CLI интерфейса лежит оболочка, состоящая из набора команд. Команды разделены по категориям в соответствии со своими функциями по настройке и управлению коммутатором. Каждая категория определяется различными конфигурационными режимами.
+                            </p>
+                            <p>
+                              <strong>OLT (Optical Line Terminal)</strong> - оптический линейный терминал. Основные функции OLT заключаются в кадрировании нисходящего и агрегировании восходящего сигналов. По сути, устройство является «ядром» PON сети.
+                            </p>
+                            <p>
+                              <strong>ONU (Optical Network Unit) / ONT (Optical Network Terminal)</strong> - абонентский терминал. Предназначен для подключения абонентов к сети PON. ONU rлассифицируются по технологии, количеству портов и предоставляемым сервисам. Выделяют SFU и HGU типы.
+                            </p>
+                            <p>
+                              <strong>ONU Identifier (ONU-ID)</strong> - OLT присваивает идентификатор любому ONU во время активации ONU с использованием канала PLOAM. ONU-ID уникален в пределах PON и остается действительным до тех пор, пока ONU не будет выключен, деактивирован OLT или не перейдет в неактивное состояние.
+                            </p>
+                            <p>
+                              <strong>ODN (оптическая распределительная сеть)</strong> - ODN обеспечивает оптическое транспортирование между OLT и связанными с ним ONU. В ней используются пассивные оптические компоненты.
+                            </p>
+                            <p>
+                              <strong>ODN(Optical Distribution Network)</strong> — Оптическая распределительная сеть. физическое волокно и оптические устройства, которые распределяют сигналы пользователям в телекоммуникационной сети. ODN состоит из пассивных оптических компонентов (POS), таких как оптические волокна, и одного или нескольких пассивных оптических разветвителей.
+                            </p>
+                            <p>
+                              <strong>SFP PON</strong> - одноволоконный трансивер, который устанавливается в OLT. Служит для конвертации сигнала. SFP классифицируются по технологии и оптическому бюджету.
+                            </p>
+                            <p>
+                              <strong>Оптический сплиттер (делитель)</strong> - пассивное устройство для разветвления сигнала в оптической сети PON. Выделяют делители планарного (PLC) и сварного (FBT) типа. Оптические разветвители пассивно разделяют один нисходящий сигнал по каждой из конечных точек 32 ONU.
+                            </p>
+                            <p>
+                              <strong>GEM (GPON Encapsulation Method)</strong> - наименьшая единица представления информации в GPON. Все потоки услуг инкапсулируются в GEM фреймы и передаются по сети GPON. Каждый порт <a href="https://sites.google.com/site/amitsciscozone/gpon/gpon-vlans-and-gem-ports?authuser=0">GEM</a> может переносить один или несколько типов/потоков услуг.
+                            </p>
+                            <p>
+                              <strong>VLAN (Virtual LAN)</strong> - Виртуальная локальная сеть, используемая для разделения трафика пользователей на логические группы. В Huawei OLT существуют различные типы VLAN: mux, smart, standard и super VLAN.
+                            </p>
+                            <p>
+                              <strong>SERVICE-PORT</strong> - сервисный порт используется OLT для сопоставления различных типов трафика с различными SVLAN в соответствии с портами PON, ONU, портами GEM и CVLAN для дальнейшей передачи в восходящую сеть.
+                            </p>
+                            <p>
+                              <strong>Alloc-ID</strong> - который OLT назначает объекту трафика ONU. Объект, несущий трафик, может быть представлен либо T-CONT, либо вышестоящим OMCC Каждому ONU назначается по крайней мере один Alloc-ID, который равен ONU-ID этого ONU и может получать дополнительные Alloc-ID по усмотрению OLT. Alloc-ID по умолчанию используется для передачи восходящего трафика PLOAM и OMCC и может передавать трафик пользовательских данных.
+                            </p>
+                            <p>
+                              <strong>WDM (Wavelength-Division Multiplexing)</strong> Мультиплексирование с разделением по длине волны (WDM) — это технология, которая мультиплексирует несколько оптических несущих сигналов на одно оптическое волокно, которое использует разные длины волн (то есть цвета) лазерного света.
+                            </p>
+                            <p>
+                              <strong>MTU (Maximal Transmition Unit)</strong> означает максимальный размер кадра данных, который может быть передан без фрагментации. По умолчанию коммутатор отправляет\принимает кадры данных размером не более 1500 байт. <strong>PCBd</strong> — физический блок управления (downstream) <strong>OMCC</strong> — канал управления и контроля оптического сетевого блока
+                            </p>
+                            <p>
+                              <strong>TDM</strong> — мультиплексирование с временным разделением
+                            </p>
+                            <p>
+                              <strong>TDMA</strong> — множественный доступ с временным разделением
+                            </p>
+                            <p>
+                              <strong>PLOAM (Physical Layer OAM)</strong> — это физический протокол, работающий на уровне оптоволоконной сети, который используется для обмена данными и управления между оптическим линейным терминалом (OLT) и абонентским устройством. Он задает базовые параметры для других протоколов, обеспечивая регистрацию устройства и подключение к сети. PLOAM-код, получаемый у оператора, необходим для корректной работы устройства и подключения к сети.
+                            </p>
+                            
+                            Полезные ссылки:
+                            <ul>
+                              <li>
+                                <a href="https://info.support.huawei.com/hedex/api/pages/EDOC1100413634/FEN1022J/03/resources/en-us_topic_0159772514.html">Glossary (Terms)</a>
+                              </li>
+                              <li>
+                                <a href="https://telecompartsonline.com/huawei-olt-glossary/">Huawei OLT Glossary</a>
+                              </li>
+                            </ul>
+                            
                           </div>
                         </span>
 
+                        
+                        <span class="d-block">
+                          <div class="collapse" id="collapseOLTtroubleshooting">
+                            <table class="table table-sm table-bordered table-striped-columns">
+                              <thead>
+                                <tr>
+                                  <th>Проблема</th>
+                                  <th>Причина</th>
+                                  <th>Решение</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>
+                                    Все ONT одного PON интерфейса в offline
+                                  </td>
+                                  <td>
+                                    Интрефейс, SFP или магистральный кабель                                    
+                                  </td>
+                                  <td>
+                                    Проверить что интерфейс не в shutdown, нет аппаратных ошибок и оптический модуль (SFP) живой.
+                                    Проверить причину отключения ONT. LOSi / LOFi / LOS — пропал сигнал или кадры на порту (обрыв магистрали, грязный коннектор, деградация/выход из строя SFP или сплиттера).
+                                    dying-gasp у всех разом — массовое отключение питания на узле/доме (в норме бывает редко, чаще указывает на общую проблему питания).
+                                    Сравните с соседними портами той же платы — если соседи в норме, исключаем аварию всей платы и uplink. 
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Часть ONT одного PON интерфейса в offline
+                                  </td>
+                                  <td>
+                                    Сплиттер, распределительный кабель
+                                  </td>
+                                  <td>
+                                    Авария на сплиттере, Локальное отключение электропитания. 
+                                    Если обесточен один подъезд, дом или улица, в статус offline уйдут только терминалы из этой зоны. В логах OLT у них будет зафиксирована причина dying-gasp.
+                                    Неисправный лазер одного из абонентских ONT начинает светить непрерывно в обратном канале (1310 нм), забивая тайм-слоты на порту OLT. 
+                                    В зависимости от уровня сигнала сбойного устройства, это может «положить» как весь порт, так и часть терминалов с более слабым уровнем приема.
+                                    Если на одном из ответвлений сплиттера выросло затухание, первыми отвалятся те ONT, у которых уровень оптического сигнала (Rx/Tx) изначально был близок к критическому порогу (обычно хуже -27...-28 дБм).
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Отдельный ONT в offline или флап online/offline
+                                  </td>
+                                  <td>
+                                    Абонентский кабель, оптоволоконный разъем ONT WAN или ОРА загрязнен.
+                                  </td>
+                                  <td>
+                                    Проверить физику подключения по месту, заменить ONT. Аппаратный сбой оптического модуля (лазера) внутри самого ONT.
+                                    Неисправность блока питания ONT (просадка напряжения под нагрузкой вызывает постоянные перезагрузки и флапы).
+                                    Скачки напряжения в электросети абонента, подключение через удлиннители или блоки охраны.
+                                    Перегрев терминала (например, если он закрыт в слаботочном щитке без вентиляции или лежит на другом роутере).
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Периодический флап online/offline на ряде ONT одного PON интерфейса
+                                  </td>
+                                  <td>
+                                    Петля, SFP, rogue ONT, магистральный кабель
+                                  </td>
+                                  <td>
+                                    Магистральный кабель, муфты, сплиттеры и патч-корды в кроссе. 
+                                    Часто причиной становится микроизгиб волокна, грязный коннектор (особенно в разъеме SFP на OLT) или попадание влаги в муфту с последующим замерзанием.
+                                    Деградация SFP-трансивера. Лазер приемника/передатчика на OLT со временем теряет мощность или начинает сбоить при нагреве. 
+                                    Rogue ONT. Вручную вычислить «виновника» можно, поочередно отключая подозрительные ONT (по логам с наибольшим количеством ошибок или нестабильным Tx-уровнем), пока остальные терминалы на ветке не стабилизируются.
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Низкая скорость, потеря пакетов на ряде ONT одного PON интерфейса
+                                  </td>
+                                  <td>
+                                    PON порт, Rogue ONT, SFP
+                                  </td>
+                                  <td>
+                                    Посмотрите статистику ошибок на PON-порту и отдельных ONT (счетчики BIP errors, CRC, Ranging failures).
+                                    Поочередно принудительно отключайте (деактивируйте) ONT на проблемном порту по одной или группами, отслеживая момент, когда пинг и потери на остальных терминалах придут в норму.
+                                    Проверьте разброс уровней (Differential Optical Path Loss): если одна ONT «светит» слишком ярко (например, -8 dBm), а другая слишком слабо (-28 dBm), приемник OLT может хуже распознавать слабый сигнал (проблема динамического диапазона).
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Все ONT c платы в offline
+                                  </td>
+                                  <td>
+                                    OLT плата
+                                  </td>
+                                  <td>
+                                    Проверить состояние платы. перезагрузить плату или переустановить ее в другой слот. Если неисправность сохраняется, замените плату.
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Все ONT, подключенные к порту PON на OLT, не обнаруживаются OLT автоматически.
+                                  </td>
+                                  <td>
+                                    OLT плата, PON порт, магистральный кабель
+                                  </td>
+                                  <td>
+                                    Функция автоматического обнаружения ONU отключена на порту PON. Лазер на порту PON отключен. Порт PON неисправен.
+                                    Неисправности магистрального оптоволокна и оптического компонента.
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    Отдельный или несколько ONU, подключенных к OLT, не обнаруживаются автоматически устройством OLT.
+                                  </td>
+                                  <td>
+                                    ONT, плохие параметры
+                                  </td>
+                                  <td>
+                                    В сети присутствует несанкционированный ONT, который влияет на работу других ONT. 
+                                    Оптический модуль ONT неисправен. Аппаратное обеспечение ONT неисправно.
+                                    Патч-корд ONT поврежден или чрезмерно изогнут. Проверить физику подклчюения. 
+                                    Возможно фактическое расстояние между ONU и OLT превышает расстояние компенсации дальности, заданное на OLT.
+                                  </td>
+                                </tr>
+
+                              </tbody>
+                            </table>
+                            Источники:
+                            <ul>
+                              <li><a href="https://info.support.huawei.com/network/ptmngsys/Web/tsrev_access/en/content/access/19_gpononu_failure_to_auto_discover/gpononu_failure_to_auto_discover_edesk000.html" target="_blank">gpon-onu-failure</a></li>
+                              <li><a href="https://habr.com/ru/companies/rtk_service/articles/1040844/" target="_blank">Когда молчат ONT: 3 метода, чтобы локализовать аварию в GPON</a></li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseLoopback">
+                            <p>
+                              Петля коммутации (loopback) - состояние в сети, при котором коммутатор принимает кадры, отправленные им же. При получении кадра впервые, коммутатор добавляет мак-адреса источника в таблицу, создавая соответствие с тем портом, на котором был получен кадр. Следующий кадр с данным мак-адресом получателя будет отправлен в на порт в соответствии с таблицей. Когда MAC-адрес источника уже изучен коммутатором, но кадр тем же MAC-адресом получен через другой порт, коммутатор меняет соответствие для MAC-адреса в таблице.
+                            </p>
+                            <p>
+                             В результате, если на порту существует петля, из-за наличия широковещательных и многоадресных кадров может произойти не только лавинный рост количества таких кадров - все MAC-адреса в пределах второго уровня(L2) сегмента сети будут изучены на порту с пелтей, что вызовет потерю работоспособности сети. Избежать возникновения петель коммутации поможет функция Loopback detection. С её помощью порт с петлей будет автоматически заблокирован, а коммутатор может послать уведомление в систему мониторинга для своевременного обнаружения петли администратором.
+                            </p>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseRogueONT">
+                            Rogue ONT - это абонентский оптический терминал, который передаёт оптический сигнал в сторону OLT не в своём временном слоте (или непрерывно), из-за чего мешает остальным устройствам на той же ветке GPON.
+                            Неисправный лазер одного из абонентских ONT начинает светить непрерывно в обратном канале (1310 нм), забивая тайм-слоты на порту OLT. 
+                            В зависимости от уровня сигнала сбойного устройства, это может «положить» как весь порт, так и часть терминалов с более слабым уровнем приема.
+                            Вручную вычислить «виновника» можно, поочередно отключая подозрительные ONT (по логам с наибольшим количеством ошибок или нестабильным Tx-уровнем), пока остальные терминалы на ветке не стабилизируются.
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseONTofflinereasons">
+                            <h5>Причины отключения ONU/ONT</h5>
+                            <ul>
+                              <li>Dying-gasp (DGI) - Питание ONT ненормальное или ONT/ONU выключен </li>
+                              <li>LOFi (потеря кадра ONUi) - канал данных не может передавать данные, нет связи с ONT/ONU</li>
+                              <li>LOSi/LOBi (потеря сигнала ONUi) - OLT не получить оптический сигнал от ONT/ONU </li>
+                              <li>LOS (потеря сигнала) - Оптоволокно сломано, имеет плохой контакт или OLT не может получить сигнал с модема </li>
+                              <li>
+                                <a href="https://gponsolution.com/ploam-message-with-onti-loai-occurs.html">LOAi (Loss of Acknowledgement message with ONT ID)</a> - Проблема с ONT либо с каналом передачи
+                              </li>
+                              <li>LOAMi/LOPCi — Потеря служебных сообщений PLOAM или канала связи с абонентским терминалом (ONT/ONU).</li>
+                              <li>
+                                <a href="https://info.support.huawei.com/hedex/api/pages/EDOC1100331202/FEM1012J/08/resources/en-us_alarmref_0000001147697400.html">SFi</a> - Проблема с ONT, или каналом передачи
+                              </li>
+                              <li>
+                                <a href="https://info.support.huawei.com/hedex/api/pages/EDOC1100413634/FEN1022J/02/resources/en-us_alarmref_0000001147537590.html">LCDGi</a> - Неверное разграничение заголовка GEM-кадра.
+                              </li>
+                              <li>link-down - проблема возможна с терминалом, ОРШ, ОРК, портом и.т.д. Начинать с проверки оконечного терминала. </li>
+                            </ul>
+                          </div>
+                        </span>
+                        
                         <!-- Кабели и коннекторы -->
                         <!-- <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt=""> -->
 
@@ -2542,8 +2801,14 @@
 
                         <span class="d-block">
                           <div class="collapse" id="collapseDSLAM">
+
+                            <figure class="figure">
+                              <a href="../assets/img/faq/DSLAM-scheme.jpg" target="_blank"><img src="../assets/img/faq/DSLAM-scheme.jpg" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Схема подключения xDSL</figcaption>
+                            </figure>
+
                             <p>
-                              DSLAM (Digital Subscriber Line Access Multiplexer) — мультиплексор (модем) доступа цифровой абонентской линии xDSL. 
+                              DSLAM (<a href="https://en.wikipedia.org/wiki/DSLAM" target="_blank">Digital Subscriber Line Access Multiplexer</a>) — мультиплексор (модем) доступа цифровой абонентской линии xDSL. 
                               Со стороны сети у него WAN-порты, а со стороны клиента — xDSL-полукомплекты (модемы), к которым подключается абонентская линия. 
                               На другом конце абонентской линии у клиента стоит абонентский полукомплект xDSL (модем) или IAD (Integrated Access Device — устройство интегрированного доступа). 
                               Последнее используется в случаях, когда по xDSL линии реализуется одновременная передача данных и голоса в цифровом виде, то есть VoDSL (Voice over DSL).
@@ -2551,6 +2816,9 @@
                             <p>
                               На DSLAM'е назначаются VLAN'ы для определенных виртуальных каналов абонентских портов и трафик уходит теггированным на роутер, где терминируются абонентские PPPoE сессии.
                               Также на DSLAM'е могут применяться различные фильтры к определенным видам трафика, осуществляться маркировка пакетов для организации QoS.
+                            </p>
+                            <p>
+                              BRAS (<a href="https://en.wikipedia.org/wiki/Broadband_remote_access_server" target="_blank">Broadband Remote Access Server</a>, в современной терминологии чаще BNG — Broadband Network Gateway) — это узел или сервисный шлюз на сети провайдера, который управляет подключениями абонентов и связывает сеть доступа с магистралью.
                             </p>
                           </div>
                         </span>
@@ -2597,6 +2865,7 @@
                                     <span class="badge text-bg-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="VCI (Virtual Channel Identifier) — идентификатор виртуального канала (конкретного «потока» внутри выбранного виртуального пути)">VCI</span> -->
                                   </th>
                                 </tr>
+                              </thead>
                               <tbody>
                                 <tr>
                                   <td>Byfly</td>
@@ -2631,24 +2900,242 @@
                   <div class="col-sm-5 mb-3 mb-sm-3">
                     <div class="card">
                       <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
-                        <h3 class="fs-4 card-title"><i class="bi bi-building-gear"></i>Конфигурация и поиск проблем</h3></i>
+                        <h3 class="fs-4 card-title"><i class="bi bi-building-gear"></i>Конфигурация</h3></i>
                       </div>
                       <div class="card-body">
                         
-                        <p class="title text-secondary-emphasis">OLT/DSLAM troubleshooting</p>
+                        <p class="title text-secondary-emphasis">Технологии и стандарты</p>                        
                         <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseLoopback" role="button" aria-expanded="false">
-                            <i class="bi bi-chevron-down"></i> Петля коммутации (loopback)
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseOMCITR69" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> OMCI и TR-069
                           </a>
-                          <div class="collapse" id="collapseLoopback">
+                          <div class="collapse" id="collapseOMCITR69">
+                            <h5>OMCI</h5>
+
+                            <figure class="figure">
+                              <a href="../assets/img/faq/Differences-between-OMCI-and-TR-069.jpg" target="_blank"><img src="../assets/img/faq/Differences-between-OMCI-and-TR-069.jpg" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Отличие OMCI от TR-069</figcaption>
+                            </figure>
+
+                            <p>Сообщения интерфейса управления и контроля ONU (OMCI) используются для обнаружения ONT/ONU с целью управления и контроля. Эти специализированные сообщения отправляются через выделенные порты GEM, установленные между OLT и ONT/ONU.</p>
+                            Протокол OMCI позволяет OLT:
+                            <ul>
+                              <li>Устанавливать и разрывать соединения с ONT.</li>
+                              <li>Управлять UNI на ONT.</li>
+                              <li>Запросить информацию о конфигурации и статистику производительности.</li>
+                              <li>Автономное оповещение о событиях, таких как сбой связи. Ключевые моменты:</li>
+                              <li>Протокол работает по соединению GEM между OLT и ONT.</li>
+                              <li>Соединение GEM устанавливается во время инициализации ONT.</li>
+                              <li>Работа протокола асинхронна — контроллер OLT выполняет функцию основного, контроллер ONT — вспомогательного.</li>
+                            </ul>
+
+                            <h5>TR-069</h5>
+                            
+                            <figure class="figure">
+                              <a href="../assets/img/faq/TR-069-scheme.jpg" target="_blank"><img src="../assets/img/faq/TR-069-scheme.jpg" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Функциональная схема TR-069</figcaption>
+                            </figure>
+
                             <p>
-                              Петля коммутации (loopback) - состояние в сети, при котором коммутатор принимает кадры, отправленные им же. При получении кадра впервые, коммутатор добавляет мак-адреса источника в таблицу, создавая соответствие с тем портом, на котором был получен кадр. Следующий кадр с данным мак-адресом получателя будет отправлен в на порт в соответствии с таблицей. Когда MAC-адрес источника уже изучен коммутатором, но кадр тем же MAC-адресом получен через другой порт, коммутатор меняет соответствие для MAC-адреса в таблице.
+                              TR-069 (протокол <a href="https://ru.wikipedia.org/wiki/TR-069" target="_blank">CWMP</a> — CPE WAN Management Protocol) — это стандарт удалённого управления абонентским оборудованием (CPE: роутерами, ONU/ONT, ТВ-приставками, VoIP-телефонами) со стороны провайдера.
                             </p>
+                            Возможности:
+                            <ul>
+                             <li>Автонастройка (ACS) — устройство при подключении получает от сервера автоконфигурации (ACS) параметры интернета (например, PPPoE), IPTV, Wi-Fi и учётные данные.</li>
+                             <li>Работает Поверх HTTP/HTTPS и SOAP (с использованием SSL/TLS) устройство и ACS обмениваются командами и параметрами что упрощает автоконфигурацию.</li>
+                             <li>Обновление прошивки — провайдер может централизованно рассылать обновления и патчи безопасности.</li>
+                             <li>Диагностика и поддержка — удалённая проверка состояния линии, перезагрузка, сбор логов и устранение сбоев без выезда мастера.</li>
+                             <li>Массовое управление — группировка устройств и применение шаблонов конфигураций.</li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseMulticast" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Multicast
+                          </a>
+                          <div class="collapse" id="collapseMulticast">
                             <p>
-                             В результате, если на порту существует петля, из-за наличия широковещательных и многоадресных кадров может произойти не только лавинный рост количества таких кадров - все MAC-адреса в пределах второго уровня(L2) сегмента сети будут изучены на порту с пелтей, что вызовет потерю работоспособности сети. Избежать возникновения петель коммутации поможет функция Loopback detection. С её помощью порт с петлей будет автоматически заблокирован, а коммутатор может послать уведомление в систему мониторинга для своевременного обнаружения петли администратором.
+                              <a href="https://neerc.ifmo.ru/wiki/index.php?title=%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA%D0%B0%D1%81%D1%82._%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA%D0%B0%D1%81%D1%82_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F">Muticast</a> (от англ. Мультивещание) — метод передачи данных в компьютерных сетях, при котором адресатом сетевого пакета является группа заинтересованных получателей. В multicast рассылке источник посылает единственный экземпляр пакета. Маршрутизаторы копируют пакеты заинтересованным пользователям. Преимущество этого подхода: добавление новых пользователей не приводит к дополнительной нагрузке на сеть. Пользователи получают только те пакеты, в которых они заинтересованы (в отличие от broadcast, где неинтересные пакеты необходимо фильтровать).
+                            </p>
+                            <p>Как известно, существуют следующие типы трафика: </p>
+                            <ul>
+                              <li>Unicast — одноадресная рассылка — один отправитель, один получатель. (Пример: запрос HTTP-странички у WEB-сервера).</li>
+                              <li>Broadcast — широковещательная рассылка — один отправитель, получатели — все устройства в широковещательном сегменте. (Пример: ARP-запрос).</li>
+                              <li>Multicast — многоадресная рассылка — один отправитель, много получателей. (Пример: IPTV).</li>
+                              <li>Anycast — одноадресная рассылка ближайшему узлу — один отправитель, вообще получателей много, но фактически данные отправляются только одному. (Пример: Anycast DNS).</li>
+                            </ul>
+                            <p>При запуске на сервере приложения с поддержкой мультивещания, оно посылает в сеть уведомление, что соответствующая группа доступна для присоединения. Клиент, который хочет присоединиться к рассылке, посылает уведомление об этом устройству сети. Все промежуточные маршрутизаторы записывают, что за соответствующим маршрутом находится клиент соответствующей мультикастной группы. Поскольку состав группы со временем может меняться, вновь появившиеся и выбывшие члены группы динамически учитываются в построении путей маршрутизации (этим занимается протокол IGMP).</p>
+                            <p>Мультикаст не привязан к какому-то конкретному протоколу. По сути, всё, что его определяет — адреса. Однако, в абсолютном большинстве случаев используется протокол UDP. Это легко объясняется тем, что обычно с помощью многоадресной рассылки передаются данные, небольшая потеря которых некритична.</p>
+                            <p>IP адреса В IPv4 был заложен блок адресов класса D: 224.0.0.0/4 (224.0.0.0-239.255.255.255). Адреса этого диапазона определяют мультикастовую группу. Один адрес — это одна группа, обычно она обозначается буквой «G».</p>
+                            <p>Схема адресов multicast-групп То есть, говоря, что клиент подключен к группе 224.2.2.4, мы имеем ввиду, что он получает мультикастовый трафик с адресом назначения 224.2.2.4.</p>
+
+                            <p>
+                              <strong>IGMP</strong>
+                              <br>IGMP (англ. Internet Group Management Protocol) - протокол управления групповой (multicast) передачей данных в сетях, основанных на протоколе IP. IGMP используется клиентским компьютером и соседними коммутаторами для соединения клиента и локального маршрутизатора, осуществляющего групповую передачу. Сеть, предоставляющая услуги групповой передачи данных (например, видео) с использованием IGMP, может иметь следующую базовую архитектуру:
+                            </p>
+                            <p>Подробнее:</p>
+                            <ul>
+                              <li><a href="https://habr.com/ru/articles/217585/">Сети для самых маленьких. Часть девятая. Мультикаст</a></li>
+                              <li><a href="https://en.wikipedia.org/wiki/IP_multicast">IP multicast</a></li>
+                            </ul>
+                          </div>
+                        </span>
+                        
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVLAN" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> VLAN
+                          </a>
+                          <div class="collapse" id="collapseVLAN">
+                            <p>Кадры данных Ethernet могут быть тегированными или нетегированными в зависимости от типа интерфейса и VLAN по умолчанию. Ниже описано, как интерфейсы доступа, магистральные и гибридные интерфейсы обрабатывают кадры данных.</p>
+                            Интерфейсы обрабатывают полученные кадры следующим образом:
+                            <ul>
+                              <li>Интерфейсы доступа, транковые и гибридные добавляют теги VLAN к полученным нетегированным кадрам. Транковые и гибридные интерфейсы определяют, принимать ли нетегированные кадры, в зависимости от того, разрешены ли VLAN, указанные идентификаторами VLAN в кадрах, тогда как интерфейс доступа принимает нетегированные кадры безусловно.</li>
+                              <li>Интерфейсы доступа, магистральные и гибридные определяют, принимать ли помеченные кадры, в зависимости от того, разрешены ли VLAN, указанные идентификаторами VLAN в кадрах (идентификатор VLAN, разрешенный интерфейсом доступа, является идентификатором VLAN по умолчанию).</li>
+                            </ul>
+                            Интерфейсы отправляют кадры следующим образом:
+                            <ul>
+                              <li>Интерфейс доступа (access interface) непосредственно удаляет теги VLAN из кадров перед их отправкой.</li>
+                              <li>Интерфейс магистральной сети (trunk interface) удаляет теги VLAN из кадров только в том случае, если их идентификаторы VLAN совпадают с PVID на интерфейсе.</li>
+                              <li>Гибридный интерфейс (hybrid interface) определяет, следует ли удалять теги VLAN из кадров, на основе конфигурации интерфейса.</li>
+                            </ul>
+                            <p>Все кадры, отправляемые интерфейсом доступа, не имеют тегов. На транковом интерфейсе только кадры одной VLAN отправляются с тегами, а кадры других VLAN отправляются без тегов. На гибридном интерфейсе можно указать, кадры каких VLAN будут отправляться с тегами или без них. Транковые и гибридные интерфейсы допускают несколько VLAN, но имеют только одну VLAN по умолчанию. VLAN по умолчанию и VLAN, разрешенные транковыми и гибридными интерфейсами, следует настраивать отдельно. </p>
+                            Обычные устройства обрабатывают маркированные и немаркированные кадры следующим образом:
+                            <ul>
+                              <li>Пользовательские хосты, серверы и концентраторы могут только принимать и отправлять нетегированные кадры.</li>
+                              <li>Коммутаторы, маршрутизаторы и контроллеры доступа могут принимать и отправлять как тегированные, так и нетегированные кадры.</li>
+                              <li>Голосовые терминалы и точки доступа могут одновременно принимать и отправлять тегированные и нетегированные кадры.</li>
+                            </ul>
+                            <p>
+                              <a href="https://support.huawei.com/enterprise/en/doc/EDOC1100034068/60b1f2f0/basic-concepts-of-vlan#dc_cfg_vlan_1004">Подробнее про интерфейсы VLAN</a>
+                            </p>
+                            <p>После назначения VLAN широковещательные пакеты пересылаются только в пределах одной VLAN. То есть хосты в разных VLAN не могут взаимодействовать на уровне 2. Поэтому технология VLAN изолирует широковещательные домены. В реальных приложениях хостам в разных VLAN часто требуется взаимодействовать, поэтому для решения этой проблемы необходимо реализовать взаимодействие между VLAN через интерфейс <a href="https://support.huawei.com/enterprise/en/doc/EDOC1100034068/90c96684/inter-vlan-communication">VLANIF</a>
+                            </p>
+                            Сокращения:
+                            <ul>
+                              <li>VPI обозначает ONT ID для PON</li>
+                              <li>VCI обозначает GEM index для GPON</li>
+                            </ul>
+                            <p>
+                              <strong>double-vlan</strong> - Метод построения VLAN, описываемый стандартом 802.1ad. От первоначального протокола 802.1q отличается наличием двух тегов, обозначающих принадлежность пакета как к «внешней», так и «внутренней» виртуальной сети. Двойное тегирование позволяет расширить адресное пространство тегов до 4095х4095, а также помогает строить VLAN с более сложной структурой, нежели классические виртуальные сети. <a href="https://www.dlink.ru/ru/faq/468/2107.html">подробнее</a>
+                            </p>
+                            <blockquote>
+                              <p>По стандарту IEEE 802.1Q максимальное количество VLAN в сети составляет 4094. Значения (0) и (4095) зарезервированы протоколом. Однако реальное количество сетей, которое можно задействовать, зависит от оборудования и ограничено памятью конкретного устройства. </p>
+                            </blockquote>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVXLAN" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> VXLAN
+                          </a>
+                          <div class="collapse" id="collapseVXLAN">
+                            <p>
+                              <strong>Virtual Extensible LAN (VXLAN)</strong> - является технологией сетевой виртуализации, созданной для решения проблем масштабируемости в больших системах облачных вычислений. Она использует схожую с <a href="https://ru.wikipedia.org/wiki/VLAN">VLAN</a> технику для MAC инкапсуляции <a href="https://ru.wikipedia.org/wiki/TCP/IP">Layer 2</a>
+                              <a href="https://ru.wikipedia.org/wiki/Ethernet">Ethernet</a> кадров в <a href="https://ru.wikipedia.org/wiki/UDP">UDP</a>-пакеты, порт 4789 <a href="https://ru.wikipedia.org/wiki/Virtual_Extensible_LAN#cite_note-1">[1]</a>.
+                            </p>
+                            <p>VXLAN — это способ «протянуть один и тот же L2-сегмент через L3-фабрику». Кадр Ethernet заворачивается в <a href="https://cloudvps.by/community/docs/glossarij/terminy/udp/">UDP</a>/ <a href="https://cloudvps.by/community/docs/glossarij/terminy/ip-adres/">IP</a> и летит по маршрутизируемой сети. Так создают изолированные сетевые «оверлеи» между стойками, ЦОДами и облаками. </p>
+                            <ul>
+                              <li>VTEP (VXLAN Tunnel Endpoint) — <a href="https://cloudvps.by/community/docs/glossarij/terminy/node-v-kubernetes/">узел</a> на краю оверлея: инкапсулирует/деинкапсулирует кадры. </li>
+                              <li>VNI — 24-битный идентификатор сегмента (до ~16 млн сетей; больше, чем 4094 <a href="https://cloudvps.by/community/docs/glossarij/terminy/vlan/">VLAN</a>). </li>
+                              <li>Транс <a href="https://cloudvps.by/community/docs/glossarij/terminy/port/">порт</a> — UDP/4789 (по умолчанию), что дружит с ECMP и спайн-лиф фабриками. </li>
+                              <li>Обмен MAC/ARP: либо «flood-and-learn» (мультикаст/ <a href="https://cloudvps.by/community/docs/glossarij/terminy/replica-set/">репликация</a>), либо EVPN ( <a href="https://cloudvps.by/community/docs/glossarij/terminy/bgp-session/">BGP</a>-контрол-плейн с ARP-suppression и чёткой доставкой). </li>
+                            </ul>
+                            На что обратить внимание:
+                            <ul>
+                              <li>MTU: инкапсуляция добавляет ~50 байт ( <a href="https://cloudvps.by/community/docs/glossarij/terminy/ipv4/">IPv4</a>) или ~70 байт ( <a href="https://cloudvps.by/community/docs/glossarij/terminy/ipv6/">IPv6</a>). Заложите джамбо-фреймы на фабрике либо уменьшайте MTU в оверлее. </li>
+                              <li>Контрол-плейн: EVPN предпочтительнее — меньше широковещалки, проще отладка.</li>
+                              <li>Безопасность: VNI — это изоляция, а не межсетевой экран. Нужны ACL/политики между сегментами.</li>
+                              <li>
+                                <a href="https://cloudvps.by/community/docs/glossarij/terminy/traceroute/">Трассировка</a> и <a href="https://cloudvps.by/community/docs/glossarij/terminy/grafana/">мониторинг</a> сложнее: полезны flow-метки, sFlow/NetFlow, EVPN-таблицы.
+                              </li>
+                            </ul>
+                            <p>VXLAN — это масштабируемый L2 поверх L3. Он даёт гибкость и изоляцию, но требует правильного MTU и лучше раскрывается с EVPN-контрол-плейном.</p>
+                            <p>
+                              <a href="https://habr.com/ru/articles/344326/">Введение в VxLAN</a>
                             </p>
                           </div>
                         </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONDBA" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> DBA
+                          </a>
+                          <div class="collapse" id="collapseGPONDBA">
+                            <p>
+                              <strong>DBA Profile (Dynamic Bandwidth Allocation)</strong> Алгоритм динамического распределения полосы пропускания (DBA) представляет собой механизм для быстрого перераспределения полосы пропускания на основании требований службы текущего пользователя. Позволяет задать скорость для исходящего от пользователя трафика. С помощью DBA OLT оценивает потребности ONU в полосе пропускания в режиме реального времени и соответствующим образом распределяет пропускную способность PON в восходящем направлении.
+                            </p>
+                            <p>Существует две формы DBA — <strong>Status Reporting DBA (SR-DBA</strong>) и <strong>Non-Status Reporting DBA (NSR-DBA)</strong>
+                            </p>
+                            <p>В <strong>NSR-DBA</strong> OLT постоянно выделяет небольшой объем дополнительной полосы пропускания для каждого ONU. Если у ONU нет трафика для отправки, он передает кадры бездействия. Если OLT замечает, что ONU не отправляет кадры бездействия, он увеличивает выделение полосы пропускания для этого ONU. Как только этот ONU начинает отправлять кадры бездействия, OLT соответственно уменьшает свое выделение. Преимущество NSR-DBA в том, что ONU не должны знать о DBA, однако его недостатком является то, что OLT не может знать, как выделить полосу пропускания нескольким ONU наиболее эффективным способом. </p>
+                            <p>
+                              <strong>SR-DBA</strong> включает явное состояние буфера T-CONT, предоставляемое ONU, когда OLT опрашивает их. В этом методе OLT запрашивает состояние буфера T-CONT, и ONU отвечают отдельным отчетом для каждого назначенного T-CONT. Отчет содержит данные, которые в данный момент ожидают в T-CONT в указанных временных интервалах. OLT получает отчет о состоянии (DBA), пересчитывает распределение полосы пропускания (BW Map) с помощью алгоритма DBA и отправляет новую BW Map в ONU в полосе с нисходящим трафиком. ONU получает BW Map от OLT и отправляет данные в указанных временных интервалах. Когда у ONU нет информации для отправки, после получения гранта от OLT он отправляет свободную ячейку вверх по течению, чтобы указать, что его буфер пуст. Это информирует OLT о том, что гранты для этого T-CONT могут быть назначены другим T-CONT. Если у ONU в буфере длинная очередь ожидания, OLT может назначить несколько T-CONT этому ONT.
+                            </p>
+                          </div>
+                        </span>
+                        
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONLineprofile" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Lineprofile
+                          </a>
+                          <div class="collapse" id="collapseGPONLineprofile">
+                            <p>
+                              <strong>ONT Line Profile</strong> Позволяет задать TCONT контейнеры, привязать к нему GEM порты и задать сопоставление vlan и GEM портов.
+                            </p>
+                            <p>
+                              <strong>ONU Service Profile</strong> Предназначен для определения параметров ONT (количество и тип портов, привязка VLAN к портам ONT(Назначить VLAN в порты ONT можно отдельно из раздела interface GPON)
+                            </p>
+                            <p>
+                              <strong>Traffic Profile</strong> объединяет все необходимые профили multicast-profile, voip-profile и tdm-pw-profile (Time Division Multiplexing Pseudowire Information) — технология аналогового или цифрового мультиплексирования, в котором несколько сигналов или битовых потоков передаются одновременно как подканалы в одном коммуникационном канале. Передача данных в таком канале разделена на временные интервалы (таймслоты) фиксированной длины, отдельные для каждого канала. Например, некоторый блок данных или подканал 1 передается в течение временного интервала 1, подканал 2 во временной интервал 2 и т. д. Один фрейм TDM состоит из одного временного интервала, выделенного одному определенному подканалу. После передачи фрейма последнего из подканалов происходит передача фрейма первого подканала и т. д. по порядку;
+                            </p>
+                            <p>
+                              <strong>ONU Profile</strong> необходим для применения Traffic-profiles и pm-profile к определенным ONU. Performance Monitoring Profile (pm-profile) необходим для сбора статистики с ANI ports, UNI Eth ports Upstream/Downstream такой как: OversizePackets, CRCErroredPackets, UndersizePackets, Lost Packets и др.) Возможно применение одного ONU profile к многим абонентским устройствам;
+                            </p>
+                            <blockquote>
+                              <p>При регистрации нового абонентского терминала OLT автоматически назначает ему service profile и line profile.</p>
+                            </blockquote>
+                            Подробнее:
+                            <ul>
+                              <li><a href="https://www.dealer.su/articles/53226/" target="_blank">Настройка профилей на оборудовании GPON</a></li>
+                              <li><a href="https://nag.wiki/pages/viewpage.action?pageId=38765560" target="_blank">Пример первичной настройки OLT и ONT.</a></li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONTCONT" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> TCONT / GEMPORT
+                          </a>
+                          <div class="collapse" id="collapseGPONTCONT">
+                            <ul>
+                              <li><strong>T-CONT (Transmission container)</strong> - (контейнер передачи) носитель услуг в восходящем направлении в системе GPON. </li>
+                              <li><strong>GEM-порт (от GPON Encapsulation Method port)</strong> - это виртуальный логический канал в сетях GPON, по которому между OLT (станцией провайдера) и ONU/ONT (абонентским терминалом) передаются инкапсулированные кадры услуг: интернет, IPTV, VoIP и служебный трафик</li>
+                            </ul>
+                            Все GEM порты сопоставляются с T-CONT. T-CONT является основным блоком управления восходящим потоком услуг в системе GPON. T-CONT может переносить один или несколько GEM портов. По сути это объект ONU, представляющий собой группу логических соединений, которые выглядят как единое целое с целью назначения полосы пропускания восходящего потока в PON.
+                            <p>В технологии GPON между OLT и ONT создается один или более трафик-контейнеров (T-CONT). Такой T-CONT обеспечивает эмуляцию двухточечного виртуального соединения между OLT и ONT, a также последующее мультиплексирование TDM полосы пропускания в нисходящем направлении между трафик-контейнерами (T-CONT). B пределах каждого трафик-контейнера (T—CONT) может существовать множество идентификаторов порта (Port ID) для определения отдельных портов ONT в пределах одного ONT.</p>
+                            <p>Первое что нужно помнить про T-CONT (даже до того как даже понимать что это) - он существует только со стороны ONU.</p>
+                            <p>Проще всего уложить в голове T-CONT, думая про него как про виртуальный интерфейс (работающий только на отправку) со своим буфером и своим приоритетом Причем этих виртуальных интерфейсов несколько, каждый из них имеет свой буфер на отправку и свой QoS, а все вместе они разделяют общий физический интерфейс ONU, и при этом трафик одного типа T-CONT может вытеснять трафик других типов T-CONT</p>
+                            <p>Примерно такой же эффект можно получить если настроить приоритет трафика в одном VLAN над другим, в пределах одного физического интерфейса, эта аналогия хоть и не очень строгая, но помогает уложить концепцию в голове. Обычно имеют 4 типа T-CONT, поддерживающих 4 класса трафика, плюс один дополнительный для OMCI</p>
+                            <p>Вывод: T-CONT это контейнер для управления полосой пропускания между ONT и OLT в сетях GPON. Он позволяет эффективно распределять ресурсы полосы пропускания среди абонентов, поддерживая различные типы трафика с разными требованиями к качеству обслуживания. Правильная настройка T-CONT и использование динамического распределения полосы пропускания через DBA помогают операторам предоставлять качественные услуги связи и интернет-доступа в рамках GPON-сетей.</p>
+
+                            <h5>Типы T-CONT</h5>
+                            Существует несколько типов T-CONT, каждый из которых предназначен для работы с различными режимами распределения полосы пропускания:
+                            <ul>
+                              <li><strong>Тип 1</strong>: Обеспечивает фиксированную полосу пропускания (Fixed Bandwidth). Используется для критически важных сервисов, которые требуют гарантированной полосы, например, для голосовых вызовов.</li>
+                              <li><strong>Тип 2</strong>: Поддерживает гарантированную полосу пропускания (Assured Bandwidth). Он выделяет абонентам некоторую фиксированную минимальную полосу, которая предоставляется при наличии свободных ресурсов. Подходит для сервисов с постоянной нагрузкой, таких как IPTV.</li>
+                              <li><strong>Тип 3</strong>: Используется для наилучшего усилия (Best Effort), когда абоненты получают остаточную полосу пропускания. Применяется для некритичных сервисов, таких как веб-серфинг или загрузка файлов.</li>
+                              <li><strong>Тип 4</strong>: Комбинированный, поддерживает как гарантированную, так и оставшуюся полосу пропускания. Используется для абонентов, которым нужна как гарантированная часть полосы, так и возможность получить больше при наличии свободных ресурсов.</li>
+                              <li><strong>Тип 5</strong>: Дополнительный канал для передачи данных, который выделяется для динамического распределения полосы пропускания в зависимости от текущих запросов абонентов.</li>
+                            </ul>
+
+                            Подробнее:
+                            <ul>
+                              <li><a href="https://bookstack.cyxym.net/books/gpon-huawei-smartax-ma5600ma5800-osnovnye-poniatiia-i-nastroika/page/poniatiia-tcont-i-gemport/revisions/206" target="_blank">Понятия tcont и gemport</a></li>
+                            </ul>
+                            
+                          </div>
+                        </span>
+
 
                         <p class="title text-secondary-emphasis">VPN</p>
                         <span class="d-block">
@@ -3437,7 +3924,7 @@
                         </ul>
                         
                         Актуальные версии:
-                        <ul class="triangle">
+                        <ul class="list-triangle">
                           <li>
                             LG (WebOS) - версия 26.1 в каталоге LG Content Store
                             <p class="text-muted">ставится напрямую из встроенного магазина приложений телевизора</p>

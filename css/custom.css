@@ -109,6 +109,6 @@ mark {
   color: var(--bs-dark-text-emphasis);
 }
 
-ul.triangle {
+ul.list-triangle {
   list-style-type: "▸";
 }

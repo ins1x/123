@@ -747,7 +747,7 @@
                               <p>
                                 MTR объединяет ping и traceroute в единую диагностическую программу. Сначала выполняется трассировка маршрута для обнаружения каждого маршрутизатора на пути, затем отправляется несколько зондирующих запросов к каждому узлу для получения статистики потерь пакетов и задержки для каждого узла.
                               </p>
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><code>host</code> — имя хоста</li>
                                 <li><code>Loss%</code> — процент потерь пакетов</li>
                                 <li><code>Snt</code> — количество отправленных пакетов</li>
@@ -887,7 +887,7 @@
                             </a>
                             <div class="collapse" id="collapseTracertCmds">
         
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><code>tracert -d 1.1.1.1</code> — без преобразования IP в доменные имена (вывод идёт быстрее, без задержек на DNS).</li>
                                 <li><code>tracert -h 50 google.com</code> — увеличить лимит промежуточных узлов до 50 (по умолчанию 30).</li>
                                 <li><code>tracert -w 1000 google.com</code> — задать тайм-аут ожидания ответа каждого узла в 1000 мс (1 секунда; по умолчанию 4000 мс).</li>
@@ -926,7 +926,7 @@
                             <div class="collapse" id="collapseTraceroute">
                               Traceroute — по умолчанию она отправляет UDP-пакеты и делает до 30 переходов (хопов) с тремя замерами времени на каждом узле.
 
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><code>traceroute example.com</code> — базовая трассировка до домена или IP-адреса.</li>
                                 <li><code>traceroute -n 8.8.8.8</code> — трассировка без преобразования IP в доменные имена (работает быстрее, так как не ждет ответы DNS).</li>
                                 <li><code>traceroute -4 example.com</code> и <code>traceroute -6 example.com</code> — принудительный выбор IPv4 или IPv6.</li>
@@ -946,13 +946,13 @@
                               </code>
 
                               Если узлы или фаерволы блокируют UDP-трафик по умолчанию, смените протокол:
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><code>traceroute -I example.com</code> — отправка ICMP-запросов (аналогично tracert в Windows).</li>
                                 <li><code>traceroute -T -p 443 example.com</code> — отправка TCP SYN-пакетов на указанный порт (например, 443 для HTTPS).</li>
                               </ul>
                               
                               Настройка параметров и интерфейса:
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><code>traceroute -m 50 example.com</code> — увеличить максимальное число хопов (по умолчанию 30).</li>
                                 <li><code>traceroute -q 1 example.com</code> — отправлять по 1 пакету на каждый узел вместо 3.</li>
                                 <li><code>traceroute -w 2 example.com</code> — задать таймаут ожидания ответа в секундах.</li>
@@ -1252,13 +1252,13 @@
                             </a>
                             <div class="collapse" id="collapseIPV6faq">
                               <p>Чтобы проверить, поддерживает ли ваше подключение протокол IPv6, воспользуйтесь одним из популярных онлайн-сервисов диагностики:</p>
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><a href="https://test-ipv6.com/" target="_blank">Test-IPv6.com</a> — классический и самый подробный инструмент. Показывает ваши текущие адреса IPv4 и IPv6, оценивает готовность сети по 10-балльной шкале и выявляет проблемы с DNS или маршрутизацией.</li>
                                 <li><a href="https://ipv6test.google.com/" target="_blank">Google IPv6 Test</a> — минималистичный тест от Google, который быстро проверяет, не возникнут ли у вашего браузера проблемы при доступе к сайтам с поддержкой IPv6.</li>
                               </ul>
                               <p class="fs-5">Как проверить локально (без браузера)</p>
                               Вы можете убедиться, назначен ли вашему устройству IPv6-адрес, через терминал или командную строку:
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><i class="bi bi-windows"></i>Windows: откройте cmd или PowerShell и выполните команду <code>ipconfig</code>. Наличие строки IPv6-адрес (не начинающейся с fe80::) говорит о работе протокола.</li>
                                 <li><i class="bi bi-tux"></i>Linux: выполните в терминале <code>ip -6 addr</code></li>
                                 <li><i class="bi bi-apple"></i>macOS: <code>ifconfig | grep inet6</code></li>
@@ -1383,7 +1383,7 @@
                               <i class="bi bi-chevron-down"></i> Какие списки проверяются чаще всего
                             </a>
                             <div class="collapse" id="collapseBlocklistsDesc">
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li>SBL (Spamhaus Block List) — база IP-адресов, с которых зафиксирована отправка спама или вредоносного ПО.</li>
                                 <li>XBL (Exploits Block List) — список зараженных компьютеров и серверов, входящих в ботнеты.</li>
                                 <li>PBL (Policy Block List) — база динамических IP-адресов домашних провайдеров, с которых в принципе не должна отправляться почта напрямую.</li>
@@ -1398,7 +1398,7 @@
                             </a>
                             <div class="collapse" id="collapseNetworkFiltration">
   
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li>Услуга "Родительский котнтроль" - <a href="https://tools.zvelo.com/" target="_blank">tools.zvelo.com</a></li>
                                 <li>Услуга "Обеспечение безопасности сетевого трафика" - <a href="https://url.fortinet.net/rate/submit.php" target="_blank">url.fortinet.net</a></li>
                                 <li>Ограничение доступа к информации РУП «БелГИЭ» - <a href="https://belgie.by/ru/other/info" target="_blank">belgie.by</a></li>
@@ -1599,7 +1599,7 @@
                               </ul>
 
                               Проверить SSL сертфиикат онлайн:
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li><a href="https://sslshopper.com/ssl-checker.html" target="_blank">sslshopper</a></li>
                                 <li><a href="https://ssl.org/" target="_blank">ssl.org</a></li>
                                 <li><a href="https://ssllabs.com/ssltest/" target="_blank">ssllabs</a></li>
@@ -1649,7 +1649,7 @@
                                 dig (Domain Information Groper) — это консольная утилита для работы с DNS-серверами. 
                                 С её помощью можно проверить, какие записи настроены для домена, откуда они приходят и насколько корректно работает резолвинг.
                               </p>
-                              <ul class="triangle">
+                              <ul class="list-triangle">
                                 <li>Запросить все DNS записи: <code>dig example.com ANY</code></li>
                                 <li>Запрос к конкретному DNS-серверу. Выполняет запрос через указанный DNS‑резолвер (Google DNS): <code>dig @8.8.8.8 example.com</code></li>
                                 <li>Трассировка DNS-резолвинга (Пошаговая трассировка от корневых серверов до авторитетного NS): <code>dig +trace example.com</code></li>
