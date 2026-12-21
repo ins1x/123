@@ -53,6 +53,8 @@
         letter-spacing: -0.025em;
         text-wrap: balance;
         text-transform: uppercase;
+        padding-top: 0.5em;
+        margin: 0;
       }
     </style>
     <!--end::Custom-->
@@ -298,7 +300,7 @@
                   <div class="col-sm-7 mb-3 mb-sm-3">
                     <div class="card">
                       <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
-                        <h3 class="card-title fs-4"><i class="bi bi-pci-card-network"></i> Настройки сети</h3>
+                        <h3 class="card-title fs-4"><i class="bi bi-pci-card-network"></i> Настройки сети на оконечном оборудовании</h3>
                       </div>
                       <div class="card-body">
 
@@ -308,7 +310,7 @@
                               <img src="../assets/img/faq/cover/windows-network-status.png" class="img-thumbnail rounded border-0 d-block" alt="">
                             </div>
                             <div class="col">
-                              <strong class="title text-secondary-emphasis">Справочные данные для настройки</strong>
+                              <p class="title text-secondary-emphasis">Справочные данные для настройки</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsecollapseDNStable" role="button" aria-expanded="false" aria-controls="collapseDNStable">
                                   <i class="bi bi-chevron-down"></i> Адреса DNS серверов
@@ -414,7 +416,7 @@
                         <div class="container">
                           <div class="row align-items-start">
                             <div class="col-6">
-                              <strong class="title text-secondary-emphasis">Базовые настройки сетевого адаптера</strong>
+                              <p class="title text-secondary-emphasis">Базовые настройки сетевого адаптера</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCheckLocalIp" role="button" aria-expanded="false" aria-controls="collapseCheckLocalIp">
                                   <i class="bi bi-chevron-down"></i> Проверить присвоенный IP
@@ -437,7 +439,7 @@
                               </span>
                             </div>
                             <div class="col-6">
-                              <strong class="title text-secondary-emphasis">Расширенные параметры адаптера</strong>
+                              <p class="title text-secondary-emphasis">Расширенные параметры адаптера</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkIpv6set" role="button" aria-expanded="false" aria-controls="collapseNetworkIpv6set">
                                   <i class="bi bi-chevron-down"></i> Настройка сетевой для IPv6
@@ -456,31 +458,6 @@
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePPPoE32to29" role="button" aria-expanded="false" aria-controls="collapsePPPoE32to29">
                                   <i class="bi bi-chevron-down"></i> Настройка блока статических IP под маску /29
-                                </a>
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="container">
-                          <div class="row align-items-start">
-                            <!-- <div class="col-4">
-                              <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt="">
-                            </div> -->
-                            <div class="col-8">
-                              <strong class="title text-secondary-emphasis">Физика подключения</strong>
-                              <span class="d-block">
-                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
-                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ45 (сетевой кабель)
-                                </a>
-                              </span>
-                              <span class="d-block">
-                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
-                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы RJ11 и RJ12 (телефонный кабель)
-                                </a>
-                              </span>
-                              <span class="d-block">
-                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
-                                  <i class="bi bi-chevron-down"></i> Кабели и коннекторы (SC/APC - SC/UPC)
                                 </a>
                               </span>
                             </div>
@@ -893,87 +870,6 @@
                           </div>
                         </span>
 
-                        <!-- <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt=""> -->
-
-                        <span class="d-block">
-                          <div class="collapse" id="collapseCableConnectorsRJ45">
-                            <h4 class="text-center">Сетевой кабель (RJ-45)</h4>
-                            <p>
-                            Для <a href="https://lan1.by/3831">обжатия сетевого кабеля</a> (витой пары) в коннектор RJ-45 используется <a href="https://ru.wikipedia.org/wiki/TIA/EIA-568-B">стандарт T568B (Прямое обжатие)</a>.
-                            Прямой обжим (Straight-through) Применяется для соединения разных типов устройств
-                            (например, компьютер – роутер, роутер – телевизор, ПК – коммутатор). 
-                            </p>
-                            <p>
-                            Отсчет контактов всегда ведется слева направо, если держать коннектор пластиковой защелкой-фиксатором вниз, а медными контактами к себе. Оба конца кабеля обжимаются абсолютно одинаково.
-                            </p>
-                            <p>
-                            <a href="https://lan1.by/wp-content/uploads/4-2.jpg">Стандарт T568B (Рекомендуемый)</a>: бело-зеленый, зеленый, бело-оранжевый, синий, бело-синий, оранжевый, бело-коричневый, коричневый. 
-                            Другая сторона имеет такой же порядок контактов. Лучше всего использовать это вариант.
-                            </p>     
-
-                            Категория (Cat. / CAT): Определяет пропускную способность и частоту:
-                            <ul>
-                              <li>Cat.5e: Частота 100 МГц, скорость до 1 Гбит/с, длина до 100 м.</li>
-                              <li>Cat.6: Частота 250 МГц, скорость до 10 Гбит/с (на длине до 55 м).</li>
-                              <li>Cat.6a / Cat.7: Частота 500–600 МГц, скорость до 10 Гбит/с на полный метр.</li>
-                            </ul>
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <div class="collapse" id="collapseCableConnectorsRJ12">
-                            <h4 class="text-center">Телефонный кабель (RJ-11/12)</h4>
-                            <p>
-                              <a href="https://wifigid.ru/poleznoe-i-interesnoe/obzhim-telefonnogo-kabelya-2-4-zhily">Схема обжима телефонного кабеля</a> зависит от количества жил: для стандартного аналогового телефона используются два средних контакта разъема RJ-11 (контакты №3 и №4),
-                              порядок цветов роли не играет, а для четырехжильного кабеля жилы подключаются в разъемы RJ-14 по порядку в центральные каналы:
-                              <ul>
-                                <li>2 жилы (разъем RJ-11, 4P4C или 6P2C): проводники вставляются строго в два центральных гнезда коннектора (номера 3 и 4). Цвета значения не имеют.</li>
-                                <li>4 жилы (разъем RJ-14, 6P4C): задействуются четыре центральных контакта (со второго по пятый), жилы раскладываются по порядку слева направо зеркально на обоих концах кабеля.</li>
-                              </ul>
-                            </p>
-                            
-                            При маркировке кабелей используют следующие обозначения:
-                            <ul>
-                              <li>TP (Twisted Pair) – тип скрутки, витая пара.</li>
-                              <li>U (Unshielded) – защитный экран отсутствует.</li>
-                              <li>F (Foiled) – в качестве экрана используется фольга.</li>
-                              <li>S (Shielded) – в качестве экрана используется проволочная оплетка.</li>
-                            </ul>
-
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <div class="collapse" id="collapseCableConnectorsPON">
-                            <h4 class="text-center">Оптоволоконный кабель (SC/APC - SC/UPC)</h4>
-                            <a href="../assets/img/faq/PON-Cable-SC.jpg" target="_blank"><img src="../assets/img/faq/PON-Cable-SC.jpg" class="img-fluid" alt=""></a>
-                            <p>
-                              Основная разница между оптическими коннекторами SC UPC и SC APC заключается в типе полировки торца оптоволокна, определяющей величину отраженного сигнала. 
-                              Разъемы SC UPC отполированы прямо, а SC APC — под углом 8°, из-за чего они имеют разную форму, цвет и область применения. Коннекторы SC UPC и SC APC физически нельзя соединять между собой. 
-                              Их стыковка приведет к повреждению обоих коннекторов и сильному падению мощности сигнала.
-                            </p>
-                            <p>
-                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-success">SC/APC</span> самый распостранненный тип подключения (ZTE, TS4224, MA670)<br>
-                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-primary">SC/UPC</span> в осноновном применяется для терминалов HUAWEI<br>
-                              <a href="https://chat.datacenter.by/index.php/f/1470313" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Визуальное сравнение патч-кордов SC/APC и SC/UPC</a>
-                            </p>
-  
-                            <p>
-                              Расшифровка:
-                              <ul>
-                                <li>Тип разъемов: SC — квадратные пластиковые коннекторы.</li>
-                                <li>Тип полировки: APC либо UPC (обозначается зеленым цветом для APC либо синим для UPC).</li>
-                                <li>Тип волокна: Одномодовое (Single Mode — SM), стандарт G.657.A1 или G.657.A2 (устойчивое к изгибам, что критично для квартирной разводки).
-                                <li>Конструкция: Simplex (одинарный кабель, передача идет по одному волокну).</li>
-                              </ul>
-                            </p>
-                            
-                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
-                          </div>
-                        </span>
-
                       </div>
                     </div>
                     
@@ -1178,9 +1074,7 @@
                           </div>
                         </span>
 
-                        <strong class="title text-secondary-emphasis">Поиск проблемных устройств в сети</strong>
-
-                        
+                        <p class="title text-secondary-emphasis">Поиск проблемных устройств в сети</p>
                         <span class="d-block">  
                           <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseNetworkProblemDevices" role="button" aria-expanded="false" aria-controls="collapseNetworkProblemDevices">
                             <i class="bi bi-chevron-down"></i> Поиск устройств перегружающих канал доступа
@@ -1278,101 +1172,6 @@
                           </div>
                         </span>
 
-                        <strong class="title text-secondary-emphasis">VPN</strong>
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
-                            <i class="bi bi-chevron-down"></i> Не работает VPN 
-                          </a>
-                          <div class="collapse" id="collapseVPNFail">
-                            <ul>
-                              <li>Сначала зафиксируйте масштабность вопроса с VPN: речь идет об одном или нескольких (всех) пользователях, которые не могут обмениваться данными.</li>
-                              <li>Если вопрос наблюдается локально у одного или выборочных абонентов, рекомендуем проверить настройки оборудования этих пользователей. </li>
-                              <li>Если проблема наблюдается у всех пользователей, и Вы используете схему с маршрутизатором и/или сервером доступа, рекомендуем Вам проверить корректность настроек данного оборудования.</li>
-                              <li>Проверьте сетевую связанность: рекомендуем выполнить команду ping и tracert (traceroute) с одной точки до другой, между которыми должен происходить обмен данными, и наоборот. Если подключение пользователей происходит через маршрутизатор к серверу, то эти же команды к адресу сервера и наоборот.</li>
-                            </ul>
-                            Проверить доступность точки: 
-                            <ul>
-                              На ноутбуке/компьютере нажимаем сочетание двух клавиш <kbd>Win + R</kbd>. В появившемся окне пишем команду cmd - В окне командной строки вводим команду <code>ping X.Х.Х.Х</code> (где X.X.X.X адрес точки PE) - Нажимаем клавишу Enter.
-                            </ul>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
-                            <i class="bi bi-chevron-down"></i> Настройка сети под VPN 
-                          </a>
-                          <div class="collapse" id="collapseVPNethconfig">
-                            <ul>
-                              <li>CE — Customer Edge router — граничный маршрутизатор клиента, который подключен в сеть провайдера.</li>
-                              <li>PE — Provider Edge router — граничный маршрутизатор провайдера. Собственно к нему и подключаются CE. </li>
-                            </ul>
-                            
-                            Настройки под VPN:
-                            <ul>
-                              <li>В поле "IP address" вводим значение CE</li>
-                              <li>в поле "Default gateway" вводим значение PE</li>
-                              <li>Подобрать маску подсети с помощью <a href="https://ip-calculator.ru">IP-калькулятора</a></li>
-                              <li>VLAN ID - 70</li>
-                              <li>802.1p - 3</li>
-                              <li>MTU - 1492</li>
-                              <li>IP Acquisition Mode - Static</li>
-                              <li>Выключаем Firewall на модеме БТК
-                                <ul>
-                                  <li>ZTE: Security - Firewall и в выпадающем списке Firewall level выбрать low</li>
-                                  <li>HUAWEI: Advanced - Firewall - Firewall level - Off</li>
-                                </ul>
-                              </li>
-                              <li>ACL - Service type: ICMP - Acess direction: WAN - Submit</li> 
-                            </ul>
-                            
-                            Специфичные параметры для ADSL:
-                            <ul>
-                              <li>VPI/VCI: 0/33</li>
-                              <li>Link type: IP</li>
-                              <li>IP type: Static</li>
-                              <li>Enable NAT - отключаем</li>
-                            </ul>
-                            
-                            <blockquote>
-                              Внимание! Для доступа к <a href="https://nces.by/helpdesk_reg/#%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8">системе НЦЭС</a> через VPN-канал на рабочем месте пользователя необходимо предварительно добавить запись 10.103.1.195 support.nces.by в конец файла: для пользователей Windows - файл %windir%\System32\drivers\etc\hosts, для пользователей Linux - файл /etc/hosts
-                            </blockquote>
-                            Статьи:
-                            <ul class="list-unstyled">
-                              <li><a href="https://lan1.by/5087">Настройка VPN на HUAWEI HG8245A</a></li>
-                              <li><a href="https://lan1.by/2169">Настройка VPN на модеме ZXHN H208N</a></li>
-                            </ul>
-
-                            Документация по VPN на Nextcloud:
-                            <ul class="list-unstyled">
-                              <li><a href="https://chat.datacenter.by/index.php/f/1465469" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Настройка VPN (БТК)</a></li>                           
-                            </ul>
-
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNprotocols" role="button" aria-expanded="false">
-                            <i class="bi bi-chevron-down"></i> Протоколы VPN
-                          </a>
-                          <div class="collapse" id="collapseVPNprotocols">
-                            <p>
-                              VPN-протокол — это набор правил, по которому устройство и сервер договариваются о шифровании, проверке подлинности и передаче трафика. 
-                              На практике выбор упирается в три вещи: скорость, совместимость и устойчивость к блокировкам/DPI.
-                            </p>
-                            
-                            Основные протоколы:
-                            <ul>
-                              <li>PPTP — быстрый, но криптографически слабый.</li>
-                              <li>L2TP/IPSec (без обфускации) — медленнее современных аналогов из-за двойной инкапсуляции и хуже переносит жёсткую фильтрацию.</li>
-                              <li>IKEv2/IPSec — хорошо держит соединение при переключении между Wi-Fi и мобильным интернетом. Часто встречается во встроенных клиентах и корпоративных сценариях.</li>
-                              <li>Протоколы с маскировкой (VLESS / XTLS-Reality, Trojan, Shadowsocks, Amnezia/FakeTLS) — нужны там, где важен обход фильтрации: трафик маскируется под обычный HTTPS или прокси-поток.</li>
-                              <li>GRE (Generic Routing Encapsulation) — это протокол туннелирования (IP-протокол № 47), который заворачивает пакеты одного протокола внутрь другого без шифрования. Сам по себе он не является полноценным защищённым VPN, но часто используется для связки сетей «точка-точка» или в паре с IPsec.</li>
-                              <li>WireGuard — быстрый и лёгкий современный протокол с шифрованием ChaCha20. Хорош для игр, стриминга и повседневного трафика, но «чистый» вариант без обфускации проще распознать при глубоком анализе пакетов.</li>
-                              <li>OpenVPN — проверенный временем стандарт с открытым кодом и гибкой настройкой (UDP быстрее, TCP стабильнее в проблемных сетях). Уступает WireGuard по скорости и накладным расходам.</li>
-                            </ul>
-                          </div>
-                        </span>
-
                       </div>
                     </div>  
                   </div>
@@ -1412,7 +1211,7 @@
                         <div class="container">
                           <div class="row align-items-start">
                             <div class="col-6">
-                              <strong class="title text-secondary-emphasis">Выбор местоположения</strong>
+                              <p class="title text-secondary-emphasis">Выбор местоположения</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiPlace" role="button" aria-expanded="false" aria-controls="collapseWifiPlace">
                                   <i class="bi bi-chevron-down"></i> Выбор места установки оборудования
@@ -1435,7 +1234,7 @@
                               </span>
                             </div>
                             <div class="col-6">
-                              <strong class="title text-secondary-emphasis">Выбор оборудования</strong>
+                              <p class="title text-secondary-emphasis">Выбор оборудования</p>
                               <span class="d-block">
                                 <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChooseRouter" role="button" aria-expanded="false" aria-controls="collapseWifiChooseRouter">
                                   <i class="bi bi-chevron-down"></i> Выбор Wi-Fi роутера
@@ -1446,6 +1245,41 @@
                                   <i class="bi bi-chevron-down"></i> Виды Wi-fi оборудования
                                 </a>
                               </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col-6">
+                              <p class="title text-secondary-emphasis">Рекомендации по настройке Wi-Fi</p>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelsTips" role="button" aria-expanded="false" aria-controls="collapseWifiChannelsTips">
+                                  <i class="bi bi-chevron-down"></i> Настройка канала Wi-Fi
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiEncryption" role="button" aria-expanded="false" aria-controls="collapseWifiEncryption">
+                                  <i class="bi bi-chevron-down"></i> Настройка шифрования WPA2 - WPA3
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelWidth" role="button" aria-expanded="false" aria-controls="collapseWifiChannelWidth">
+                                  <i class="bi bi-chevron-down"></i> Настройка ширины канала
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations">
+                                  <i class="bi bi-chevron-down"></i> Рекомендации по улучшению сигнала
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations5G" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations5G">
+                                  <i class="bi bi-chevron-down"></i> Рекомендации для сетей 5G
+                                </a>
+                              </span>
+                            </div>
+                            <div class="col-6">
                             </div>
                           </div>
                         </div>
@@ -1766,6 +1600,234 @@
                         </span>
 
                         <span class="d-block">
+                          <div class="collapse" id="collapseWifiChannelsTips">
+                            <p>
+                              Канал WiFi это параметр, который определяет на какой радиочастоте будет совершаться обмен данными между роутером(или точкой доступа) и WiFi клиентом.
+                              Избегайте «авто»-режима, в многоквартирных домах автоматический выбор роутера часто срабатывает некорректно и приводит к постоянным обрывам связи. Лучше зафиксировать канал вручную.
+                            </p>
+
+                            <h5>2.4G</h5>
+                            <a href="../assets/img/faq/2.4G-channels.jpg" target="_blank"><img src="../assets/img/faq/2.4G-channels.jpg" class="img-fluid" alt=""></a> 
+                            <p> 
+                              Выбор канала WiFi зависит от загруженности эфира. Большинство роутеров по умолчанию работают на частоте 2.4 ГГц, которая имеет всего 3 непересекающихся канала (только 1, 6 и 11). 
+                              Каналы 1, 6, и 11 будут иметь преимуществе перед алгоритмом автоматического назначение канала в базовых настройках роутера, т.к. будут подвержены меньшим количеством пересечений с соседними каналами. 
+                              Это свойство сопровождается меньшим значением коллизий и соответственно более высокой скоростью в местах с большим количеством  WiFi сетей. 
+                              Смените канал вай-фай установив приложение вроде Wi-Fi Analyzer на телефон, найдите наименее загруженный канал, и пропишите его в настройках роутера.
+                            </p>
+                            
+                            <h5>5G</h5>
+                            <a href="../assets/img/faq/Channel-Width-WiFi-5.jpg" target="_blank"><img src="../assets/img/faq/Channel-Width-WiFi-5.jpg" class="img-fluid" alt=""></a>
+                            <p>
+                              Динамический выбор частоты (DFS) - это схема распределения каналов, разработанная для Wi-Fi, чтобы предотвратить его вмешательство в работу таких беспроводных систем, как военные радары, спутниковая связь, метеорологические радары.
+                              При включенной функции DFS устройства будут контролировать частотный канал, который они используют для вещания. При обнаружении радиолокационных сигналов на используемом канале устройства автоматически освобождают этот канал и переключаются на альтернативный. Кроме того, канал, на котором были обнаружены радиолокационный сигналы, не будет использоваться в течение определённого периода времени.
+                              Если точка доступа уже работает на канале DFS и обнаружены радиолокационные сигналы, клиентское устройство столкнется с отключением от Wi-Fi сети, однако соединение может быть восстановлено через некоторое время. При этом вы можете заметить, что частотный канал вещания изменился.
+                            </p>
+                            <p>
+                              При работе на каналах 52, 56, 60, 64, 100, 104, 108, 112, 132, 136, 140 точки доступа 5ГГц должны сканировать радиолокационные сигналы в течение примерно 1 минуты, а при работе на каналах 116, 120, 124, 128 в соответствии с регламентом радиосвязи ITU-T, это должно занять около 10 минут. 
+                              Клиентское устройство не сможет обнаружить Wi-Fi в течение этого времени. Лучшие каналы: 36, 40, 44, 48 (первый поддиапазон). Они работают без ограничений и не конфликтуют с радарами.
+                            </p>
+
+                            <ul>
+                              <li>Рекомендации по настройке каналов на БелГИЭ: <a href="https://belgie.by/ru/kontrol_res_i_vchu/pirk_wi-fi/">https://belgie.by/en/kontrol_res_i_vchu/pirk_wi-fi/</a></li>
+                              <li><a href="https://www.dlink.ru/by/faq/112/606.html">Таблица рабочих каналов по частотам</a></li>
+                              <li><a href="https://en.wikipedia.org/wiki/List_of_WLAN_channels">List of WLAN channels</a></li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseWifiEncryption">
+                            <p>
+                              Наиболее распостранненный режим WPA2 Mixed (смешанный режим) применяется в настройках Wi-Fi роутеров для обеспечения одновременной работы как новых, так и старых беспроводных устройств.
+                              Роутер автоматически подстраивается под возможности подключаемого гаджета, избавляя от ситуации, когда старое устройство вообще не видит сеть или не может пройти аутентификацию.
+                            </p>
+
+                            <h5>Cнижение скорости при работе в режиме WPA2 + WPA3</h5>
+                            
+                            <p>При использовании смешанного типа шифрования WPA2 + WPA3 с некоторыми мобильными устройствами (старыми и не очень) может наблюдаться снижение скорости. Связано это с особенностью работы Wi-Fi-модуля, который установлен на клиентском устройстве.</p>
+                            <p>Смешанный режим шифрования WPA2 + WPA3 может вносить некоторые ограничения в работу беспроводной сети. Для максимальной совместимости используйте защиту сети WPA2. Режим WPA2 + WPA3 включайте только в том случае, когда есть уверенность, что все устройства домашней сети нормально работают в этом режиме.</p>
+                            <a href="https://support.keenetic.ru/ultra/kn-1811/ru/20356-what-can-cause-speed-degradation-in-mixed-mode--wpa2wpa3--.html">С чем может быть связано снижение скорости при работе в режиме "WPA2 + WPA3"</a>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseWifiChannelWidth">
+                            <p>
+                              20 МГц Базовый и самый стабильный вариант. Обеспечивает максимальную дальность сигнала и устойчивость к помехам. Максимальная стабильность: Меньше чувствительна к помехам от соседних роутеров, стен и приборов (микроволновок, Bluetooth).
+                              Увеличивает радиус уверенного приема сигнала и улучшает соотношение сигнал/шум. Гарантирует бесперебойную работу старых устройств, умного дома (IoT), камер видеонаблюдения и датчиков 
+                            </p>
+                            <h5>Особенности использования канала 40 МГц и 80 МГц</h5>
+                            <p>
+                              С расширением канала сигнал теряет в помехоустойчивости и дальности. Плюс чем больше ширина, тем меньше каналов для выбора доступно.
+                              <div class="table-responsive">
+                                <table class="table table-striped table-hover">
+                                  <thead>
+                                    <th>Ширина канала</th>
+                                    <th>Скорость</th>
+                                    <th>Дальность </th>
+                                    <th>Стандарты</th>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td>20 МГц</td>
+                                      <td>100 %</td>
+                                      <td>100 %</td>
+                                      <td>Wi-Fi 4-7</td>
+                                    </tr>
+                                    <tr>
+                                      <td>40 МГц</td>
+                                      <td>200 %</td>
+                                      <td>80-90 %</td>
+                                      <td>Wi-Fi 4-7</td>
+                                    </tr>
+                                    <tr>
+                                      <td>80 МГц</td>
+                                      <td>400 %</td>
+                                      <td>50-60 %</td>
+                                      <td>Wi-Fi 5-7</td>
+                                    </tr>
+                                    <tr>
+                                      <td>160 МГц</td>
+                                      <td>800 %</td>
+                                      <td>30-40 %</td>
+                                      <td>Wi-Fi 5-7</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                            </p>
+                            <p>Каналы 40 МГц в большей степени подвержены помехам и могут мешать работе других устройств, что вызовет проблемы с производительностью и надежностью, 
+                              особенно при наличии других сетей Wi-Fi и других устройств, работающих в диапазоне 2,4 ГГц. Каналы 40 МГц могут также создавать помехи для других устройств, 
+                              использующих этот диапазон (устройства Bluetooth, беспроводные телефоны, соседние сети Wi-Fi). В реальности при изменении ширины канала с 20 МГц на 40 МГц 
+                              (или использовании режима автоматического выбора ширины канала "Auto 20/40" в некоторых устройствах) можно получить даже снижение,
+                              а не увеличение пропускной способности. Снижение пропускной способности и нестабильность соединения может происходить несмотря на цифры канальной скорости 
+                              подключения, которая в 2 раза выше при использовании ширины канала 40 МГц. При использовании канала шириной 40 МГц и слабом уровне сигнала пропускная способность может
+                              cнижаться до 80% и не привести к желаемому увеличению пропускной способности. Иногда лучше использовать стабильную канальную скорость 35 Мбит/c, чем нестабильные 100 Мбит/с.</p>
+                            <p>Реальные преимущества использования канала шириной 40 МГц (в частности увеличение пропускной способности от 10 до 20 Мбит/с), как правило, можно получить только в условиях сильного сигнала и малого числа излучателей в частотном диапазоне. Использование ширины канала 40 МГц оправданно в частотном диапазоне 5 ГГц.</p>
+
+                            <h5>Особенности использование канала 160 МГц</h5>
+                            <p>В стандарте 802.11ac/ax может быть использована ширина канала 160 МГц. Чем шире полоса Wi-Fi, тем больше помех от соседних сетей оказывают влияние на работу вашей сети. В связи с этим, сеть Wi-Fi 5 ГГц, работающая с шириной канала 80 МГц, в некоторых случаях показывает более стабильное и быстрое подключение, чем при использовании ширины канала 160 МГц. Если на ширине канала 160 МГц наблюдается снижение скорости, рекомендуем установить в настройках беспроводной сети ширину канала 80 МГц, что поможет уменьшить количество помех, и это положительно отразится на стабильности и скорости Wi-Fi.</p>
+                            <p>Если устройств с поддержкой ширины 160 МГц у вас нет, лучше исключить её использование, и установить значение 20/40/80. Если же вам нужно использовать ширину 160 МГц, установите вручную номер канала 36, т.к. такая ширина подразумевает, что клиент занимает весь блок каналов 36-64 целиком.</p>
+                            
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseWifiRecomendations">
+                            <p>
+                              <h4>Минимизация воздействия других устройств, убираем все лишнее</h4>
+                              На распространение связи негативно влияет близкое расположение электронных устройств, проводов, металлических дверей, железобетонных перегородок, утеплителя на стенах, галогенных ламп, зеркал и других элементов. Бытовая техника вблизи маршрутизатора почти всегда снижает качество сигнала. Постарайтесь найти для роутера место подальше от микроволновой печи, холодильника и телевизора.
+                            </p>
+                            <p>Часто перебои с интернетом и мобильным соединением случаются в новогодние праздники, когда в доме появляется много гирлянд. Чтобы определить, в чем причина, испытайте качество сигнала до того, как включите электромагнитные устройства и после. Если разница имеется, значит достаточно переставить маршрутизатор в другое место.</p>
+                            <p>
+                              Возьмите телефон, откройте список Wi-Fi-сетей в любой обычной квартире и посчитайте, сколько их там. Десять? Двадцать? В типовом панельном доме легко набирается тридцать и больше. Почти все они работают на одном и том же диапазоне 2,4 ГГц, потому что он лучше пробивает стены и поддерживается всеми устройствами — от холодильника до радионяни.
+                              А теперь вспомним, что не пересекающихся каналов всего три. Делим тридцать сетей на три канала и получаем по десятку роутеров на каждый. И это только Wi-Fi. В том же диапазоне работают Bluetooth-наушники, микроволновка (да, именно так ), беспроводные мыши, умные лампочки, видеоняни, камеры — список можно продолжать долго.
+                              Wi-Fi — технология умная. Прежде чем что-то отправить, устройство «слушает» эфир, и если он занят кем-то еще, ждет своей очереди. Чем больше сетей вокруг — тем дольше ожидание, тем меньше реальная скорость и тем чаще случаются отвалы.
+                            </p>
+                            <p>
+                              <h4>Усиление сигнала в настройках роутера</h4>
+                              Иногда проблемы с сигналом появляются даже у продвинутых устройств, это можно устранить, своевременно обновив программное обеспечение (ПО). Регулярно проверяйте уведомления устройств, некоторые маршрутизаторы оповещают о появлении нового ПО. При покупке роутера не забудьте закрыть доступ посторонним и установить свой пароль. Также улучшить сигнал вай-фай можно, изменив настройки роутера.
+                            </p>
+                            <p>
+                              <h4>Направление антенн</h4> Для наилучшего приема и передачи сигнала рекомендуется расположить антенны вертикально, для распространения сигнала в горизонтальной плоскости. Направьте антенны вертикально или с небольшим отклонением от вертикали в сторону зоны желаемого приема. Именно вертикальное расположение антенн на роутере позволит передавать сигнал на большее расстояние по горизонтали с максимальной мощностью. При креплении роутера к стене, рекомендуем также располагать антенны вертикально, в данном случае неважно куда будут направлены антенны — вниз или вверх.
+                            </p>
+                            <ul>
+                              <li>
+                                <a href="https://help.keenetic.com/hc/ru/articles/213968789-%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BD%D1%82%D0%B5%D0%BD%D0%BD-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B5">Как правильно установить направление антенн</a>
+                              </li>
+                            </ul>
+                            <p>
+                              <h4>Изменение мощности передатчика</h4>
+                              Изменить мощность можно в настройках Wi-fi маршрутизатора. Не всегда значение 100% будет оптимальным.
+                              В стандартной квартире избыточная мощность может отражаться от бетонных стен и создавать «мертвые зоны». 
+                              Попробуйте снизить мощность передатчика в веб-интерфейсе роутера до 50–75%.
+                            </p>
+                            <p>
+                              <h4>Смена канала</h4>
+                              Если в зоне действия точки подключения имеются другие маршрутизаторы, что часто встречается в современных городских условиях, в настройках нужно сменить канал. В роутерах предусмотрено переключение на разные каналы, протестируйте каждый и выберите наименее загруженный. Смена канала на примере <a href="https://lan1.by/3295">Huawei HG8245</a>.
+                            </p>
+                            <p>
+                              <h4>Смена диапазона</h4>
+                              Маршрутизаторы работают на двух частотах: 2.4 GHz на 5 GHz. Есть модели, у которых предусмотрена только одна частота 2.4 GHz. Обычно к таким устройствам относятся системы видеонаблюдения. В этом случае вариант со сменой режима не пройдет. Если же у вас более современный маршрутизатор, можно переключиться на 5 GHz, сигнал станет более мощным и устойчивым.
+                            </p>
+                            <p>
+                              <h4>Смена режима беспроводной сети</h4>
+                              Режим работы роутера 802.11N. Этот способ подходит для устройств с несколькими встроенными антеннами. В настройках нужно зайти в «Режим беспроводной сети» и выбрать пункт N only.
+                            </p>
+                            <p>
+                              <h4>В некоторых случаях на точке доступа рекомендуется понизить мощность сигнала</h4> 
+                              Использование слишком большой излучаемой мощности сигнала Wi-Fi не всегда означает, что сеть будет работать стабильно и быстро. 
+                              Большая мощность сигнала может вызывать дополнительные помехи и ошибки в работе сети. Если радиоэфир, в котором работает ваша точка доступа, сильно загружен
+                              (при обзоре беспроводных сетей вы видите большое их количество и мощность их сигнала высокая), то может сказываться влияние внутриканальных и межканальных помех. 
+                              Наличие таких помех влияют на производительность сети, т.к. резко увеличивают уровень шума, что приводит к низкой стабильности связи из-за постоянной перепосылки пакетов. 
+                              В этом случае рекомендуем понизить мощность передатчика в точке доступа.
+                            </p>
+                            <p>
+                              Мощность передатчика точки доступа в роутере обычно выше в 2-3 раза, чем на клиентских мобильных устройствах (ноутбук/смартфон/планшет). 
+                              В зоне покрытия сети могут быть такие места, где клиент будет слышать точку доступа хорошо, а точка доступа клиента — плохо, или вообще не слышать (ситуация, когда сигнал на клиентском устройстве есть, а связи нет). 
+                              Как вариант, для получения более стабильной связи можно понизить мощность передатчика в точке доступа.
+                            </p>
+                            <blockquote>
+                              В некоторых случаях на точке доступа рекомендуется понизить мощность сигнала Wi-Fi до уровня 50 — 75%
+                            </blockquote>
+
+                            <h4>Убрать старые устройства из сети</h4>
+                            <p>
+                              В большинстве домашние маршрутизаторы «цепляются» за самое «не продвинутое или старое» устройство. 
+                              К примеру, если у Вас 2 ноутбука и один ноутбук 802.11g, а вот второй 802.11n, то в таких случаях именно первый ноутбук является «тормозом» для всей сети.
+                            </p>
+
+                            <p>Полезные ссылки:</p>
+                            <ul>
+                              <li>
+                                <a href="https://help.keenetic.com/hc/ru/articles/360012702420-%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA-%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D1%83-%D0%BF%D0%BE-Wi-Fi-%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BD%D0%B8%D0%B7%D0%BA%D0%B0%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C">Почему при подключении к роутеру по Wi-Fi наблюдается низкая скорость?</a>
+                              </li>
+                              <li>
+                                <a href="https://help.keenetic.com/hc/ru/articles/214471625-%D0%A0%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C-%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D0%B0%D1%8F-%D0%B2-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8-Wi-Fi">Реальная скорость соединения, используемая в технологии Wi-Fi</a>
+                              </li>
+                              <li>
+                                <a href="https://help.keenetic.com/hc/ru/articles/4402854785170-%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%BD%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BA-%D1%81%D0%B5%D1%82%D0%B8-Wi-Fi-%D0%BE%D0%B4%D0%BD%D0%BE-%D0%B8%D0%B7-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B9-%D1%81%D0%B5%D1%82%D0%B8">Почему не подключается к сети Wi-Fi одно из устройств домашней сети?</a>
+                              </li>
+                              <li>
+                                <a href="https://help.keenetic.com/hc/ru/articles/213968749-%D0%A1%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D1%8B-%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%BE%D0%B9-%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B5%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-Wi-Fi">Способы увеличения скорости соединения, пропускной способности и стабильности беспроводной сети Wi-Fi</a>
+                              </li>
+                              <li>
+                                <a href="https://club.dns-shop.ru/blog/t-280-marshrutizatoryi/172464-wi-fi-otvalivaetsya-sam-po-sebe-skoree-vsego-delo-v-kanalah/">Wi-Fi отваливается сам по себе в многоквартирном доме</a>
+                              </li>
+                              <li>
+                                <a href="https://club.dns-shop.ru/blog/t-280-marshrutizatoryi/28933-skorost-wi-fi-chto-na-nee-vliyaet-i-kak-uvelichit-bez-dop-obor/">Скорость Wi-Fi — что на нее влияет и как увеличить без доп. оборудования?</a>
+                              </li>
+                              <li>
+                                <a href="https://habr.com/ru/articles/149447/">Wi-Fi: неочевидные нюансы (на примере домашней сети)</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseWifiRecomendations5G">
+                            <h5>Выбор предпочтительного типа сети wifi (n/ac/ax)</h5>
+                            <p>Важно! Скорость беспроводного соединения зависит от стандарта подключаемых устройств, от числа используемых ими пространственных потоков (MIMO) и ширины канала. 
+                              Указанные выше скорости являются канальными (скорость подключения на физическом уровне). На практике, реальная скорость передачи данных составит примерно 50-60% 
+                              от канальной. Чем выше класс Wi-Fi, тем больше возможностей у беспроводной точки доступа, тем больших скоростей можно достичь. 
+                              Достижение максимальных скоростей соединения можно получить только с соответствующим по характеристикам клиентом. 
+                              Устройства предыдущих поколений или с поддержкой меньшего количества пространственных потоков будут соединяться на меньшей скорости.</p>
+                            <p>
+                              Чем шире полоса Wi-Fi, тем больше помех от соседних сетей оказывают влияние на работу вашей сети. В связи с этим, сеть Wi-Fi 5 ГГц, работающая с шириной канала
+                              80 МГц, в некоторых случаях показывает более стабильное и быстрое подключение, чем при использовании ширины канала 160 МГц. 
+                              Если на ширине канала 160 МГц наблюдается снижение скорости, рекомендуем установить в настройках беспроводной сети ширину канала 80 МГц, 
+                              что поможет уменьшить количество помех, и это положительно отразится на стабильности и скорости Wi-Fi.
+                            </p>
+
+                            <p>Несколько слов нужно упомянуть об особенностях использования частотного диапазона 5 ГГц. Дальность распространения сигнала (площадь покрытия) в частотном диапазоне 5 ГГц меньше, чем при использовании частотного диапазона 2,4 ГГц.</p>
+                            <p>Если вы планируете перевести существующую в диапазоне 2,4 ГГц беспроводную сеть на частоту 5 ГГц без потерь в покрытии, потребуется большее число точек доступа (оборудование 802.11ac обычно размещают плотнее, чем при использовании устройств более старых стандартов).</p>
+                            <p>В частотном диапазоне 5 ГГц происходит более сильное затухание сигнала электромагнитной волны в различных препятствиях. Поэтому снижение площади покрытия особенно заметно при работе в городских условиях и помещениях. Например, дверь из цельной древесины снижает уровень сигнала примерно на 6 дБ в диапазоне 2,4 ГГц и на 10 дБ в диапазоне 5 ГГц.</p>
+                            
+                            <p><a href="https://help.keenetic.com/hc/ru/articles/213968709">Что влияет на работу беспроводных сетей Wi-Fi? Что может являться источником помех и каковы их возможные причины?</a></p>        
+                          </div>
+                        </span>
+
+                        <span class="d-block">
                           <div class="collapse" id="collapseWifiSignalTable">
                             <div class="table-responsive">
                               <table class="table table-striped">
@@ -1885,7 +1947,7 @@
                       </div>
                       <div class="card-body">
 
-                        <strong class="title text-secondary-emphasis">Решение проблем с подключением на устройствах</strong>
+                        <p class="title text-secondary-emphasis">Решение проблем с подключением на устройствах</p>
                         <span class="d-block">
                           <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseRecreateWLAN" role="button" aria-expanded="false" aria-controls="collapseRecreateWLAN">
                             <i class="bi bi-chevron-down"></i> Забыть сеть Wi-fi
@@ -2018,252 +2080,8 @@
                             </p>
                           </div>
                         </span>
-
-                        <strong class="title text-secondary-emphasis">Рекомендации по настройке Wi-Fi</strong>
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelsTips" role="button" aria-expanded="false" aria-controls="collapseWifiChannelsTips">
-                            <i class="bi bi-chevron-down"></i> Настройка канала Wi-Fi
-                          </a>
-                          <div class="collapse" id="collapseWifiChannelsTips">
-                            <p>
-                              Канал WiFi это параметр, который определяет на какой радиочастоте будет совершаться обмен данными между роутером(или точкой доступа) и WiFi клиентом.
-                              Избегайте «авто»-режима, в многоквартирных домах автоматический выбор роутера часто срабатывает некорректно и приводит к постоянным обрывам связи. Лучше зафиксировать канал вручную.
-                            </p>
-
-                            <h5>2.4G</h5>
-                            <a href="../assets/img/faq/2.4G-channels.jpg" target="_blank"><img src="../assets/img/faq/2.4G-channels.jpg" class="img-fluid" alt=""></a> 
-                            <p> 
-                              Выбор канала WiFi зависит от загруженности эфира. Большинство роутеров по умолчанию работают на частоте 2.4 ГГц, которая имеет всего 3 непересекающихся канала (только 1, 6 и 11). 
-                              Каналы 1, 6, и 11 будут иметь преимуществе перед алгоритмом автоматического назначение канала в базовых настройках роутера, т.к. будут подвержены меньшим количеством пересечений с соседними каналами. 
-                              Это свойство сопровождается меньшим значением коллизий и соответственно более высокой скоростью в местах с большим количеством  WiFi сетей. 
-                              Смените канал вай-фай установив приложение вроде Wi-Fi Analyzer на телефон, найдите наименее загруженный канал, и пропишите его в настройках роутера.
-                            </p>
-                            
-                            <h5>5G</h5>
-                            <a href="../assets/img/faq/Channel-Width-WiFi-5.jpg" target="_blank"><img src="../assets/img/faq/Channel-Width-WiFi-5.jpg" class="img-fluid" alt=""></a>
-                            <p>
-                              Динамический выбор частоты (DFS) - это схема распределения каналов, разработанная для Wi-Fi, чтобы предотвратить его вмешательство в работу таких беспроводных систем, как военные радары, спутниковая связь, метеорологические радары.
-                              При включенной функции DFS устройства будут контролировать частотный канал, который они используют для вещания. При обнаружении радиолокационных сигналов на используемом канале устройства автоматически освобождают этот канал и переключаются на альтернативный. Кроме того, канал, на котором были обнаружены радиолокационный сигналы, не будет использоваться в течение определённого периода времени.
-                              Если точка доступа уже работает на канале DFS и обнаружены радиолокационные сигналы, клиентское устройство столкнется с отключением от Wi-Fi сети, однако соединение может быть восстановлено через некоторое время. При этом вы можете заметить, что частотный канал вещания изменился.
-                            </p>
-                            <p>
-                              При работе на каналах 52, 56, 60, 64, 100, 104, 108, 112, 132, 136, 140 точки доступа 5ГГц должны сканировать радиолокационные сигналы в течение примерно 1 минуты, а при работе на каналах 116, 120, 124, 128 в соответствии с регламентом радиосвязи ITU-T, это должно занять около 10 минут. 
-                              Клиентское устройство не сможет обнаружить Wi-Fi в течение этого времени. Лучшие каналы: 36, 40, 44, 48 (первый поддиапазон). Они работают без ограничений и не конфликтуют с радарами.
-                            </p>
-
-                            <ul>
-                              <li>Рекомендации по настройке каналов на БелГИЭ: <a href="https://belgie.by/ru/kontrol_res_i_vchu/pirk_wi-fi/">https://belgie.by/en/kontrol_res_i_vchu/pirk_wi-fi/</a></li>
-                              <li><a href="https://www.dlink.ru/by/faq/112/606.html">Таблица рабочих каналов по частотам</a></li>
-                              <li><a href="https://en.wikipedia.org/wiki/List_of_WLAN_channels">List of WLAN channels</a></li>
-                            </ul>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiEncryption" role="button" aria-expanded="false" aria-controls="collapseWifiEncryption">
-                            <i class="bi bi-chevron-down"></i> Настройка шифрования WPA2 - WPA3
-                          </a>
-                          <div class="collapse" id="collapseWifiEncryption">
-                            <p>
-                              Наиболее распостранненный режим WPA2 Mixed (смешанный режим) применяется в настройках Wi-Fi роутеров для обеспечения одновременной работы как новых, так и старых беспроводных устройств.
-                              Роутер автоматически подстраивается под возможности подключаемого гаджета, избавляя от ситуации, когда старое устройство вообще не видит сеть или не может пройти аутентификацию.
-                            </p>
-
-                            <h5>Cнижение скорости при работе в режиме WPA2 + WPA3</h5>
-                            
-                            <p>При использовании смешанного типа шифрования WPA2 + WPA3 с некоторыми мобильными устройствами (старыми и не очень) может наблюдаться снижение скорости. Связано это с особенностью работы Wi-Fi-модуля, который установлен на клиентском устройстве.</p>
-                            <p>Смешанный режим шифрования WPA2 + WPA3 может вносить некоторые ограничения в работу беспроводной сети. Для максимальной совместимости используйте защиту сети WPA2. Режим WPA2 + WPA3 включайте только в том случае, когда есть уверенность, что все устройства домашней сети нормально работают в этом режиме.</p>
-                            <a href="https://support.keenetic.ru/ultra/kn-1811/ru/20356-what-can-cause-speed-degradation-in-mixed-mode--wpa2wpa3--.html">С чем может быть связано снижение скорости при работе в режиме "WPA2 + WPA3"</a>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiChannelWidth" role="button" aria-expanded="false" aria-controls="collapseWifiChannelWidth">
-                            <i class="bi bi-chevron-down"></i> Настройка ширины канала
-                          </a>
-                          <div class="collapse" id="collapseWifiChannelWidth">
-                            <p>
-                              20 МГц Базовый и самый стабильный вариант. Обеспечивает максимальную дальность сигнала и устойчивость к помехам. Максимальная стабильность: Меньше чувствительна к помехам от соседних роутеров, стен и приборов (микроволновок, Bluetooth).
-                              Увеличивает радиус уверенного приема сигнала и улучшает соотношение сигнал/шум. Гарантирует бесперебойную работу старых устройств, умного дома (IoT), камер видеонаблюдения и датчиков 
-                            </p>
-                            <h5>Особенности использования канала 40 МГц и 80 МГц</h5>
-                            <p>
-                              С расширением канала сигнал теряет в помехоустойчивости и дальности. Плюс чем больше ширина, тем меньше каналов для выбора доступно.
-                              <div class="table-responsive">
-                                <table class="table table-striped table-hover">
-                                  <thead>
-                                    <th>Ширина канала</th>
-                                    <th>Скорость</th>
-                                    <th>Дальность </th>
-                                    <th>Стандарты</th>
-                                  </thead>
-                                  <tbody>
-                                    <tr>
-                                      <td>20 МГц</td>
-                                      <td>100 %</td>
-                                      <td>100 %</td>
-                                      <td>Wi-Fi 4-7</td>
-                                    </tr>
-                                    <tr>
-                                      <td>40 МГц</td>
-                                      <td>200 %</td>
-                                      <td>80-90 %</td>
-                                      <td>Wi-Fi 4-7</td>
-                                    </tr>
-                                    <tr>
-                                      <td>80 МГц</td>
-                                      <td>400 %</td>
-                                      <td>50-60 %</td>
-                                      <td>Wi-Fi 5-7</td>
-                                    </tr>
-                                    <tr>
-                                      <td>160 МГц</td>
-                                      <td>800 %</td>
-                                      <td>30-40 %</td>
-                                      <td>Wi-Fi 5-7</td>
-                                    </tr>
-                                  </tbody>
-                                </table>
-                              </div>
-                            </p>
-                            <p>Каналы 40 МГц в большей степени подвержены помехам и могут мешать работе других устройств, что вызовет проблемы с производительностью и надежностью, 
-                              особенно при наличии других сетей Wi-Fi и других устройств, работающих в диапазоне 2,4 ГГц. Каналы 40 МГц могут также создавать помехи для других устройств, 
-                              использующих этот диапазон (устройства Bluetooth, беспроводные телефоны, соседние сети Wi-Fi). В реальности при изменении ширины канала с 20 МГц на 40 МГц 
-                              (или использовании режима автоматического выбора ширины канала "Auto 20/40" в некоторых устройствах) можно получить даже снижение,
-                              а не увеличение пропускной способности. Снижение пропускной способности и нестабильность соединения может происходить несмотря на цифры канальной скорости 
-                              подключения, которая в 2 раза выше при использовании ширины канала 40 МГц. При использовании канала шириной 40 МГц и слабом уровне сигнала пропускная способность может
-                              cнижаться до 80% и не привести к желаемому увеличению пропускной способности. Иногда лучше использовать стабильную канальную скорость 35 Мбит/c, чем нестабильные 100 Мбит/с.</p>
-                            <p>Реальные преимущества использования канала шириной 40 МГц (в частности увеличение пропускной способности от 10 до 20 Мбит/с), как правило, можно получить только в условиях сильного сигнала и малого числа излучателей в частотном диапазоне. Использование ширины канала 40 МГц оправданно в частотном диапазоне 5 ГГц.</p>
-
-                            <h5>Особенности использование канала 160 МГц</h5>
-                            <p>В стандарте 802.11ac/ax может быть использована ширина канала 160 МГц. Чем шире полоса Wi-Fi, тем больше помех от соседних сетей оказывают влияние на работу вашей сети. В связи с этим, сеть Wi-Fi 5 ГГц, работающая с шириной канала 80 МГц, в некоторых случаях показывает более стабильное и быстрое подключение, чем при использовании ширины канала 160 МГц. Если на ширине канала 160 МГц наблюдается снижение скорости, рекомендуем установить в настройках беспроводной сети ширину канала 80 МГц, что поможет уменьшить количество помех, и это положительно отразится на стабильности и скорости Wi-Fi.</p>
-                            <p>Если устройств с поддержкой ширины 160 МГц у вас нет, лучше исключить её использование, и установить значение 20/40/80. Если же вам нужно использовать ширину 160 МГц, установите вручную номер канала 36, т.к. такая ширина подразумевает, что клиент занимает весь блок каналов 36-64 целиком.</p>
-                            
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations">
-                            <i class="bi bi-chevron-down"></i> Общие рекомендации по улучшению сигнала
-                          </a>
-                          <div class="collapse" id="collapseWifiRecomendations">
-                            <p>
-                              <h4>Минимизация воздействия других устройств, убираем все лишнее</h4>
-                              На распространение связи негативно влияет близкое расположение электронных устройств, проводов, металлических дверей, железобетонных перегородок, утеплителя на стенах, галогенных ламп, зеркал и других элементов. Бытовая техника вблизи маршрутизатора почти всегда снижает качество сигнала. Постарайтесь найти для роутера место подальше от микроволновой печи, холодильника и телевизора.
-                            </p>
-                            <p>Часто перебои с интернетом и мобильным соединением случаются в новогодние праздники, когда в доме появляется много гирлянд. Чтобы определить, в чем причина, испытайте качество сигнала до того, как включите электромагнитные устройства и после. Если разница имеется, значит достаточно переставить маршрутизатор в другое место.</p>
-                            <p>
-                              Возьмите телефон, откройте список Wi-Fi-сетей в любой обычной квартире и посчитайте, сколько их там. Десять? Двадцать? В типовом панельном доме легко набирается тридцать и больше. Почти все они работают на одном и том же диапазоне 2,4 ГГц, потому что он лучше пробивает стены и поддерживается всеми устройствами — от холодильника до радионяни.
-                              А теперь вспомним, что не пересекающихся каналов всего три. Делим тридцать сетей на три канала и получаем по десятку роутеров на каждый. И это только Wi-Fi. В том же диапазоне работают Bluetooth-наушники, микроволновка (да, именно так ), беспроводные мыши, умные лампочки, видеоняни, камеры — список можно продолжать долго.
-                              Wi-Fi — технология умная. Прежде чем что-то отправить, устройство «слушает» эфир, и если он занят кем-то еще, ждет своей очереди. Чем больше сетей вокруг — тем дольше ожидание, тем меньше реальная скорость и тем чаще случаются отвалы.
-                            </p>
-                            <p>
-                              <h4>Усиление сигнала в настройках роутера</h4>
-                              Иногда проблемы с сигналом появляются даже у продвинутых устройств, это можно устранить, своевременно обновив программное обеспечение (ПО). Регулярно проверяйте уведомления устройств, некоторые маршрутизаторы оповещают о появлении нового ПО. При покупке роутера не забудьте закрыть доступ посторонним и установить свой пароль. Также улучшить сигнал вай-фай можно, изменив настройки роутера.
-                            </p>
-                            <p>
-                              <h4>Направление антенн</h4> Для наилучшего приема и передачи сигнала рекомендуется расположить антенны вертикально, для распространения сигнала в горизонтальной плоскости. Направьте антенны вертикально или с небольшим отклонением от вертикали в сторону зоны желаемого приема. Именно вертикальное расположение антенн на роутере позволит передавать сигнал на большее расстояние по горизонтали с максимальной мощностью. При креплении роутера к стене, рекомендуем также располагать антенны вертикально, в данном случае неважно куда будут направлены антенны — вниз или вверх.
-                            </p>
-                            <ul>
-                              <li>
-                                <a href="https://help.keenetic.com/hc/ru/articles/213968789-%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B0%D0%BD%D1%82%D0%B5%D0%BD%D0%BD-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B5">Как правильно установить направление антенн</a>
-                              </li>
-                            </ul>
-                            <p>
-                              <h4>Изменение мощности передатчика</h4>
-                              Изменить мощность можно в настройках Wi-fi маршрутизатора. Не всегда значение 100% будет оптимальным.
-                              В стандартной квартире избыточная мощность может отражаться от бетонных стен и создавать «мертвые зоны». 
-                              Попробуйте снизить мощность передатчика в веб-интерфейсе роутера до 50–75%.
-                            </p>
-                            <p>
-                              <h4>Смена канала</h4>
-                              Если в зоне действия точки подключения имеются другие маршрутизаторы, что часто встречается в современных городских условиях, в настройках нужно сменить канал. В роутерах предусмотрено переключение на разные каналы, протестируйте каждый и выберите наименее загруженный. Смена канала на примере <a href="https://lan1.by/3295">Huawei HG8245</a>.
-                            </p>
-                            <p>
-                              <h4>Смена диапазона</h4>
-                              Маршрутизаторы работают на двух частотах: 2.4 GHz на 5 GHz. Есть модели, у которых предусмотрена только одна частота 2.4 GHz. Обычно к таким устройствам относятся системы видеонаблюдения. В этом случае вариант со сменой режима не пройдет. Если же у вас более современный маршрутизатор, можно переключиться на 5 GHz, сигнал станет более мощным и устойчивым.
-                            </p>
-                            <p>
-                              <h4>Смена режима беспроводной сети</h4>
-                              Режим работы роутера 802.11N. Этот способ подходит для устройств с несколькими встроенными антеннами. В настройках нужно зайти в «Режим беспроводной сети» и выбрать пункт N only.
-                            </p>
-                            <p>
-                              <h4>В некоторых случаях на точке доступа рекомендуется понизить мощность сигнала</h4> 
-                              Использование слишком большой излучаемой мощности сигнала Wi-Fi не всегда означает, что сеть будет работать стабильно и быстро. 
-                              Большая мощность сигнала может вызывать дополнительные помехи и ошибки в работе сети. Если радиоэфир, в котором работает ваша точка доступа, сильно загружен
-                              (при обзоре беспроводных сетей вы видите большое их количество и мощность их сигнала высокая), то может сказываться влияние внутриканальных и межканальных помех. 
-                              Наличие таких помех влияют на производительность сети, т.к. резко увеличивают уровень шума, что приводит к низкой стабильности связи из-за постоянной перепосылки пакетов. 
-                              В этом случае рекомендуем понизить мощность передатчика в точке доступа.
-                            </p>
-                            <p>
-                              Мощность передатчика точки доступа в роутере обычно выше в 2-3 раза, чем на клиентских мобильных устройствах (ноутбук/смартфон/планшет). 
-                              В зоне покрытия сети могут быть такие места, где клиент будет слышать точку доступа хорошо, а точка доступа клиента — плохо, или вообще не слышать (ситуация, когда сигнал на клиентском устройстве есть, а связи нет). 
-                              Как вариант, для получения более стабильной связи можно понизить мощность передатчика в точке доступа.
-                            </p>
-                            <blockquote>
-                              В некоторых случаях на точке доступа рекомендуется понизить мощность сигнала Wi-Fi до уровня 50 — 75%
-                            </blockquote>
-
-                            <h4>Убрать старые устройства из сети</h4>
-                            <p>
-                              В большинстве домашние маршрутизаторы «цепляются» за самое «не продвинутое или старое» устройство. 
-                              К примеру, если у Вас 2 ноутбука и один ноутбук 802.11g, а вот второй 802.11n, то в таких случаях именно первый ноутбук является «тормозом» для всей сети.
-                            </p>
-
-                            <p>Полезные ссылки:</p>
-                            <ul>
-                              <li>
-                                <a href="https://help.keenetic.com/hc/ru/articles/360012702420-%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA-%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D1%83-%D0%BF%D0%BE-Wi-Fi-%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BD%D0%B8%D0%B7%D0%BA%D0%B0%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C">Почему при подключении к роутеру по Wi-Fi наблюдается низкая скорость?</a>
-                              </li>
-                              <li>
-                                <a href="https://help.keenetic.com/hc/ru/articles/214471625-%D0%A0%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C-%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D0%B0%D1%8F-%D0%B2-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8-Wi-Fi">Реальная скорость соединения, используемая в технологии Wi-Fi</a>
-                              </li>
-                              <li>
-                                <a href="https://help.keenetic.com/hc/ru/articles/4402854785170-%D0%9F%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D0%BD%D0%B5-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BA-%D1%81%D0%B5%D1%82%D0%B8-Wi-Fi-%D0%BE%D0%B4%D0%BD%D0%BE-%D0%B8%D0%B7-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B9-%D1%81%D0%B5%D1%82%D0%B8">Почему не подключается к сети Wi-Fi одно из устройств домашней сети?</a>
-                              </li>
-                              <li>
-                                <a href="https://help.keenetic.com/hc/ru/articles/213968749-%D0%A1%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D1%8B-%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%BE%D0%B9-%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B1%D0%B5%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-Wi-Fi">Способы увеличения скорости соединения, пропускной способности и стабильности беспроводной сети Wi-Fi</a>
-                              </li>
-                              <li>
-                                <a href="https://club.dns-shop.ru/blog/t-280-marshrutizatoryi/172464-wi-fi-otvalivaetsya-sam-po-sebe-skoree-vsego-delo-v-kanalah/">Wi-Fi отваливается сам по себе в многоквартирном доме</a>
-                              </li>
-                              <li>
-                                <a href="https://club.dns-shop.ru/blog/t-280-marshrutizatoryi/28933-skorost-wi-fi-chto-na-nee-vliyaet-i-kak-uvelichit-bez-dop-obor/">Скорость Wi-Fi — что на нее влияет и как увеличить без доп. оборудования?</a>
-                              </li>
-                              <li>
-                                <a href="https://habr.com/ru/articles/149447/">Wi-Fi: неочевидные нюансы (на примере домашней сети)</a>
-                              </li>
-                            </ul>
-                          </div>
-                        </span>
-
-                        <span class="d-block">
-                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseWifiRecomendations5G" role="button" aria-expanded="false" aria-controls="collapseWifiRecomendations5G">
-                            <i class="bi bi-chevron-down"></i> Рекомендации для сетей 5G
-                          </a>
-                          <div class="collapse" id="collapseWifiRecomendations5G">
-                            <h5>Выбор предпочтительного типа сети wifi (n/ac/ax)</h5>
-                            <p>Важно! Скорость беспроводного соединения зависит от стандарта подключаемых устройств, от числа используемых ими пространственных потоков (MIMO) и ширины канала. 
-                              Указанные выше скорости являются канальными (скорость подключения на физическом уровне). На практике, реальная скорость передачи данных составит примерно 50-60% 
-                              от канальной. Чем выше класс Wi-Fi, тем больше возможностей у беспроводной точки доступа, тем больших скоростей можно достичь. 
-                              Достижение максимальных скоростей соединения можно получить только с соответствующим по характеристикам клиентом. 
-                              Устройства предыдущих поколений или с поддержкой меньшего количества пространственных потоков будут соединяться на меньшей скорости.</p>
-                            <p>
-                              Чем шире полоса Wi-Fi, тем больше помех от соседних сетей оказывают влияние на работу вашей сети. В связи с этим, сеть Wi-Fi 5 ГГц, работающая с шириной канала
-                              80 МГц, в некоторых случаях показывает более стабильное и быстрое подключение, чем при использовании ширины канала 160 МГц. 
-                              Если на ширине канала 160 МГц наблюдается снижение скорости, рекомендуем установить в настройках беспроводной сети ширину канала 80 МГц, 
-                              что поможет уменьшить количество помех, и это положительно отразится на стабильности и скорости Wi-Fi.
-                            </p>
-
-                            <p>Несколько слов нужно упомянуть об особенностях использования частотного диапазона 5 ГГц. Дальность распространения сигнала (площадь покрытия) в частотном диапазоне 5 ГГц меньше, чем при использовании частотного диапазона 2,4 ГГц.</p>
-                            <p>Если вы планируете перевести существующую в диапазоне 2,4 ГГц беспроводную сеть на частоту 5 ГГц без потерь в покрытии, потребуется большее число точек доступа (оборудование 802.11ac обычно размещают плотнее, чем при использовании устройств более старых стандартов).</p>
-                            <p>В частотном диапазоне 5 ГГц происходит более сильное затухание сигнала электромагнитной волны в различных препятствиях. Поэтому снижение площади покрытия особенно заметно при работе в городских условиях и помещениях. Например, дверь из цельной древесины снижает уровень сигнала примерно на 6 дБ в диапазоне 2,4 ГГц и на 10 дБ в диапазоне 5 ГГц.</p>
-                            
-                            <p><a href="https://help.keenetic.com/hc/ru/articles/213968709">Что влияет на работу беспроводных сетей Wi-Fi? Что может являться источником помех и каковы их возможные причины?</a></p>        
-                          </div>
-                        </span>
                         
-                        <strong class="title text-secondary-emphasis">Общедоступные точки Wi-fi</strong>
+                        <p class="title text-secondary-emphasis">Общедоступные точки Wi-fi</p>
                         <span class="d-block">
                           <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseByflyWifi" role="button" aria-expanded="false" aria-controls="collapseByflyWifi">
                             <i class="bi bi-chevron-down"></i> Общедоступный Wi-fi (ciscowifi.beltelecom.by) 
@@ -2347,6 +2165,588 @@
                       </div>
                     </div>
                     <!--end card-->
+                  </div>
+
+                  <div class="col-sm-7 mb-3 mb-sm-3">
+                    <div class="card">
+                      <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
+                        <h3 class="fs-4 card-title"><i class="bi bi-hdd-network"></i> Сети передачи данных</h3></i>
+                      </div>
+                      <div class="card-body">
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <div class="col-6">
+                              <p class="title text-secondary-emphasis">GPON</p>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONscheme" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Схема GPON
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONITUT" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Стандарт ITU-T
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONclasses" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Классы GPON 
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONstream" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Потоки (upstream/downstream)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseGPONincapsulation" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Инкапсуляция GPON
+                                </a>
+                              </span>
+                            </div>
+                            <div class="col-6">
+                              <p class="title text-secondary-emphasis">DSL</p>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDSLparams" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> Вторичные параметры DSL линии
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDSLAM" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> DSLAM
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDSLATM" role="button" aria-expanded="false">
+                                  <i class="bi bi-chevron-down"></i> ATM (VPI / VCI)
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="container">
+                          <div class="row align-items-start">
+                            <!-- <div class="col-4">
+                              <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt="">
+                            </div> -->
+                            <div class="col-8">
+                              <p class="title text-secondary-emphasis">Кабели и коннекторы</p>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ45" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ45">
+                                  <i class="bi bi-chevron-down"></i> RJ45 (сетевой кабель)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsRJ12" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsRJ12">
+                                  <i class="bi bi-chevron-down"></i> RJ11 и RJ12 (телефонный кабель)
+                                </a>
+                              </span>
+                              <span class="d-block">
+                                <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseCableConnectorsPON" role="button" aria-expanded="false" aria-controls="collapseCableConnectorsPON">
+                                  <i class="bi bi-chevron-down"></i> SC/APC - SC/UPC (Оптоволоконный кабель)
+                                </a>
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        <span class="d-block">
+                          <div class="collapse" id="collapseGPONITUT">
+                            <table class="table table-striped-columns table-hover">
+                              <thead>
+                                <tr>
+                                  <th>Технология</th>
+                                  <th>GPON</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>Стандарт</td>
+                                  <td>
+                                    <a href="https://www.ietf.org/lib/dt/documents/LIAISON/file1019.pdf">ITU-T G.984</a>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>Тип передаваемых кадров</td>
+                                  <td>GTC</td>
+                                </tr>
+                                <tr>
+                                  <td>Линейная скорость</td>
+                                  <td>2.5 Гбит/с downlink - 1.25 Гбит/с uplink</td>
+                                </tr>
+                                <tr>
+                                  <td>Скорость передачи “полезной нагрузки”</td>
+                                  <td>2.5 Гбит/с downlink - 1.25 Гбит/с uplink</td>
+                                </tr>
+                                <tr>
+                                  <td>Количество ONT на 1 порт PON</td>
+                                  <td>128</td>
+                                </tr>
+                                <tr>
+                                  <td>Распределение полосы и QoS</td>
+                                  <td>DBA</td>
+                                </tr>
+                                <tr>
+                                  <td>Управление и обслуживание</td>
+                                  <td>OMCI, OAM, PLOAM (Physical Layer OAM)</td>
+                                </tr>
+                                <tr>
+                                  <td>Длины волн</td>
+                                  <td>волны из диапазона 1480 ~ 1500 нм</td>
+                                </tr>
+                              </tbody>
+                            </table>
+
+                            Все используемые в сетях PON сигналы передаются на определённых длинах волн:  
+                            <ul>
+                              <li>Нисходящий сигнал (downstream) – 1490 нм.</li>
+                              <li>Восходящий сигнал (upstream) – 1310 нм.</li>
+                              <li>Сигнал CATV – 1550 нм.</li>
+                            </ul>
+
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseGPONclasses">
+                            <p>Сравнение классов GPON Class B+ vs. Class C+ vs. Class C++</p>
+                            <table class="table table-striped-columns table-hover">
+                              <thead>
+                                <tr>
+                                  <th>Feature</th>
+                                  <th>Class B+ (ZTE)</th>
+                                  <th>Class C+ (ZTE)</th>
+                                  <th>Class C++ (ZTE)</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>Max Launch Power</td>
+                                  <td>+5 dBm</td>
+                                  <td>+7 dBm</td>
+                                  <td>+10 dBm</td>
+                                </tr>
+                                <tr>
+                                  <td>Receiver Sensitivity</td>
+                                  <td>-28 dBm</td>
+                                  <td>-32 dBm</td>
+                                  <td>-35 dBm</td>
+                                </tr>
+                                <tr>
+                                  <td>Optical Link Budget</td>
+                                  <td>28.5 dB</td>
+                                  <td>32 dB</td>
+                                  <td>35 dB</td>
+                                </tr>
+                                <tr>
+                                  <td>Max Split Ratio</td>
+                                  <td>1:64</td>
+                                  <td>1:128</td>
+                                  <td>1:128 (Long Reach)</td>
+                                </tr>
+                                <tr>
+                                  <td>Typical Distance</td>
+                                  <td>20 km</td>
+                                  <td>30 km</td>
+                                  <td>40 km+</td>
+                                </tr>
+                                <tr>
+                                  <td>Cost Profile</td>
+                                  <td>Economical</td>
+                                  <td>Mid-Range</td>
+                                  <td>Premium</td>
+                                </tr>
+                                <tr>
+                                  <td>Primary Use Case</td>
+                                  <td>Urban/Suburban FTTH</td>
+                                  <td>Rural / High-Density</td>
+                                  <td>Long-haul / Deep Rural</td>
+                                </tr>
+                              </tbody>
+                            </table>
+
+                            <p>
+                              Выбор правильного класса трансивера — это стратегическое решение, которое влияет как на капитальные затраты, так и на охват сети. 
+                              В то время как B+ является стандартом, C+ и C++ предлагают более высокие бюджеты для больших расстояний или более высоких коэффициентов разделения.
+                            </p>
+                            <a href="https://www.telecomate.com/zte-gpon-olt-b-optical-transceiver-full-technical-guide/" target="_blank">zte-gpon-olt-b-optical-transceiver-full-technical-guide</a>
+
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseGPONstream">
+                            <ul class="list-unstyled">
+                              <li>Upstream - Направление передачи данных от абонента (ONU/ONT) к OLT.</li>
+                              <li>Downstream - Направление передачи данных от OLT к абонентам (ONU/ONT).</li>
+                            </ul>
+
+                            <ul class="triangle">
+                              <li>TX Transmit(передача) на ONU: передатчик ONU (TX) отправляет данные на OLT, используя длину волны 1310 нм. (Upstream)</li>
+                              <li>RX Receive(прием) на ONU: приемник ONU (RX) получает данные от OLT, используя длину волны 1490 нм. (Downstream)</li>
+                            </ul>
+                            <p>Прямой поток Прямой поток на уровне оптических сигналов, является широковещательным. Каждый абонентский узел ONT, читая адресные поля, выделяет из этого общего потока предназначенную только ему часть информации. Фактически, это распределенный демультиплексор.</p>
+                            <p>Обратный поток Все абонентские узлы ONT ведут передачу в обратном потоке на одной и той же длине волны, используя концепцию множественного доступа с временным разделением TDMA (Time Division Multiple Access). Для того, чтобы исключить возможность пересечения сигналов от разных ONT, для каждого из них устанавливается свое индивидуальное расписание по передаче данных c учетом поправки на задержку, связанную с удалением данного ONT от OLT. Эту задачу решает протокол TDMA MAC.</p>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseGPONincapsulation">
+                            GPON использует два уровня инкапсуляции:
+                            <ul>
+                              <li>Кадры TDM и Ethernet инкапсулируются в кадры GTC Encapsulation Method (GEM), имеющие формат, подобный GFP (основанный на общей процедуре обработки кадров ITU G.7401). Основное назначение кадра GEM — предоставление кадрово-ориентированного сервиса в качестве альтернативы ATM для эффективного размещения кадров Ethernet и TDM. GEM распределяет весь трафик по сети GPON с использованием варианта SONET/SDH GFP. GEM изначально поддерживает передачу голоса, видео и данных без добавления уровня инкапсуляции ATM или IP.</li>
+                              <li>Кадры ATM и GEM инкапсулируются в кадры GTC, которые в конечном итоге транспортируются по PON.</li>
+                            </ul>
+                            <a href="https://www.itu.int/rec/T-REC-G.984.3">Рекомендация ITU-T G.984</a> определяет GEM как единственную схему передачи данных для GPON. Распределение полосы пропускания в GPON предоставляет индивидуальные возможности передачи трафика ONU в масштабе времени одного кадра.
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseGPONscheme">
+                            <p class="fs-5">Схема GPON</p>
+                            <figure class="figure">
+                              <a href="../assets/img/faq/GPON.jpg" target="_blank"><img src="../assets/img/faq/GPON.jpg" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Схема GPON FTTH.</figcaption>
+                            </figure>
+
+                            <figure class="figure">
+                              <a href="../assets/img/faq/GPON-distr.png" target="_blank"><img src="../assets/img/faq/GPON-distr.png" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Схема доставки в GPON FTTH.</figcaption>
+                            </figure>
+                          </div>
+                        </span>
+
+                        <!-- Кабели и коннекторы -->
+                        <!-- <img src="../assets/img/faq/cover/fiber-patch-cord.jpg" class="img-thumbnail border-0 rounded mx-auto d-block" alt=""> -->
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsRJ45">
+                            <h4 class="text-center">Сетевой кабель (RJ-45)</h4>
+                            <p>
+                            Для <a href="https://lan1.by/3831">обжатия сетевого кабеля</a> (витой пары) в коннектор RJ-45 используется <a href="https://ru.wikipedia.org/wiki/TIA/EIA-568-B">стандарт T568B (Прямое обжатие)</a>.
+                            Прямой обжим (Straight-through) Применяется для соединения разных типов устройств
+                            (например, компьютер – роутер, роутер – телевизор, ПК – коммутатор). 
+                            </p>
+                            <p>
+                            Отсчет контактов всегда ведется слева направо, если держать коннектор пластиковой защелкой-фиксатором вниз, а медными контактами к себе. Оба конца кабеля обжимаются абсолютно одинаково.
+                            </p>
+                            <p>
+                            <a href="https://lan1.by/wp-content/uploads/4-2.jpg">Стандарт T568B (Рекомендуемый)</a>: бело-зеленый, зеленый, бело-оранжевый, синий, бело-синий, оранжевый, бело-коричневый, коричневый. 
+                            Другая сторона имеет такой же порядок контактов. Лучше всего использовать это вариант.
+                            </p>     
+
+                            Категория (Cat. / CAT): Определяет пропускную способность и частоту:
+                            <ul>
+                              <li>Cat.5e: Частота 100 МГц, скорость до 1 Гбит/с, длина до 100 м.</li>
+                              <li>Cat.6: Частота 250 МГц, скорость до 10 Гбит/с (на длине до 55 м).</li>
+                              <li>Cat.6a / Cat.7: Частота 500–600 МГц, скорость до 10 Гбит/с на полный метр.</li>
+                            </ul>
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsRJ12">
+                            <h4 class="text-center">Телефонный кабель (RJ-11/12)</h4>
+                            <p>
+                              <a href="https://wifigid.ru/poleznoe-i-interesnoe/obzhim-telefonnogo-kabelya-2-4-zhily">Схема обжима телефонного кабеля</a> зависит от количества жил: для стандартного аналогового телефона используются два средних контакта разъема RJ-11 (контакты №3 и №4),
+                              порядок цветов роли не играет, а для четырехжильного кабеля жилы подключаются в разъемы RJ-14 по порядку в центральные каналы:
+                              <ul>
+                                <li>2 жилы (разъем RJ-11, 4P4C или 6P2C): проводники вставляются строго в два центральных гнезда коннектора (номера 3 и 4). Цвета значения не имеют.</li>
+                                <li>4 жилы (разъем RJ-14, 6P4C): задействуются четыре центральных контакта (со второго по пятый), жилы раскладываются по порядку слева направо зеркально на обоих концах кабеля.</li>
+                              </ul>
+                            </p>
+                            
+                            При маркировке кабелей используют следующие обозначения:
+                            <ul>
+                              <li>TP (Twisted Pair) – тип скрутки, витая пара.</li>
+                              <li>U (Unshielded) – защитный экран отсутствует.</li>
+                              <li>F (Foiled) – в качестве экрана используется фольга.</li>
+                              <li>S (Shielded) – в качестве экрана используется проволочная оплетка.</li>
+                            </ul>
+
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseCableConnectorsPON">
+                            <h4 class="text-center">Оптоволоконный кабель (SC/APC - SC/UPC)</h4>
+                            <a href="../assets/img/faq/PON-Cable-SC.jpg" target="_blank"><img src="../assets/img/faq/PON-Cable-SC.jpg" class="img-fluid" alt=""></a>
+                            <p>
+                              Основная разница между оптическими коннекторами SC UPC и SC APC заключается в типе полировки торца оптоволокна, определяющей величину отраженного сигнала. 
+                              Разъемы SC UPC отполированы прямо, а SC APC — под углом 8°, из-за чего они имеют разную форму, цвет и область применения. Коннекторы SC UPC и SC APC физически нельзя соединять между собой. 
+                              Их стыковка приведет к повреждению обоих коннекторов и сильному падению мощности сигнала.
+                            </p>
+                            <p>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-success">SC/APC</span> самый распостранненный тип подключения (ZTE, TS4224, MA670)<br>
+                              <span class="badge bg-success">SC/APC</span>-<span class="badge bg-primary">SC/UPC</span> в осноновном применяется для терминалов HUAWEI<br>
+                              <a href="https://chat.datacenter.by/index.php/f/1470313" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Визуальное сравнение патч-кордов SC/APC и SC/UPC</a>
+                            </p>
+  
+                            <p>
+                              Расшифровка:
+                              <ul>
+                                <li>Тип разъемов: SC — квадратные пластиковые коннекторы.</li>
+                                <li>Тип полировки: APC либо UPC (обозначается зеленым цветом для APC либо синим для UPC).</li>
+                                <li>Тип волокна: Одномодовое (Single Mode — SM), стандарт G.657.A1 или G.657.A2 (устойчивое к изгибам, что критично для квартирной разводки).
+                                <li>Конструкция: Simplex (одинарный кабель, передача идет по одному волокну).</li>
+                              </ul>
+                            </p>
+                            
+                            <a href="https://chat.datacenter.by/index.php/f/1468818" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Кабели и коннекторы</a>
+                          </div>
+                        </span>
+
+                        <!--DSL-->
+                        <span class="d-block">
+                          <div class="collapse" id="collapseDSLparams">
+                            <table class="table table-striped-columns table-hover">
+                              <thead>
+                                <tr>
+                                  <th>Затухание сигнала (Line Attenuation):</th>
+                                  <th>Уровень шума (SNR Margin):</th>
+                                  <th>Сигнал-шум SN Margin (Signal или Noise Margin или Signal-to-Noise Ratio(SNR)):</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>до 20 dB — отличная линия</td>
+                                  <td>от −65 dB до −50 dB — линия отличная</td>
+                                  <td>до 6 dB — плохая линия, присутствуют проблемы синхронизации</td>
+                                </tr>
+                                <tr>
+                                  <td>от 20 dB до 40 dB — рабочая линия</td>
+                                  <td>от −51 dB до −35 dB — хорошая линия</td>
+                                  <td>от 7 dB до 10 dB — возможны сбои</td>
+                                </tr>
+                                <tr>
+                                  <td>от 40 dB до 50 dB — возможны сбои</td>
+                                  <td>от −36 dB до −20 dB — работа с периодическими сбоями</td>
+                                  <td>от 11 dB до 20 dB — хорошая линия, без проблем с синхронизацией</td>
+                                </tr>
+                                <tr>
+                                  <td>от 50 dB до 60 dB — периодически пропадает синхронизация</td>
+                                  <td>от −19 dB и выше — работа оборудования невозможна</td>
+                                  <td>от 20 dB до 28 dB — очень хорошая линия</td>
+                                </tr>
+                                <tr>
+                                  <td>от 60 dB и выше — оборудование работать не будет</td>
+                                  <td></td>
+                                  <td>от 29 dB — отличная линия</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <div class="collapse" id="collapseDSLAM">
+                            <p>
+                              DSLAM (Digital Subscriber Line Access Multiplexer) — мультиплексор (модем) доступа цифровой абонентской линии xDSL. 
+                              Со стороны сети у него WAN-порты, а со стороны клиента — xDSL-полукомплекты (модемы), к которым подключается абонентская линия. 
+                              На другом конце абонентской линии у клиента стоит абонентский полукомплект xDSL (модем) или IAD (Integrated Access Device — устройство интегрированного доступа). 
+                              Последнее используется в случаях, когда по xDSL линии реализуется одновременная передача данных и голоса в цифровом виде, то есть VoDSL (Voice over DSL).
+                            </p>
+                            <p>
+                              На DSLAM'е назначаются VLAN'ы для определенных виртуальных каналов абонентских портов и трафик уходит теггированным на роутер, где терминируются абонентские PPPoE сессии.
+                              Также на DSLAM'е могут применяться различные фильтры к определенным видам трафика, осуществляться маркировка пакетов для организации QoS.
+                            </p>
+                          </div>
+                        </span>
+                        
+                        <span class="d-block">
+                          <div class="collapse" id="collapseDSLATM">
+                            <p>АТМ (Asynchronous Transfer Mode) это протокол коммутации ячеек, который передает данные в ячейках фиксированного размера и обеспечивает канальный уровень модели OSI.</p>
+                            
+                            <p>
+                              ATM очень хорошо работает на низкоскоростных каналах до 2 Мбит и может поддерживать несколько логических соединений по одному физическому каналу.
+                               Стандарты АТМ обеспечивают передачу разнородного трафика (цифровых, голосовых и мультимедийных данных) по одним и тем же системам и линиям связи.
+                            </p>
+                            
+                            <p>
+                              Эти преимущества стали причиной использования АТМ между модемом абонента и DSLAM'ом.
+                              ATM — протокол ориентированный на соединение и всегда устанавливает виртуальный канал (virtual circuit) перед началом передачи данных.
+                            </p>
+                            
+                            Для идентификации этого канала используется пара значений VPI/VCI.
+                            <ul>
+                              <li>VPI Virtual path identifier — идентификатор виртуального пути.</li>
+                              <li>VCI Virtual call identifier — идентификатор виртуального канала.</li>
+                            </ul>
+
+                            <p>
+                              На DSL-модеме абонента и на абонентском порту на DSLAM'е эти значения должны совпадать. До абонента может идти несколько виртуальных каналов (несколько пар vpi/vci).
+                            </p>
+
+                            <figure class="figure">
+                              <a href="../assets/img/faq/DSLAM-ATM.gif" target="_blank"><img src="../assets/img/faq/DSLAM-ATM.gif" class="figure-img img-fluid" alt=""></a>
+                              <figcaption class="figure-caption text-end">Схема DSLAM ATM.</figcaption>
+                            </figure>
+
+                            <p class="small">
+                              Параметры подключения для технологии xDSL которые задают виртуальный путь и канал передачи данных
+                            </p>
+                            <table class="table table-bordered table-striped-columns">
+                              <thead>
+                                <tr>
+                                  <th>Сервис</th>
+                                  <th>
+                                    VPI/VCI
+                                    <!-- <span class="badge text-bg-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="VPI (Virtual Path Identifier) - идентификатор виртуального пути (логического «маршрута» внутри сети ATM)">VPI</span> /
+                                    <span class="badge text-bg-secondary" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="VCI (Virtual Channel Identifier) — идентификатор виртуального канала (конкретного «потока» внутри выбранного виртуального пути)">VCI</span> -->
+                                  </th>
+                                </tr>
+                              <tbody>
+                                <tr>
+                                  <td>Byfly</td>
+                                  <td>0 / 33</td>
+                                </tr>
+                                <tr>
+                                  <td>IPTV</td>
+                                  <td>1 / 34</td>
+                                </tr>
+                                <tr>
+                                  <td>IMS</td>
+                                  <td>2 / 35</td>
+                                </tr>
+                                <tr>
+                                  <td>Byfly-wifi</td>
+                                  <td>3 / 36</td>
+                                </tr>
+                                <tr>
+                                  <td>Охрана</td>
+                                  <td>4 / 37</td>
+                                </tr>
+                              </tbody>
+                            </table>
+
+                          </div>
+                        </span>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-sm-5 mb-3 mb-sm-3">
+                    <div class="card">
+                      <div class="card-header text-bg-gray py-2" style="background-color: DodgerBlue;">
+                        <h3 class="fs-4 card-title"><i class="bi bi-building-gear"></i>Конфигурация и поиск проблем</h3></i>
+                      </div>
+                      <div class="card-body">
+                        
+                        <p class="title text-secondary-emphasis">OLT/DSLAM troubleshooting</p>
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseLoopback" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Петля коммутации (loopback)
+                          </a>
+                          <div class="collapse" id="collapseLoopback">
+                            <p>
+                              Петля коммутации (loopback) - состояние в сети, при котором коммутатор принимает кадры, отправленные им же. При получении кадра впервые, коммутатор добавляет мак-адреса источника в таблицу, создавая соответствие с тем портом, на котором был получен кадр. Следующий кадр с данным мак-адресом получателя будет отправлен в на порт в соответствии с таблицей. Когда MAC-адрес источника уже изучен коммутатором, но кадр тем же MAC-адресом получен через другой порт, коммутатор меняет соответствие для MAC-адреса в таблице.
+                            </p>
+                            <p>
+                             В результате, если на порту существует петля, из-за наличия широковещательных и многоадресных кадров может произойти не только лавинный рост количества таких кадров - все MAC-адреса в пределах второго уровня(L2) сегмента сети будут изучены на порту с пелтей, что вызовет потерю работоспособности сети. Избежать возникновения петель коммутации поможет функция Loopback detection. С её помощью порт с петлей будет автоматически заблокирован, а коммутатор может послать уведомление в систему мониторинга для своевременного обнаружения петли администратором.
+                            </p>
+                          </div>
+                        </span>
+
+                        <p class="title text-secondary-emphasis">VPN</p>
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNFail" role="button" aria-expanded="false" aria-controls="collapseVPNFail">
+                            <i class="bi bi-chevron-down"></i> Не работает VPN 
+                          </a>
+                          <div class="collapse" id="collapseVPNFail">
+                            <ul>
+                              <li>Сначала зафиксируйте масштабность вопроса с VPN: речь идет об одном или нескольких (всех) пользователях, которые не могут обмениваться данными.</li>
+                              <li>Если вопрос наблюдается локально у одного или выборочных абонентов, рекомендуем проверить настройки оборудования этих пользователей. </li>
+                              <li>Если проблема наблюдается у всех пользователей, и Вы используете схему с маршрутизатором и/или сервером доступа, рекомендуем Вам проверить корректность настроек данного оборудования.</li>
+                              <li>Проверьте сетевую связанность: рекомендуем выполнить команду ping и tracert (traceroute) с одной точки до другой, между которыми должен происходить обмен данными, и наоборот. Если подключение пользователей происходит через маршрутизатор к серверу, то эти же команды к адресу сервера и наоборот.</li>
+                            </ul>
+                            Проверить доступность точки: 
+                            <ul>
+                              На ноутбуке/компьютере нажимаем сочетание двух клавиш <kbd>Win + R</kbd>. В появившемся окне пишем команду cmd - В окне командной строки вводим команду <code>ping X.Х.Х.Х</code> (где X.X.X.X адрес точки PE) - Нажимаем клавишу Enter.
+                            </ul>
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNethconfig" role="button" aria-expanded="false" aria-controls="collapseVPNethconfig">
+                            <i class="bi bi-chevron-down"></i> Настройка сети под VPN 
+                          </a>
+                          <div class="collapse" id="collapseVPNethconfig">
+                            <ul>
+                              <li>CE — Customer Edge router — граничный маршрутизатор клиента, который подключен в сеть провайдера.</li>
+                              <li>PE — Provider Edge router — граничный маршрутизатор провайдера. Собственно к нему и подключаются CE. </li>
+                            </ul>
+                            
+                            Настройки под VPN:
+                            <ul>
+                              <li>В поле "IP address" вводим значение CE</li>
+                              <li>в поле "Default gateway" вводим значение PE</li>
+                              <li>Подобрать маску подсети с помощью <a href="https://ip-calculator.ru">IP-калькулятора</a></li>
+                              <li>VLAN ID - 70</li>
+                              <li>802.1p - 3</li>
+                              <li>MTU - 1492</li>
+                              <li>IP Acquisition Mode - Static</li>
+                              <li>Выключаем Firewall на модеме БТК
+                                <ul>
+                                  <li>ZTE: Security - Firewall и в выпадающем списке Firewall level выбрать low</li>
+                                  <li>HUAWEI: Advanced - Firewall - Firewall level - Off</li>
+                                </ul>
+                              </li>
+                              <li>ACL - Service type: ICMP - Acess direction: WAN - Submit</li> 
+                            </ul>
+                            
+                            Специфичные параметры для ADSL:
+                            <ul>
+                              <li>VPI/VCI: 0/33</li>
+                              <li>Link type: IP</li>
+                              <li>IP type: Static</li>
+                              <li>Enable NAT - отключаем</li>
+                            </ul>
+                            
+                            <blockquote>
+                              Внимание! Для доступа к <a href="https://nces.by/helpdesk_reg/#%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8">системе НЦЭС</a> через VPN-канал на рабочем месте пользователя необходимо предварительно добавить запись 10.103.1.195 support.nces.by в конец файла: для пользователей Windows - файл %windir%\System32\drivers\etc\hosts, для пользователей Linux - файл /etc/hosts
+                            </blockquote>
+                            Статьи:
+                            <ul class="list-unstyled">
+                              <li><a href="https://lan1.by/5087">Настройка VPN на HUAWEI HG8245A</a></li>
+                              <li><a href="https://lan1.by/2169">Настройка VPN на модеме ZXHN H208N</a></li>
+                            </ul>
+
+                            Документация по VPN на Nextcloud:
+                            <ul class="list-unstyled">
+                              <li><a href="https://chat.datacenter.by/index.php/f/1465469" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Настройка VPN (БТК)</a></li>                           
+                            </ul>
+
+                          </div>
+                        </span>
+
+                        <span class="d-block">
+                          <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVPNprotocols" role="button" aria-expanded="false">
+                            <i class="bi bi-chevron-down"></i> Протоколы VPN
+                          </a>
+                          <div class="collapse" id="collapseVPNprotocols">
+                            <p>
+                              VPN-протокол — это набор правил, по которому устройство и сервер договариваются о шифровании, проверке подлинности и передаче трафика. 
+                              На практике выбор упирается в три вещи: скорость, совместимость и устойчивость к блокировкам/DPI.
+                            </p>
+                            
+                            Основные протоколы:
+                            <ul>
+                              <li>PPTP — быстрый, но криптографически слабый.</li>
+                              <li>L2TP/IPSec (без обфускации) — медленнее современных аналогов из-за двойной инкапсуляции и хуже переносит жёсткую фильтрацию.</li>
+                              <li>IKEv2/IPSec — хорошо держит соединение при переключении между Wi-Fi и мобильным интернетом. Часто встречается во встроенных клиентах и корпоративных сценариях.</li>
+                              <li>Протоколы с маскировкой (VLESS / XTLS-Reality, Trojan, Shadowsocks, Amnezia/FakeTLS) — нужны там, где важен обход фильтрации: трафик маскируется под обычный HTTPS или прокси-поток.</li>
+                              <li>GRE (Generic Routing Encapsulation) — это протокол туннелирования (IP-протокол № 47), который заворачивает пакеты одного протокола внутрь другого без шифрования. Сам по себе он не является полноценным защищённым VPN, но часто используется для связки сетей «точка-точка» или в паре с IPsec.</li>
+                              <li>WireGuard — быстрый и лёгкий современный протокол с шифрованием ChaCha20. Хорош для игр, стриминга и повседневного трафика, но «чистый» вариант без обфускации проще распознать при глубоком анализе пакетов.</li>
+                              <li>OpenVPN — проверенный временем стандарт с открытым кодом и гибкой настройкой (UDP быстрее, TCP стабильнее в проблемных сетях). Уступает WireGuard по скорости и накладным расходам.</li>
+                            </ul>
+                          </div>
+                        </span>
+
+                      </div>
+                    </div>
                   </div>
 
                 </div>
@@ -2801,7 +3201,7 @@
                     
                     <img src="../assets/brands/iptv-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
 
-                    <strong class="title text-secondary-emphasis">Сервисы</strong>
+                    <p class="title text-secondary-emphasis">Сервисы</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVSubtitles" role="button" aria-expanded="false" aria-controls="collapseIPTVSubtitles">
                         <i class="bi bi-chevron-down"></i> Субтитры
@@ -2869,7 +3269,7 @@
                       </div>
                     </span>
                     
-                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
+                    <p class="title text-secondary-emphasis">Дополнительные настройки</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTV1080" role="button" aria-expanded="false" aria-controls="collapseIPTV1080">
                         <i class="bi bi-chevron-down"></i> В чем разница 1080i и 1080р
@@ -2915,7 +3315,7 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis">Ошибки и решение проблем</strong>
+                    <p class="title text-secondary-emphasis">Ошибки и решение проблем</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIPTVnosignal" role="button" aria-expanded="false" aria-controls="collapseIPTVnosignal">
                         <i class="bi bi-chevron-down"></i> Нет изображения (Нет загрузки на экране)
@@ -2992,7 +3392,7 @@
                       
                       <img src="../assets/brands/smart-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
 
-                      <strong class="title text-secondary-emphasis">Приложения SMART ZALA и ZALA yasna</strong>
+                      <p class="title text-secondary-emphasis">Приложения SMART ZALA и ZALA yasna</p>
                       <span class="d-block">
                         <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTsupporteddevices" role="button" aria-expanded="false" aria-controls="collapseSMARTsupporteddevices">
                           <i class="bi bi-chevron-down"></i> Поддерживаемые устройства
@@ -3155,7 +3555,7 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis">Сервисы</strong>
+                    <p class="title text-secondary-emphasis">Сервисы</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTmultiroom" role="button" aria-expanded="false" aria-controls="collapseSMARTmultiroom">
                         <i class="bi bi-chevron-down"></i> Мультирум
@@ -3192,7 +3592,7 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
+                    <p class="title text-secondary-emphasis">Дополнительные настройки</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTpowerofftimer" role="button" aria-expanded="false" aria-controls="collapseSMARTpowerofftimer">
                         <i class="bi bi-chevron-down"></i> Таймер сна
@@ -3253,7 +3653,7 @@
                     </span>
                     
 
-                    <strong class="title text-secondary-emphasis">Ошибки и возможные проблемы</strong>
+                    <p class="title text-secondary-emphasis">Ошибки и возможные проблемы</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseSMARTrecommendations" role="button" aria-expanded="false" aria-controls="collapseSMARTrecommendations">
                         <i class="bi bi-chevron-down"></i> Общие рекомендации
@@ -3336,7 +3736,7 @@
                     
                     <img src="../assets/brands/dvb-zala-small.png" class="img-fluid border-0 rounded d-block" height="75" width="120" alt="">
 
-                    <strong class="title text-secondary-emphasis">Активация</strong>
+                    <p class="title text-secondary-emphasis">Активация</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBactivation" role="button" aria-expanded="false" aria-controls="collapseDVBactivation">
                         <i class="bi bi-chevron-down"></i> Порядок активации
@@ -3468,7 +3868,7 @@
                       </div>
                     </span>
                     
-                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
+                    <p class="title text-secondary-emphasis">Дополнительные настройки</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseDVBtvradio" role="button" aria-expanded="false" aria-controls="collapseDVBtvradio">
                         <i class="bi bi-chevron-down"></i> Переключение TV / Радио
@@ -3802,7 +4202,7 @@
                       </div>
                     </span>   
 
-                    <strong class="title text-secondary-emphasis">Особенности работы сервиса</strong>
+                    <p class="title text-secondary-emphasis">Особенности работы сервиса</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSarchive" role="button" aria-expanded="false" aria-controls="collapseVKSarchive">
                         <i class="bi bi-chevron-down"></i> Архив
@@ -3877,7 +4277,7 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis">Дополнительные настройки</strong>
+                    <p class="title text-secondary-emphasis">Дополнительные настройки</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVKSendsession" role="button" aria-expanded="false" aria-controls="collapseVKSendsession">
                         <i class="bi bi-chevron-down"></i> Завершить сессию
@@ -4018,77 +4418,30 @@
                   <div class="card-body">
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMarchive" role="button" aria-expanded="false" aria-controls="collapseVDOMarchive">
-                        <i class="bi bi-chevron-down"></i> История вызовов (Архив)
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMpanelintercom" role="button" aria-expanded="false">
+                        <i class="bi bi-chevron-down"></i> Панель видеодомофона
                       </a>
-                      <div class="collapse" id="collapseVDOMarchive">
-                        <p>
-                          Полный архив недоступен. В истории вызовов или в событиях при открытии архива есть функция скачивания фрагмента (три точки),
-                          скачать участок архива. Для непринятого вызова: 15 сек до вызова и 30 сек. после. Для принятого вызова: 15
-                          сек. до ответа и время разговора. Вот этот архив можно скачать. Так же ограничен и просмотр архива. 
-                          Событие доступно для просмотра конкретному абоненту (на номер которого поступил вызов) в течение семи дней.
-                        </p>
+                      <div class="collapse" id="collapseVDOMpanelintercom">
+                        <a href="../assets/img/faq/intercom-panel.jpg" target="_blank"><img src="../assets/img/faq/intercom-panel.jpg" class="img-fluid" alt=""></a>  
                       </div>
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcodegen" role="button" aria-expanded="false" aria-controls="collapseVDOMcodegen">
-                        <i class="bi bi-chevron-down"></i> Генерация временного кода для посетителей
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMblock" role="button" aria-expanded="false" aria-controls="collapseVDOMblock">
+                        <i class="bi bi-chevron-down"></i> Особенности блокировки услуги
                       </a>
-                      <div class="collapse" id="collapseVDOMcodegen">
-                        <p>
-                          Для создания временного кода для видеодомофона следует создать Посетителя.
-                          <ul>
-                            <li>Раздел «Устройства»->выбрать нужный Видеодомофон → справа от него нажать на «три точки» вверху экрана</li>
-                            <li>выбрать «Информация о домофоне» -> перейти во вкладку «Посетители» </li>
-                            <li>в нижнем правом углу нажать «+Новый посетитель» -> указать имя Посетителя и время действия кода-> нажать «Добавить посетителя».</li>
-                          </ul>
-                          В результате новый Посетитель отобразится во вкладке «Посетители». Код генерируется
-                          автоматически и отобразится под созданным Посетителем (пятизначный формат). Можно добавить не более 5 посетителей.
-                          Продление действия кода и его редактирование не предусмотрено. Одноразовые пин-коды (действуют до 3 суток).
-                        </p>
-                      </div>
-                    </span>
-                               
-                    <span class="d-block">
-                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMchipkey" role="button" aria-expanded="false" aria-controls="collapseVDOMchipkey">
-                        <i class="bi bi-chevron-down"></i> Чип-ключи
-                      </a>
-                      <div class="collapse" id="collapseVDOMchipkey">
+                      <div class="collapse" id="collapseVDOMblock">
+                        <a href="https://www.beltelecom.by/private/video-intercom/procedure-providing-video-intercom-service" traget="_blank">ПОУ 7.16.4</a> 
+                        При возникновении задолженности за Услугу (в рамках тарифного плана «Видеодомофон») или Базовую услугу, где Услуга подключена как дополнительная, а также при активации сервисов блокировки услуг для Базовой услуги, оказание Услуги приостанавливается, при этом:
                         <ul>
-                          <li>
-                            Программирование и выдача платных чип-ключей – в любом офисе продаж. Предоставляется 1 чип-ключ к ЗПУ для каждого ВЛАДЕЛЬЦА 
-                            (являющегося физическим или юридическим лицом, помещения или квартиры в оборудуемом многоквартирном доме, доступ к которому осуществляется через входную дверь с видеодомофонной системой)
-                          </li>
-                          <li>
-                            При блокирвке услуги сохраняется возможность вызовова от ЗПУ на городкой либо трубку и открытие чип-ключем. 
-                            Блоикруется только доступ приложение.
-                          </li>
-                          <li>
-                            Программирование чип-ключа возможно только в ОП (необходима привязка к АПК «Видеоконтроль»).
-                            Согласно действующим тарифам + документы, подтверждающие право владения или пользования.
-                          </li>
-                          <li>
-                            В рамках одного подключения (одного комплекта Реквизитов - логина) абонент получает возможность одновременного доступа к услуге с пяти мобильных устройств.
-                          </li>
+                          <li>блокируется доступ в Мобильное приложение Услуги;</li>
+                          <li>при оказании Услуги по варианту 1, возможность вызовов от ЗПУ на номер стационарного телефона Абонента сохраняется;</li>
+                          <li>при оказании Услуги по варианту 2, возможность вызовов от ЗПУ на домофонную трубку сохраняется при условии предварительной активации функции через Мобильное приложение Услуги.</li>
                         </ul>
                       </div>
                     </span>
 
-                    <span class="d-block">
-                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMkeyBLE" role="button" aria-expanded="false" aria-controls="collapseVDOMkeyBLE">
-                        <i class="bi bi-chevron-down"></i> BLE ключ
-                      </a>
-                      <div class="collapse" id="collapseVDOMkeyBLE">
-                        <p>
-                          BLE-ключ (Bluetooth Low Energy) — это цифровой беспроводной идентификатор для систем контроля доступа, который позволяет открывать двери, шлагбаумы или ворота с помощью смартфона. Смартфон или брелок передает зашифрованный радиосигнал по протоколу Bluetooth Low Energy. на считыватель. Считыватель проверяет код и открывает замок. 
-                        </p>
-                        <p>
-                          Информация от разработчиков Видеоконтроля. Вкладка “Ключи” в разделе "Информация о домофоне" в версии приложения 25.12.15 используется для работы с BLE. В следующих релизах данный функционал будет перенесён во вкладку “Точки доступа”. Функция BLE, пока, находится на стадии тестирования и полноценно для абонентов недоступна.
-                        </p>
-                      </div>
-                    </span>
-                    
+                    <p class="title text-secondary-emphasis">Вызовы</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcallcheck" role="button" aria-expanded="false" aria-controls="collapseVDOMcallcheck">
                         <i class="bi bi-chevron-down"></i> Выбрать куда поступает вызов
@@ -4145,19 +4498,77 @@
                     </span>
 
                     <span class="d-block">
-                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMblock" role="button" aria-expanded="false" aria-controls="collapseVDOMblock">
-                        <i class="bi bi-chevron-down"></i> Особенности блокировки услуги
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMarchive" role="button" aria-expanded="false" aria-controls="collapseVDOMarchive">
+                        <i class="bi bi-chevron-down"></i> История вызовов (Архив)
                       </a>
-                      <div class="collapse" id="collapseVDOMblock">
-                        <a href="https://www.beltelecom.by/private/video-intercom/procedure-providing-video-intercom-service" traget="_blank">ПОУ 7.16.4</a> 
-                        При возникновении задолженности за Услугу (в рамках тарифного плана «Видеодомофон») или Базовую услугу, где Услуга подключена как дополнительная, а также при активации сервисов блокировки услуг для Базовой услуги, оказание Услуги приостанавливается, при этом:
+                      <div class="collapse" id="collapseVDOMarchive">
+                        <p>
+                          Полный архив недоступен. В истории вызовов или в событиях при открытии архива есть функция скачивания фрагмента (три точки),
+                          скачать участок архива. Для непринятого вызова: 15 сек до вызова и 30 сек. после. Для принятого вызова: 15
+                          сек. до ответа и время разговора. Вот этот архив можно скачать. Так же ограничен и просмотр архива. 
+                          Событие доступно для просмотра конкретному абоненту (на номер которого поступил вызов) в течение семи дней.
+                        </p>
+                      </div>
+                    </span>
+                    
+                    <p class="title text-secondary-emphasis">Ключи</p>
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMchipkey" role="button" aria-expanded="false" aria-controls="collapseVDOMchipkey">
+                        <i class="bi bi-chevron-down"></i> Чип-ключи
+                      </a>
+                      <div class="collapse" id="collapseVDOMchipkey">
                         <ul>
-                          <li>блокируется доступ в Мобильное приложение Услуги;</li>
-                          <li>при оказании Услуги по варианту 1, возможность вызовов от ЗПУ на номер стационарного телефона Абонента сохраняется;</li>
-                          <li>при оказании Услуги по варианту 2, возможность вызовов от ЗПУ на домофонную трубку сохраняется при условии предварительной активации функции через Мобильное приложение Услуги.</li>
+                          <li>
+                            Программирование и выдача платных чип-ключей – в любом офисе продаж. Предоставляется 1 чип-ключ к ЗПУ для каждого ВЛАДЕЛЬЦА 
+                            (являющегося физическим или юридическим лицом, помещения или квартиры в оборудуемом многоквартирном доме, доступ к которому осуществляется через входную дверь с видеодомофонной системой)
+                          </li>
+                          <li>
+                            При блокирвке услуги сохраняется возможность вызовова от ЗПУ на городкой либо трубку и открытие чип-ключем. 
+                            Блоикруется только доступ приложение.
+                          </li>
+                          <li>
+                            Программирование чип-ключа возможно только в ОП (необходима привязка к АПК «Видеоконтроль»).
+                            Согласно действующим тарифам + документы, подтверждающие право владения или пользования.
+                          </li>
+                          <li>
+                            В рамках одного подключения (одного комплекта Реквизитов - логина) абонент получает возможность одновременного доступа к услуге с пяти мобильных устройств.
+                          </li>
                         </ul>
                       </div>
                     </span>
+
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMkeyBLE" role="button" aria-expanded="false" aria-controls="collapseVDOMkeyBLE">
+                        <i class="bi bi-chevron-down"></i> BLE ключ
+                      </a>
+                      <div class="collapse" id="collapseVDOMkeyBLE">
+                        <p>
+                          BLE-ключ (Bluetooth Low Energy) — это цифровой беспроводной идентификатор для систем контроля доступа, который позволяет открывать двери, шлагбаумы или ворота с помощью смартфона. Смартфон или брелок передает зашифрованный радиосигнал по протоколу Bluetooth Low Energy. на считыватель. Считыватель проверяет код и открывает замок. 
+                        </p>
+                        <p>
+                          Информация от разработчиков Видеоконтроля. Вкладка “Ключи” в разделе "Информация о домофоне" в версии приложения 25.12.15 используется для работы с BLE. В следующих релизах данный функционал будет перенесён во вкладку “Точки доступа”. Функция BLE, пока, находится на стадии тестирования и полноценно для абонентов недоступна.
+                        </p>
+                      </div>
+                    </span>
+
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseVDOMcodegen" role="button" aria-expanded="false" aria-controls="collapseVDOMcodegen">
+                        <i class="bi bi-chevron-down"></i> Генерация временного кода для посетителей
+                      </a>
+                      <div class="collapse" id="collapseVDOMcodegen">
+                        <p>
+                          Для создания временного кода для видеодомофона следует создать Посетителя.
+                          <ul>
+                            <li>Раздел «Устройства»->выбрать нужный Видеодомофон → справа от него нажать на «три точки» вверху экрана</li>
+                            <li>выбрать «Информация о домофоне» -> перейти во вкладку «Посетители» </li>
+                            <li>в нижнем правом углу нажать «+Новый посетитель» -> указать имя Посетителя и время действия кода-> нажать «Добавить посетителя».</li>
+                          </ul>
+                          В результате новый Посетитель отобразится во вкладке «Посетители». Код генерируется
+                          автоматически и отобразится под созданным Посетителем (пятизначный формат). Можно добавить не более 5 посетителей.
+                          Продление действия кода и его редактирование не предусмотрено. Одноразовые пин-коды (действуют до 3 суток).
+                        </p>
+                      </div>
+                    </span>  
 
                   </div>
                 </div>
@@ -4175,15 +4586,15 @@
                     <h3 class="card-title fs-4"><i class="bi bi-telephone"></i> Телефония</h3>
                   </div>
                   <div class="card-body">
-                    <!-- <img src="https://www.beltelecom.by/themes/beltelecom/logo.svg" height="300" width="300" class="img-fluid" alt=""> -->
-                    <strong class="title text-secondary-emphasis">Услуги телефонии</strong>
+                    
+                    <p class="title text-secondary-emphasis">Услуги телефонии</p>
                     <ul>
                       <li><a href="https://beltelecom.by/private/telephony/ustanovka-i-polzovanie-telefonom">Установка и пользование телефоном</a></li>
                       <li><a href="https://beltelecom.by/private/telephony/additional-services">Дополнительные услуги</a></li>
                       <li><a href="https://beltelecom.by/private/telephony/virt-number">Виртуальный номер</a></li>
                       <li><a href="https://beltelecom.by/business/telephony/usluga-isdn-2bd">Услуга ISDN (2B+D)</a></li>
                     </ul>
-                    <strong class="title text-secondary-emphasis">Памятки пользователя</strong>
+                    <p class="title text-secondary-emphasis">Памятки пользователя</p>
                     <ul>
                       <li><a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug">Памятка пользователя дополнительных видов услуг</a></li>
                       <li><a href="https://www.beltelecom.by/tekstovaya-instrukciya-podklyuchenie-oborudovaniya-dlya-uslug-telefonnoy-svyazi-po-tekhnologii-0">Памятка пользователя - Подключение телефона (IAD)</a></li>
@@ -4331,8 +4742,35 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis"> Дополнительные виды услуг (<a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug" target="_blank">ДВУ</a>)</strong>
+                    
+                    <span class="d-block">
+                      <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePOSTvoip" role="button" aria-expanded="false">
+                        <i class="bi bi-chevron-down"></i> POST и VoIP
+                      </a>
+                      <div class="collapse" id="collapsePOSTvoip">
+                        <p>POTS и VoIP — это две разные технологии для голосовой связи: POTS (Plain Old Telephone Service) — это аналоговая телефонная связь через медные провода, 
+                          а VoIP (Voice over Internet Protocol) — цифровая технология, передающая голос через интернет. 
+                          VoIP является современным и гибким решением, которое обычно дешевле, тогда как POTS полагается на устаревшую инфраструктуру и часто считается более надежным,
+                          хотя и не поддерживает дополнительные функции, как VoIP.
+                        </p>
+                        POTS (Plain Old Telephone Service)
+                        <ul>
+                          <li>Технология: Аналоговая, использует физические медные провода для передачи голосовых сигналов.</li>
+                          <li>Принцип работы: Работает на основе коммутации каналов — выделяется физический канал на все время звонка.</li>
+                          <li>Преимущества: Высокая надежность и качество звука.</li>
+                          <li>Недостатки: Ограниченная функциональность, высокие затраты на модернизацию, не поддерживает передачу данных, кроме голоса.</li>
+                        </ul>
+                        VoIP (Voice over Internet Protocol)
+                        <ul>
+                          <li>Технология: Цифровая, передает голос в виде пакетов данных через интернет-протокол.</li>
+                          <li>Принцип работы: Основана на пакетной коммутации, где интернет-соединение используется по мере необходимости.</li>
+                          <li>Преимущества: Низкая стоимость, гибкость, возможность интеграции с другими приложениями (например, CRM), поддержка дополнительных функций (видео, мультмедиа) и удаленного доступа.</li>
+                          <li>Недостатки: Требует стабильного интернет-соединения для работы.</li>
+                        </ul>
+                      </div>
+                    </span>
 
+                    <p class="title text-secondary-emphasis"> Дополнительные виды услуг (<a href="https://beltelecom.by/pamyatka-polzovatelya-dopolnitelnykh-vidov-uslug" target="_blank">ДВУ</a>)</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseIMSdvo" role="button" aria-expanded="false" aria-controls="collapseIMSdvo">
                         <i class="bi bi-chevron-down"></i> Памятка по активации ДВУ
@@ -4608,7 +5046,7 @@
                       <li><a href="https://chat.datacenter.by/index.php/f/1465513" target="_blank" class="icon-link icon-link-hover"><i class="bi bi-cloud"></i> Облачная АТС</a></li>
                     </ul>
                     
-                    <strong class="title text-secondary-emphasis">Настройка сервисов</strong>
+                    <p class="title text-secondary-emphasis">Настройка сервисов</p>
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXservices" role="button" aria-expanded="false" aria-controls="collapsePBXservices">
                         <i class="bi bi-chevron-down"></i> Номера сервисов
@@ -4739,7 +5177,7 @@
                       </div>
                     </span>
 
-                    <strong class="title text-secondary-emphasis">Маршрутизация и вызовы</strong>
+                    <p class="title text-secondary-emphasis">Маршрутизация и вызовы</p>
 
                     <span class="d-block">
                       <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapsePBXtimetable" role="button" aria-expanded="false" aria-controls="collapsePBXtimetable">
