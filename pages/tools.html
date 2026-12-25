@@ -2639,6 +2639,8 @@
         event.target.value = event.target.value.replace(/^www\./i, '');
         // Regular expression remove everything in the string after the "/"" character
         event.target.value = event.target.value.split('/')[0]; 
+        // Replace , to . character
+        event.target.value = event.target.value.replaceAll(',', '.');
 
         if (!event.target.value.length) {
           document.getElementById("whois-status").innerHTML = ``;
@@ -2822,7 +2824,9 @@
         // Regular expression remove "www." at the beginning of a line (case insensitive)
         event.target.value = event.target.value.replace(/^www\./i, '');
         // Regular expression remove everything in the string after the "/"" character
-        event.target.value = event.target.value.split('/')[0]; 
+        event.target.value = event.target.value.split('/')[0];
+        // Replace , to . character
+        event.target.value = event.target.value.replaceAll(',', '.'); 
 
         if (!event.target.value.length) {
           document.getElementById("blocklist-status").innerHTML = ``;
@@ -2961,6 +2965,8 @@
         event.target.value = event.target.value.replace(/^www\./i, '');
         // Regular expression remove everything in the string after the "/"" character
         event.target.value = event.target.value.split('/')[0]; 
+        // Replace , to . character
+        event.target.value = event.target.value.replaceAll(',', '.');
 
         if (!event.target.value.length) {
           document.getElementById("ping-status").innerHTML = ``;
@@ -3112,6 +3118,8 @@
         event.target.value = event.target.value.replace(/^www\./i, '');
         // Regular expression remove everything in the string after the "/"" character
         event.target.value = event.target.value.split('/')[0]; 
+        // Replace , to . character
+        event.target.value = event.target.value.replaceAll(',', '.');
 
         if (!event.target.value.length) {
           document.getElementById("domain-status").innerHTML = ``;
@@ -3326,6 +3334,8 @@
         event.target.value = event.target.value.replace(/^www\./i, '');
         // Regular expression remove everything in the string after the "/"" character
         event.target.value = event.target.value.split('/')[0]; 
+        // Replace , to . character
+        event.target.value = event.target.value.replaceAll(',', '.');
 
         if (!event.target.value.length) {
           document.getElementById("portcheck-status").innerHTML = ``;
