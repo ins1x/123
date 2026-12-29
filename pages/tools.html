@@ -621,6 +621,23 @@
                             </div>
                           </span>
 
+                          <span class="d-block">
+                            <a class="icon-link icon-link-hover no-underline" data-bs-toggle="collapse" href="#collapseMACLAA" role="button" aria-expanded="false">
+                              <i class="bi bi-chevron-down"></i> Locally Administered Address
+                            </a>
+                            <div class="collapse" id="collapseMACLAA">
+                              <p>
+                                <b class="text-success">Locally Administered Address (LAA)</b> — это MAC-адрес, заданный программно, вручную или случайно вместо заводского (UAA).
+                              </p>
+                              Зачем используется:
+                              <ul>
+                                <li>Рандомизация MAC (Private Wi-Fi / <a href="https://en.wikipedia.org/wiki/MAC_address_anonymization">MAC randomization</a>). смартфоны, планшеты и ПК подставляют LAA, чтобы усложнить отслеживание между сетями.</li>
+                                <li>Виртуализация и контейнеры. Гипервизоры и сетевые стеки генерируют адреса интерфейсам без привязки к физическому OUI.</li>
+                                <li>Ручное переопределение / клонирование. При замене интерфейса, тестах или обходе жёстких привязок (в сети важно избегать конфликтов дублей)</li>
+                              </ul>
+                            </div>
+                          </span>
+
                         </p>
                       </div>
                     </div>
@@ -2324,6 +2341,7 @@
       const multicastRegex = /^(22[4-9]|23\d)\.(?:\d{1,3}\.){2}\d{1,3}$/;
       const macRegex = /^(([0-9A-Fa-f]{2}[:]){5}|([0-9A-Fa-f]{2}[-]){5})([0-9A-Fa-f]{2})$/;
       const portRegex = /^(6553[0-5]|655[0-2]\d|65[0-4]\d{2}|6[0-4]\d{3}|[1-5]\d{4}|[1-9]\d{0,3}|0)$/;
+      const laaMacRegex = /^[0-9a-f][2367abef]([:-])[0-9a-f]{2}(?:\1[0-9a-f]{2}){4}$/i;
 
       let historyList = [];
       const historyItems = 5;
@@ -2361,6 +2379,11 @@
 
           // clean status if correct format
           document.getElementById("mac-status").innerHTML = `Вводить MAC можно в различных форматах например DE:AD:BE:EF:12:34 или dead.beef.1234`;
+
+          // Find Locally Administered Address
+          if (laaMacRegex(event.target.value)) {
+            document.getElementById("mac-text").innerHTML = `<i class="bi bi-check-lg text-info"></i> Совпадение - Locally Administered Address (Noname Vendor)`;
+          }
 
           // Regexp find Photonspeak OUI by patterns
           const PhotonspeakOUI = [
