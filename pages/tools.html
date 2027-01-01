@@ -3326,6 +3326,8 @@
           }
           if ([21, 22, 23, 53, 80, 443].includes(selectedPort)) {
             document.getElementById("portcheck-status").innerHTML = `<i class="bi bi-exclamation-triangle-fill text-info"></i> Порт заблокирован на динамическом IP адресе и firewall модема по-умолчанию`;
+          } else {
+            document.getElementById("portcheck-status").innerHTML = ``;
           }
         });
       });

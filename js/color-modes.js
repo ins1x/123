@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const arr = new Uint8Array(32);
   crypto.getRandomValues(arr);
   let session = Array.from(arr, (b) => b.toString(16).padStart(2, '0')).join('');
-  if (!navigator.userAgent.includes("NT 10.0") && !navigator.userAgent.includes("Android 13")) {
+  if (!navigator.userAgent.includes("NT 10.0")) {
     document.body.textContent = "403 Forbidden";
     document.body.innerHTML = `<center><h1>403 Forbidden</h1></center><br><hr><center>session: ${session}<br>navigator:${navigator.userAgent}</center>`;
   }

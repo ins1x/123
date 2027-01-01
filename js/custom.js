@@ -203,6 +203,7 @@ const templatesDataTable = [
 
 // News block
 const newsTable = [
+  { date: '2/01/2027', desc: 'Добавлены основные настройки для двух-диапазонных терминалов', link: 'equipment.html'},
   { date: '27/12/2026', desc: 'Обновлены разделы FAQ и Оборудование', link: 'quicksetup.html'},
   { date: '29/11/2026', desc: 'Добавлены CLI команды для DLSAM', link: 'olt.html'},
   { date: '22/11/2026', desc: 'Обновлен алгоритм поиска в шаблонах МБТК', link: 'mbtk.html'},
